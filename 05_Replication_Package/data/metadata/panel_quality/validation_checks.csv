@@ -1,0 +1,28 @@
+check,scope,n_checked,n_outside_tolerance,tolerance,max_value,detail,result
+unique_keys,"outcomes_annual (grain, country, group, year)",12771,0,no duplicate keys,,,pass
+unique_keys,"ai_survey_panel (country, ai_group, wave)",5400,0,no duplicate keys,,,pass
+unique_keys,"eu_ai_economic_panel (grain, country, group, year)",12771,0,no duplicate keys,,,pass
+rows_preserved_in_merge,eu_ai_economic_panel vs outcomes_annual,12771,0,left join keeps every outcome row,,12771 panel rows,pass
+one_to_one_merge,national grain,1404,0,every AI row of a grain group matches exactly one outcome row,,outcome_rows=3861; ai_rows_for_grain_groups=1404; ai_rows_matched_one_to_one=1404; ai_rows_unmatched=0; outcome_rows_in_wave_years=1404; outcome_rows_without_ai_wave=2457; ai_rows_outside_grain=3996,pass
+one_to_one_merge,detailed grain,3240,0,every AI row of a grain group matches exactly one outcome row,,outcome_rows=8910; ai_rows_for_grain_groups=3240; ai_rows_matched_one_to_one=3240; ai_rows_unmatched=0; outcome_rows_in_wave_years=3240; outcome_rows_without_ai_wave=5670; ai_rows_outside_grain=2160,pass
+additivity_parent_equals_parts,gva_cp,5127,0,relative difference <= 0.005 or absolute difference within the rounding bound,0.017544,"2 beyond the relative tolerance, 2 of them within rounding; largest difference: CY C29_C30 2017 published 5.7 vs parts 5.6",pass
+additivity_parent_equals_parts,gva_pyp,5127,0,relative difference <= 0.005 or absolute difference within the rounding bound,0.017544,"3 beyond the relative tolerance, 3 of them within rounding; largest difference: CY C29_C30 2017 published 5.7 vs parts 5.6",pass
+additivity_parent_equals_parts,persons,5245,0,relative difference <= 0.005 or absolute difference within the rounding bound,0.05,"64 beyond the relative tolerance, 64 of them within rounding; largest difference: CY C29_C30 2015 published 0.2 vs parts 0.21",pass
+additivity_parent_equals_parts,hours,4396,0,relative difference <= 0.005 or absolute difference within the rounding bound,0.002703,"0 beyond the relative tolerance, 0 of them within rounding; largest difference: CY C29_C30 2015 published 370.0 vs parts 371.0",pass
+additivity_parent_equals_parts,ghg,2079,0,relative difference <= 0.005 or absolute difference within the rounding bound,2e-06,"0 beyond the relative tolerance, 0 of them within rounding; largest difference: FI J 2021 published 4855.2 vs parts 4855.21",pass
+chain_link_growth_equals_pyp_over_cp,"B1G, all published industry codes",23806,6,absolute log difference <= 0.001 or within the rounding bound,0.01338,"657 beyond 0.001, 651 of them within rounding; beyond rounding: FI C19 2024, FI C19 2025, FI C19 2021, FI C19 2023, PL A03 2016, PL A03 2024",review
+ghg_tonnes_equal_1000_x_thousand_tonnes,"GHG, all industry codes",24241,0,relative difference <= 0.001,0.0,,pass
+ai_any_at_least_each_technology,7 technologies in all waves,31048,0,0.1 percentage points,,,pass
+ai_any_plus_none_at_most_100,headline and 'no AI' shares,4594,12,0.1 percentage points,0.49,"excess over 100: SI D35 2021 (0.49), SI D 2021 (0.49), LT C22_C23 2024 (0.4), LT C22_C23 2025 (0.38), LT ICT 2021 (0.19), SI C20 2021 (0.17), LT ICT 2025 (0.17), SI L68 2023 (0.15), SI L 2023 (0.15), SI C26 2023 (0.13), SI M72 2023 (0.12), SI C29_C30 2023 (0.12)",review
+ai_unclassified_share,100 - headline - 'no AI': enterprises counted in neither share,4594,1548,descriptive; count of rows above 1.0 pp,33.34,largest: HU C19 2021; see ai_unclassified_by_country_wave.csv,review
+ai_any_at_least_new_technology,E_AI_TPVSG (2025 only),1104,0,0.1 percentage points,,,pass
+positive_levels_for_ratios_and_logs,detailed grain: gva_cp_meur,8323,21,value > 0,,"non-positive (kept; no ratio or log change): BG C19 (1 years), BG N79 (1 years), ES C19 (1 years), IT C19 (1 years), LU C19 (11 years), LV C19 (1 years), MT C19 (4 years), PT C19 (1 years)",review
+positive_levels_for_ratios_and_logs,detailed grain: gva_real_clv20_meur,8321,35,value > 0,,"non-positive (kept; no ratio or log change): BG C19 (1 years), BG N79 (1 years), CZ C19 (6 years), ES C19 (1 years), IT C19 (1 years), LU C19 (11 years), LV C19 (1 years), MT C19 (4 years), PT C19 (1 years), SE C19 (5 years), SE N79 (3 years)",review
+positive_levels_for_ratios_and_logs,detailed grain: persons_ths,8436,12,value > 0,,"non-positive (kept; no ratio or log change): LU C19 (11 years), MT C19 (1 years)",review
+positive_levels_for_ratios_and_logs,detailed grain: hours_ths,7887,11,value > 0,,non-positive (kept; no ratio or log change): LU C19 (11 years),review
+positive_levels_for_ratios_and_logs,detailed grain: ghg_t,8910,35,value > 0,,"non-positive (kept; no ratio or log change): LU C19 (11 years), LU C21 (2 years), MT C19 (11 years), SI C19 (11 years)",review
+positive_levels_for_ratios_and_logs,national grain: gva_cp_meur,3704,0,value > 0,,,pass
+positive_levels_for_ratios_and_logs,national grain: gva_real_clv20_meur,3696,0,value > 0,,,pass
+positive_levels_for_ratios_and_logs,national grain: persons_ths,3743,0,value > 0,,,pass
+positive_levels_for_ratios_and_logs,national grain: hours_ths,3699,0,value > 0,,,pass
+positive_levels_for_ratios_and_logs,national grain: ghg_t,3861,0,value > 0,,,pass

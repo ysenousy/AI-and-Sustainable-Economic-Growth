@@ -1,0 +1,4 @@
+manifest,stage,n_files,n_missing,n_changed,problems,result
+results/design_outputs_manifest.csv,design,7,0,0,,pass
+results/econometrics_outputs_manifest.csv,econometrics,20,0,0,,pass
+results/decomposition_outputs_manifest.csv,decomposition,10,0,0,,pass

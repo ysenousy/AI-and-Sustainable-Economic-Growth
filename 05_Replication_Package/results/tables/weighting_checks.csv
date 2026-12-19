@@ -1,0 +1,8 @@
+check,n_checked,n_failed,result,detail
+data version verified,115,0,pass,v1
+"design, econometrics, decomposition and robustness outputs match their manifests",65,0,pass,design: 7 econometrics: 20 decomposition: 10 robustness: 28
+no year after 2024 in any estimation input,10,0,pass,
+"S1, R11a and R11b rows equal the robustness grid (estimate, SE, interval, p-values, n, sample hash)",168,0,pass,
+ghg_per_hour identities and cross-equation variance identities hold (1e-10),12,0,pass,
+no non-finite bootstrap statistic,63,0,pass,
+identical samples in identical order for every weighted-unweighted comparison,15,0,pass,enforced before computing (raises otherwise)

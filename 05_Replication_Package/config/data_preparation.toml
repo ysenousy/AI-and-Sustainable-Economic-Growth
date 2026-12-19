@@ -1,0 +1,66 @@
+# Panel construction choices. The exact NACE identities used to rebuild industry groups are in
+# src/data_preparation/crosswalk.py; this file records the choices made on top of them.
+
+[panel]
+# Real GVA is expressed in chain-linked volumes with this reference year (the year in which the
+# chain-linked level equals current prices), matching Eurostat's CLV20_MEUR.
+real_gva_reference_year = 2020
+# Outcome changes larger than this absolute log change are listed for review (never removed).
+review_abs_log_change = 0.5
+
+[ai]
+# Headline exposure and the single technologies published under the same codes in every wave.
+# E_AI_TPVSG exists only in 2025 and is part of the 2025 headline definition. Same codes do not
+# establish unchanged wording or coverage: cross-wave comparability is treated as provisional.
+headline = "E_AI_TANY"
+no_ai = "E_AI_TX"
+technologies_all_waves = ["E_AI_TTM", "E_AI_TSR", "E_AI_TNLG", "E_AI_TIR", "E_AI_TML", "E_AI_TPA", "E_AI_TAR"]
+technologies_new = ["E_AI_TPVSG"]
+# Waves treated as provisionally comparable: their headlines use the same published technology codes
+# (2025 adds E_AI_TPVSG and is never pooled with them).
+headline_comparable_waves = [2021, 2023, 2024]
+
+# Industry grains: non-overlapping sets of survey industry groups, each with an exact national
+# accounts and air emissions counterpart (see data/metadata/industry_crosswalk.csv).
+[grains.national]
+description = "Compulsory national breakdown of the ICT enterprise survey: published for every member state"
+groups = ["C10-C18", "C19-C23", "C24_C25", "C26-C33", "D_E", "F", "G", "H", "I", "J", "L68", "M", "N"]
+
+[grains.detailed]
+description = "Finest non-overlapping survey groups with an exact national accounts match (often suppressed nationally)"
+groups = [
+    "C10-C12", "C13-C15", "C16-C18", "C19", "C20", "C21", "C22_C23", "C24_C25", "C26", "C27", "C28", "C29_C30", "C31-C33",
+    "D35", "E", "F", "G45", "G46", "G47", "H", "I", "J58-J60", "J61", "J62_J63", "L68",
+    "M69-M71", "M72", "M73-M75", "N77-N82_X_N79", "N79",
+]
+
+# Samples for the feasibility matrix. Defined by data coverage and the validity of the measures,
+# never by outcome results. L68 is excluded from the main sample because national accounts real
+# estate value added includes imputed rents of owner-occupied dwellings (L68A), which has no
+# counterpart in the enterprise survey population.
+[samples.main]
+grain = "national"
+exclude_groups = ["L68"]
+description = "Main candidate: national grain without real estate"
+
+[samples.national_incl_L68]
+grain = "national"
+exclude_groups = []
+description = "Sensitivity: national grain including real estate (L68)"
+
+[samples.detailed]
+grain = "detailed"
+exclude_groups = ["L68"]
+description = "Sensitivity: detailed grain without real estate"
+
+[samples.main_outcomes_to_2024]
+grain = "national"
+exclude_groups = ["L68"]
+max_outcome_year = 2024
+description = "Sensitivity: main sample without provisional 2025 outcomes"
+
+[samples.main_excl_NL]
+grain = "national"
+exclude_groups = ["L68"]
+exclude_countries = ["NL"]
+description = "Sensitivity: main sample without the Netherlands (GHG imputed by Eurostat in every year)"

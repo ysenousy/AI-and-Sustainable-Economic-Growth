@@ -1,0 +1,424 @@
+%% Manuscript prepared with the Springer Nature LaTeX template (sn-jnl.cls, version 3.1, December 2024).
+%% Compile with pdfLaTeX and BibTeX: pdflatex manuscript; bibtex manuscript; pdflatex manuscript; pdflatex manuscript.
+%% Reference style: Math and Physical Sciences numbered (sn-mathphys-num). To switch style, change the class option only
+%% (for example sn-basic or sn-mathphys-ay).
+
+\documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
+
+\usepackage{graphicx}%
+\usepackage{amsmath,amssymb,amsfonts}%
+\usepackage{xcolor}%
+\usepackage{textcomp}%
+\usepackage{manyfoot}%
+\usepackage{booktabs}%
+\usepackage{array}%
+
+\raggedbottom
+
+\begin{document}
+
+\title[AI adoption and sustainable growth in European industries]{Artificial Intelligence and Sustainable Economic Growth: Evidence from European Industries}
+
+%% Author details are to be completed by the authors.
+\author*[1]{\fnm{[Given name]} \sur{[Family name]}}\email{[corresponding author e-mail]}
+
+%% \author[2]{\fnm{[Given name]} \sur{[Family name]}}\email{[e-mail]}
+
+\affil*[1]{\orgdiv{[Department]}, \orgname{[Institution]}, \orgaddress{\city{[City]}, \country{[Country]}}}
+
+%% \affil[2]{\orgdiv{[Department]}, \orgname{[Institution]}, \orgaddress{\city{[City]}, \country{[Country]}}}
+
+\abstract{Artificial intelligence (AI) is widely expected to raise productivity, but whether its diffusion is compatible with preserved employment and falling emissions, the combination sought by Sustainable Development Goals 8 and 13, has rarely been examined on common data. Eurostat enterprise survey data are matched to national accounts and air emissions accounts for 302 country--industry units across all 27 EU member states. Changes in outcomes between 2023 and 2024 are related to changes in the share of enterprises using AI, controlling for country and industry effects. A ten-percentage-point larger rise in adoption is associated with growth differentials of 2.50 log points in real value added per hour (95\% interval $-$0.75 to 5.75), $-$0.75 in total hours ($-$2.98 to 1.48) and $-$3.45 in absolute direct greenhouse gas emissions ($-$8.62 to 1.72). All three intervals include zero, and an hours decline larger than the pre-specified 0.50-point margin cannot be excluded. The joint association therefore remains unresolved. Weighting by prior hours tightens the productivity and emissions intervals, but matched comparisons do not establish differences between estimators. Over the same year, covered emissions fell by 38.88 million tonnes, a decline concentrated in utilities and waste and measured without reference to adoption. The criterion permits a small hours decline and imposes no separate condition on growth in total real value added. Simultaneous measurement, uncertain survey precision and the exclusion of indirect emissions limit causal and environmental interpretation.}
+
+\keywords{artificial intelligence, labour productivity, working hours, greenhouse gas emissions, absolute decoupling, European industries}
+
+\pacs[JEL Classification]{O33, J23, Q54, Q56}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Artificial intelligence (AI) occupies a central place in European plans for the twin digital and green transition. Digital technologies are expected to raise productivity while helping industries reduce their environmental footprint, yet digitalisation and greening do not automatically reinforce one another, and the metrics used to assess them jointly remain underdeveloped~\citep{bruno2026twin}. The 2030 Agenda for Sustainable Development states the relevant objectives explicitly: higher productivity through technological upgrading and innovation (target 8.2), the decoupling of economic growth from environmental degradation (target 8.4), full and productive employment (target 8.5), the retrofitting of industries with clean technologies (target 9.4) and urgent action on climate change (Goal 13)~\citep{un2015agenda}. In the European Union, the Climate Law requires net greenhouse gas (GHG) emissions to be reduced by at least 55\% by 2030 relative to 1990 and to be balanced by 2050 at the latest~\citep{eu2021climatelaw}. A consensus-based expert assessment concluded that AI could enable 134 targets across all the goals but could also inhibit 59~\citep{vinuesa2020sdg}. Whether productivity, labour input and emissions move together in the industries where AI diffuses is, however, an empirical question on which direct evidence remains scarce.
+
+Part of the difficulty is arithmetic. An industry can produce more per hour by cutting hours faster than output falls. It can also emit less per euro of value added while increasing its total emissions. If firms economise on labour, demand must expand sufficiently to absorb the hours released; if that expansion also raises emissions, the room for preserving labour input while reducing direct emissions narrows. These possibilities complicate the economic case for promoting AI as a route to sustainable growth.
+
+This study examines whether European industries in which AI diffused faster also recorded higher real gross value added (GVA) per hour, broadly preserved total hours and lower absolute direct GHG emissions. Productivity improvement means producing more real GVA per hour, and real economic growth means increasing total real GVA. Labour preservation concerns total hours relative to a pre-specified tolerance. For the regression, the environmental criterion is lower growth in absolute direct emissions per ten-point larger increase in reported adoption; actual changes in tonnes are reported separately. Each comparison uses the same country--industry observations. The term ``sustainable growth'' is used as shorthand for this restricted joint criterion. Positive real GVA growth is not an independent requirement: an industry can lose some output and still meet the criterion if its hours fall slightly faster, within the tolerance. Important issues lie outside the test, including the distribution of income, welfare, the global emissions footprint and persistence.
+
+The evidence comes from Eurostat's enterprise survey on the use of AI, matched to national accounts and air emissions accounts for 302 country--industry units covering all 27 EU member states and 12 industry groups. Adoption is measured as the share of enterprises with at least ten persons employed that report using AI, whereas the accounts cover whole industries. Of 324 possible units, eight lack a survey share in one or both waves and 14 more, all in manufacturing, lack a required outcome change, so the results describe the covered industries rather than European industry as a whole. The primary comparison is a single cross-section of changes between 2023 and 2024: growth in each outcome is related to the change in the AI share within the same industry and country, after accounting for common national and industry developments over the year.
+
+The distinction between totals and industry experiences is empirically consequential. From 2023 to 2024 the covered industries together emitted 38.88 million tonnes of CO\textsubscript{2} equivalent less. Yet the mean of their individual log emissions changes was positive, and utilities and waste alone recorded a fall larger than the net decline. Neither fact establishes whether industries with faster AI diffusion accounted for the improvement.
+
+The estimates allow substantial productivity gains and direct emissions reductions, but also small changes of the opposite sign. Labour input is particularly hard to assess, because the data cannot rule out a decline in hours several times larger than the tolerance. Giving greater weight to industries with more hours before the pandemic tightens some intervals, but comparisons on identical observations do not establish that the weighted and equal-weight slopes differ.
+
+Relative to the closest European studies, which examine productivity, employment or emissions intensity separately, the contribution lies in testing hours preservation and a direct-emissions growth differential on the same adoption contrast and the same observations, alongside an account of actual tonnes. The common sample addresses two questions that separate studies leave open. How large a loss of labour input can the data exclude? Does a change in emissions intensity translate into a fall in tonnes once output growth is taken into account? An accounting framework links the two questions through the range of output growth compatible with both requirements, and a non-inferiority criterion replaces the reading of an insignificant employment coefficient as evidence of preservation. A feasible accounting range can coexist with observed output outside it, so the framework organises the evidence without identifying mechanisms. The data, code and outputs are provided for replication.
+
+The remainder of the paper is organised as follows. Section~\ref{sec:literature} reviews the evidence on AI, productivity, labour and emissions and states the hypotheses. Section~\ref{sec:framework} sets out the accounting framework. Section~\ref{sec:data} describes the data and Section~\ref{sec:strategy} the empirical strategy. Section~\ref{sec:results} presents the results, Section~\ref{sec:discussion} discusses them in relation to previous studies and sustainability policy, and Section~\ref{sec:conclusion} concludes.
+
+\section{Literature review and hypotheses}\label{sec:literature}
+
+Four strands of research bear on the joint question: the productivity effects of AI, its implications for labour demand, the relationship between digital technologies and emissions, and the evidence on decoupling growth from emissions. The closest European studies combine elements of these strands but examine one outcome at a time.
+
+\subsection{AI and productivity: from tasks to industries}\label{sec:lit-productivity}
+
+Task-level evidence shows that AI assistance can raise output per unit of time substantially. In a preregistered experiment on professional writing tasks, \citet{noy2023experimental} find that access to a generative AI tool reduced completion time by about 40\% and raised output quality by 18\%. In customer support, \citet{brynjolfsson2025work} document productivity gains of about 15\% on average after a staggered introduction, with the largest gains among less experienced workers. Firm-level studies also report positive associations. \citet{czarnitzki2023firm} find that AI use is positively and significantly associated with productivity among German firms, and \citet{damioli2021impact} find that AI patenting adds to labour productivity, particularly among small and medium-sized enterprises and in services. Using the adoption of comparable US firms as a source of variation for European firms, \citet{aldasoro2026ai} estimate labour productivity gains of about 4\%, concentrated in medium and large firms and complementary to investment in software, data and training.
+
+Positive firm-level associations need not reflect effects of adoption. Across nine countries, \citet{calvino2026early} find that early AI users were more productive, but to a considerable extent because firms with stronger digital capabilities selected into adoption. Industry-level digital adoption has been associated with firm productivity gains that are larger in manufacturing and routine-intensive activities and smaller where skills are scarce~\citep{gal2019digitalisation}. Diffusion is also uneven. In the United States fewer than 6\% of firms used AI in 2018, but employment-weighted adoption was just over 18\% because use was concentrated in large firms~\citep{mcelheran2024adoption}. Measures based on shares of enterprises and on shares of employment can therefore describe quite different exposures.
+
+At the aggregate level, expected gains are modest. A task-based calculation by \citet{acemoglu2025simple} implies total factor productivity gains of no more than 0.66\% over ten years, and a related simulation for Europe suggests cumulative gains of about 1\% over five years, which regulation could reduce by more than 30\%~\citep{misch2026europe}. A review by \citet{filippucci2024impact} concludes that AI could revive productivity growth but that long-term impacts remain uncertain and adoption is uneven. Measured gains may also arrive with delay, because investment in complementary intangibles can depress measured productivity early in a technology's diffusion~\citep{brynjolfsson2021jcurve}. A one-year industry comparison is particularly sensitive to the timing of those investments.
+
+Studies of industrial robots provide the closest methodological analogue at the country--industry level. Across 17 countries, \citet{graetz2018robots} estimate that robots contributed about 0.36 percentage points to annual labour productivity growth without significantly reducing total employment. Across nine countries and their industries, a one-standard-deviation higher robot intensity has been associated with more than 6\% higher total factor productivity~\citep{kromann2020automation}, and robot stocks contributed significantly to labour productivity growth in nine manufacturing industries across 12 EU countries~\citep{jungmittag2019robots}. These designs share the strengths and weaknesses of the present one: broad coverage and official statistics, but limited ability to separate the effect of a technology from that of other industry developments.
+
+\subsection{AI, automation and labour input}\label{sec:lit-labour}
+
+Theory gives no presumption about the net effect of automation on labour demand. In the task framework, automation displaces workers from tasks they previously performed, while the creation of new tasks reinstates labour; the net effect on employment and the labour share depends on the balance between the two~\citep{acemoglu2018race,acemoglu2019tasks}. Whether productivity growth raises industry employment also depends on demand. During the automation of textiles, steel and automobiles, employment rose while demand was elastic and fell once demand became satiated~\citep{bessen2019automation}. Displacement in the automating industry can be offset elsewhere: across developed countries, automation reduced employment and the labour share in the industries where it originated, but the employment losses were reversed by gains in customer industries and through aggregate demand, whereas the labour-share losses were not~\citep{autor2018displacing}.
+
+Empirical evidence on robots is mixed in ways that matter for Europe. In US local labour markets, one more robot per thousand workers reduced the employment-to-population ratio by 0.2 percentage points and wages by 0.42\%~\citep{acemoglu2020robots}. In Germany, by contrast, manufacturing job losses associated with robots were fully offset by new jobs in services~\citep{dauth2021adjustment}, and across European countries robot use has been associated with higher aggregate employment and no reduction in the low-skill share~\citep{klenert2023robots}. A survey of French and international evidence concludes that automation raises labour demand at the firm level and that the effect remains positive at the industry level, because business stealing among competitors does not fully offset it~\citep{aghion2022automation}.
+
+Evidence specific to AI is more recent and similarly divided. \citet{acemoglu2022vacancies} find that US establishments exposed to AI reduced hiring for non-AI positions, although aggregate employment effects in exposed occupations and industries were too small to detect. Using a shift-share design for US commuting zones, \citet{bonfiglioli2025commuting} report robust negative employment effects, concentrated among low-skill and production workers. European evidence is more favourable to employment. Across 16 European countries, employment shares rose between 2011 and 2019 in occupations more exposed to AI~\citep{albanesi2025europe}, and French firms adopting AI increased employment and sales, with employment growth positive for some uses and negative for others~\citep{aghion2025uses}. Across 23 OECD countries, \citet{georgieff2022crosscountry} find no clear overall relationship between AI exposure and employment growth but suggestive evidence of a negative relationship with growth in average hours in occupations where computer use is low, which implies that the intensive margin can adjust even when headcount does not. Two years after generative AI tools became widely available, Danish administrative records linked to adoption surveys show precise null effects on earnings and hours that rule out effects larger than 2\%~\citep{humlum2025llm}. A European firm study by \citet{aldasoro2026ai} reports no adverse employment effect, using a measure that bundles big data analytics and AI.
+
+Two lessons follow for an industry-level study. First, firm-level gains can coexist with shrinking industry hours if adopters expand at their rivals' expense, so evidence on adopters does not settle the industry question. Second, total hours capture adjustment along both the employment and the working-time margins, whereas headcount alone can conceal reductions in hours per worker.
+
+\subsection{Digital technologies, AI and greenhouse gas emissions}\label{sec:lit-emissions}
+
+Changes in emissions are conventionally decomposed into scale, composition and technique effects~\citep{grossman1995growth,copeland2004trade}. For US manufacturing, most of the decline in pollution came from changes in production techniques rather than from changes in the product mix or from trade~\citep{levinson2009technology}. Between 1990 and 2008, air pollution emissions from US manufacturing fell by 60\% while output rose, mainly because emission intensity fell within products, a development attributed largely to environmental regulation rather than to productivity or trade~\citep{shapiro2018pollution}. A technology that raises productivity can therefore lower emissions through the technique channel while raising them through scale.
+
+For digital technologies in general, the balance is contested. \citet{lange2020digitalization} distinguish four effects of digitalisation on energy demand: direct energy use by information and communication technologies (ICT) and growth induced by productivity gains increase consumption, whereas efficiency gains and sectoral change reduce it, and in their assessment the increasing effects prevail. A review by \citet{santarius2020decoupling} concludes that the empirical basis for digitalisation-driven decoupling is still weak and that the balance between efficiency gains and rebound remains unresolved. Energy efficiency can itself induce additional consumption through lower effective costs~\citep{gillingham2016rebound}, and in a decomposition of digitalisation and energy demand, \citet{hambye2026twice} link value added growth in digitally intensive industries to greater energy use.
+
+AI also has a direct footprint through computation. Growth in the energy use of data centres slowed between 2010 and 2018 owing to efficiency gains~\citep{masanet2020datacenter}, and a first-order accounting model for 55 US industries puts the annual increase in energy use and CO\textsubscript{2} emissions from AI adoption at about 0.03\% and 0.02\% of the national totals~\citep{harding2025watts}. \citet{kaack2022aligning} distinguish the emissions associated with computing, the changes brought about by applications and wider system-level responses. In production-based accounts, the electricity used for computation is recorded at the power producer, so the direct emissions of an adopting industry need not register it.
+
+Studies that relate AI to energy or emissions intensity mostly find reductions, but rarely measure adoption directly. In Chinese industrial subsectors, AI has been associated with lower energy intensity through higher output and lower energy use~\citep{liu2021energyintensity}. Among Chinese manufacturing firms, AI improved production and energy efficiency~\citep{li2024firmenergy}, and across Chinese provinces it was associated with lower carbon emissions through the energy structure and innovation~\citep{xu2023conflict}. In EU countries, AI innovation capacity measured by patents is negatively associated with energy intensity, more strongly where digitalisation is advanced~\citep{geise2026energy}. These studies proxy AI with robots, patents or text-based measures, and most examine intensities rather than absolute emissions. A descriptive study of cloud computing records rising adoption alongside falling GHG intensity in the EU and notes that assessing the relationship requires observations adjusted by country, industry and year~\citep{figurek2026cloud}.
+
+\subsection{Decoupling and green growth}\label{sec:lit-decoupling}
+
+Whether growth can be reconciled with falling emissions is the central question of the decoupling literature. A two-part systematic review finds that most studies rely on decomposition, causality and environmental Kuznets curve approaches~\citep{wiedenhofer2020decoupling}, and that relative decoupling of GHG emissions from output is frequent whereas absolute long-term decoupling is rare~\citep{haberl2020decoupling}. A sustained fall in total emissions therefore poses a stronger challenge than a fall in emissions per unit of growing output. Between 2015 and 2018, 32 of 116 countries absolutely decoupled GDP from production-based emissions, but such episodes can be temporary~\citep{hubacek2021decoupling}. Degrees of decoupling are commonly classified by the response of emissions to output~\citep{tapio2005decoupling}, a distinction that matters here because a fall in emissions per unit of output is compatible with rising tonnes. In the EU hospitality sector, for example, reductions in emission intensity did not guarantee decreases in absolute emissions~\citep{smedescu2026hospitality}.
+
+Growth theory offers no prior assurance that environmental and income goals align~\citep{smulders2014green}. Green growth requires growth to become resource-efficient and cleaner without slowing~\citep{hallegatte2012green}, and whether it does depends on the direction of technical change, which policy can redirect towards clean technologies~\citep{acemoglu2012directed}. Empirical evaluations of joint outcomes remain uncommon. The EU Emissions Trading System reduced the carbon emissions of regulated installations in four countries by about 10\% between 2005 and 2012, without significant effects on the profits or employment of regulated firms~\citep{dechezlepretre2023joint}. Across 14 European countries and 15 sectors, employment declines in carbon-intensive sectors were unrelated to climate policy stringency, although the policies were skill-biased against manual workers~\citep{marin2019climate}. These studies evaluate economic and environmental outcomes on common units, the approach followed here for a technology rather than a policy.
+
+\subsection{The closest European evidence}\label{sec:lit-europe}
+
+Several European studies use the same Eurostat survey and address close versions of the present question. \citet{bick2026mind} relate 2025 adoption to industry productivity growth ending in 2024 and to employment growth through 2025. The positive productivity relationship is sensitive to the treatment of utilities, and the employment evidence is weak. \citet{kahrovic2026ai} find imprecise evidence for AI in a 2025 cross-section that also considers complementary digital technologies, and an aggregate analysis for Slovakia and the EU finds no immediate statistical relationship between adoption and labour productivity~\citep{kadarova2026ai}. A preprint reports a significantly negative standalone association between AI and productivity in lower-income member states, where AI appears complementary to broadband~\citep{groechenig2026digital}, and country-level AI readiness, a composite index rather than observed adoption, is positively but modestly associated with productivity~\citep{kjosevski2025labor}. The dataset described by \citet{yilmaz2026velocity} explicitly combines adoption velocity, productivity and working time, including a descriptive classification of their joint behaviour. This comparison is drawn from the dataset description, because the companion paper could not be verified.
+
+On the environmental side, the preprint by \citet{he2025sectoral} uses the 2021 and 2023 survey waves and reports little evidence of an average reduction in sectoral GHG intensity. \citet{rabadanperez2026twin} consider both productivity per person and emissions intensity in a 2023 European cross-section, finding limited evidence of moderation by national AI adoption. Studies of the determinants of adoption show that it rises with ICT skills, organisational capital and innovation policy and is held back by costs and mismatch-related obstacles~\citep{cette2026drives}, and that it is strongly polarised by enterprise size, with 17.0\% of small and 55.0\% of large enterprises using AI in 2025~\citep{umoru2026scaling}. Both findings suggest that adoption is correlated with other industry characteristics and that the share of enterprises understates the share of employment exposed.
+
+The outcome window of the present study overlaps that of Bick and colleagues, and the earlier waves overlap those of He and Yang, so agreement would carry less weight than independent evidence. He and Yang already compare changes within country--industry units, so differencing alone contributes little originality. Their intensity outcome could fall with rising tonnes if GVA grows faster. Bick and colleagues measure employment in persons, which can be stable even when hours per worker fall. Rabad{\'a}n-P{\'e}rez and Mu{\~n}oz-C{\'e}spedes bring the economic and environmental outcomes together, but their national moderator is common across sectors within a country. The present comparison uses differences in diffusion across industries within countries and across countries within industries.
+
+Taken together, the literature leaves a specific gap. Task and firm studies show that AI can raise productivity but say little about industry hours, labour studies rarely measure emissions, emissions studies mostly examine intensity rather than tonnes and seldom observe adoption directly, and the European industry studies examine one dimension at a time. None of the studies reviewed here assesses, on common observations, whether the output response associated with AI diffusion is large enough to sustain labour input and small enough for absolute direct emissions to fall. The question addressed here is accordingly narrower than whether AI is good for sustainable growth: does real output expand enough relative to hourly productivity to sustain labour input, yet slowly enough relative to changes in emissions intensity for tonnes to fall? The distinction rests on the outcome definitions and the common comparison, with no claim of chronological priority.
+
+\subsection{Hypotheses}\label{sec:hypotheses}
+
+The hypotheses were recorded before any relationship between AI and outcomes in the panel was examined, but after the published results on overlapping data reviewed above had been read, and they are informed by those results. They were carried unchanged into the analysis plan. Because theory and evidence point in different directions, several are stated in competing form, and all concern associations rather than effects.
+
+\begin{itemize}
+\item \textbf{H1 (productivity).} Adoption is positively associated with growth of real GVA per hour (H1a), reflecting task-level gains and the positive European estimates. The competing hypothesis H1b expects no association, or a negative one, at short horizons because of adjustment and intangible investment costs. Given aggregate projections of the order of 1\% over five to ten years, any association was expected to be small.
+\item \textbf{H2 (labour input).} Adoption is negatively associated with growth of hours and persons employed through displacement (H2a), or the association is zero or positive because productivity and scale effects with elastic demand sustain labour input (H2b). Hours were expected to respond at least as strongly as persons (H2c, exploratory). Preservation is not inferred from a non-significant coefficient. It can be claimed only if the lower confidence bound of the hours association lies above a margin fixed in advance.
+\item \textbf{H3 (emissions intensity).} Adoption is negatively associated with growth of GHG emissions per unit of real GVA, as a technique effect would imply. Given the null average reported for EU industries, the prior was weak.
+\item \textbf{H4 (absolute emissions).} Adoption is negatively associated with growth of absolute GHG emissions (H4a), the pattern expected if technique effects outweigh scale effects, or the association is zero or positive because output expansion offsets lower intensity (H4b). Neither pattern would identify the mechanism.
+\item \textbf{H5 (joint pattern, exploratory).} Units with faster adoption are more likely to combine rising productivity, non-declining labour input and falling emissions.
+\item \textbf{H6 (heterogeneity, exploratory).} Associations differ across industry classes defined in advance from industry content alone. Negative emissions associations, if present, are expected to be larger in energy- and emission-intensive industries.
+\end{itemize}
+
+The specification that tests these hypotheses was revised before estimation, from a relationship between adoption levels and subsequent growth to a relationship between contemporaneous changes (Section~\ref{sec:strategy}).
+
+\section{Conceptual framework: the range of compatible output growth}\label{sec:framework}
+
+Figure~\ref{fig:framework} summarises the framework. Changes in AI adoption can be associated with real output, labour input and direct emissions through the channels identified in Section~\ref{sec:literature}: task substitution and new tasks for labour, demand and price responses for output, and scale, technique, composition and relocation for emissions. The data observe the three outcomes but not the channels. Accounting identities link the outcomes, and the joint criterion restricts all three at once.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{Figure_1.pdf}
+\caption{Conceptual framework. (a) Channels through which AI diffusion can be associated with the three outcomes; only the outcomes are observed. (b) The range of output growth compatible with the joint criterion, from Eq.~(\ref{eq:range}). Below the lower endpoint, hours fall by more than the tolerance $\delta$; at or above the upper endpoint, direct emissions do not fall. The range is nonempty when Eq.~(\ref{eq:nonempty}) holds. Schematic; no data are plotted.}\label{fig:framework}
+\end{figure}
+
+Let $g$, $h$ and $e$ denote log changes in real GVA, hours and direct emissions. Write $p$ for growth in GVA per hour and $i$ for growth in emissions per unit of real GVA. All five symbols can also denote the corresponding slopes for the same adoption contrast when the regressions share observations, regressors and weights. Linearity gives
+\begin{equation}
+p = g - h \quad\text{and}\quad i = e - g. \label{eq:identities}
+\end{equation}
+
+For positive productivity growth, a tolerance $\delta \geq 0$ permits hours growth down to $-\delta$. Requiring $e < 0$ then restricts output growth to
+\begin{equation}
+p - \delta \leq g < -i. \label{eq:range}
+\end{equation}
+
+The lower endpoint is the growth needed to absorb labour savings up to the tolerance. The upper endpoint is the growth at which expansion exactly offsets a fall in emissions intensity. A nonempty interval requires and, conditional on $p > 0$, is guaranteed by
+\begin{equation}
+e - h = p + i < \delta. \label{eq:nonempty}
+\end{equation}
+
+Under strict preservation ($\delta = 0$), emissions per hour must fall. Under non-inferiority with a positive margin, a small increase can be compatible with both requirements. Even then, actual output growth must lie inside the interval. When productivity growth falls short of the margin, the criterion can admit a small output contraction, so it does not independently require GVA growth.
+
+The endpoints connect the economic mechanisms to observable quantities. Labour-saving automation can raise hourly productivity and hence the output growth needed to sustain hours. The creation of new tasks can absorb released time and change the measured productivity gain. Training and organisational investment can use hours today while raising output only in later years, so the lower endpoint can move as adoption matures. On the demand side, price pass-through and demand elasticity help determine where actual output growth falls relative to both endpoints. Lower emissions per unit of output widen the room for expansion, but if lower costs stimulate enough additional production, rebound can exhaust those savings and absolute emissions can rise. Outsourcing can also move the measured upper endpoint by shifting direct emissions to suppliers. These channels give economic interpretations to the terms in Eq.~(\ref{eq:range}). Distinguishing them empirically requires information on tasks, prices, inputs and final demand.
+
+A limiting illustration clarifies the role of demand. Suppose that labour and emissions per unit of output both fall proportionately by the same positive log amount $k$. This could follow from radial input savings under constant returns, cost minimisation with unchanged relative input prices, a fixed emissions factor per unit of the relevant input and an unchanged product mix. Hicks-neutral technical change by itself imposes no such restriction on realised emissions intensity. If unit costs also fall by $k$ in logs, prices adjust fully and demand has a constant absolute price elasticity $\varepsilon$ with no other demand shift, sales volume grows by $\varepsilon k$. Assuming that real GVA moves proportionally with sales volume gives $g = \varepsilon k$. The compatible range becomes $1 - \delta/k \leq \varepsilon < 1$. It is empty under strict preservation and widens with the tolerance. Changes in the energy mix or in the task composition of production can break the equal-saving assumption. Equations (\ref{eq:identities})--(\ref{eq:nonempty}) organise the accounts but identify neither demand elasticities nor technical change.
+
+\section{Data and measurement}\label{sec:data}
+
+\subsection{Adoption, coverage and time}\label{sec:data-adoption}
+
+Eurostat's enterprise ICT survey is matched to national accounts and air emissions accounts at the country--industry level. Table~\ref{tab:variables} defines the variables and their sources. The exposure is the percentage of enterprises with at least ten persons employed reporting use of at least one listed AI technology~\citep{eurostat2025aiuse}. Each enterprise contributes equally to this share. The measure does not distinguish an occasional application from integration throughout production, and it cannot measure the fraction of workers using AI, expenditure on computing or exposure to generative AI alone. The accounts cover production beyond the survey size threshold. The study therefore concerns associations across industries with different rates of diffusion among eligible enterprises; hours or emissions cannot be linked to individual adopters.
+
+\begin{table}[htbp]
+\footnotesize
+\caption{Variables, definitions and sources}\label{tab:variables}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}>{\raggedright\arraybackslash}p{.13\textwidth}>{\raggedright\arraybackslash}p{.40\textwidth}>{\raggedright\arraybackslash}p{.22\textwidth}>{\raggedright\arraybackslash}p{.15\textwidth}}
+\toprule
+Variable & Definition and unit & Eurostat source & Role \\
+\midrule
+AI adoption & Enterprises with 10 or more persons employed using at least one of seven AI technologies, \% of enterprises; changes in percentage points & isoc\_eb\_ain2: E\_AI\_TANY, PC\_ENT, GE10 & Exposure \\
+Real GVA & Gross value added in chain-linked volumes (2020), million euro; chained from previous-year and current prices where no published series exists & nama\_10\_a64: B1G; CLV20\_MEUR, PYP\_MEUR, CP\_MEUR & Secondary (output, g) \\
+Total hours & Hours worked by total employment, domestic concept, thousands & nama\_10\_a64\_e: EMP\_DC, THS\_HW & Primary (labour input, h) \\
+Persons employed & Total employment, domestic concept, thousand persons & nama\_10\_a64\_e: EMP\_DC, THS\_PER & Secondary \\
+Direct GHG & Total greenhouse gas emissions of resident producers, tonnes CO\textsubscript{2} equivalent; households excluded & env\_ac\_ainah\_r2: GHG, T & Primary (emissions, e) \\
+GVA per hour & Real GVA divided by total hours & Derived & Primary (productivity, p) \\
+GHG per GVA & Direct GHG divided by real GVA & Derived & Secondary (intensity, i) \\
+GVA per person & Real GVA divided by persons employed & Derived & Secondary \\
+Hours per person & Total hours divided by persons employed & Derived & Exploratory \\
+\botrule
+\end{tabular*}
+\footnotetext{All series are Eurostat aggregates retrieved on 12 December 2026 (data version v1). Codes give the dataset and the selected dimension values. Changes are 100 times the natural log difference, except for the AI share, which is differenced in percentage points (pp). Primary outcomes form the family adjusted for multiple testing. Enterprise counts from the structural business statistics (sbs\_sc\_ovw) are used only for a frame check reported in the Supplementary Information.}
+\end{table}
+
+The panel contains AI waves in 2021, 2023, 2024 and 2025; 2022 is left missing. The 2023 and 2024 model questionnaires have the same seven technology items, and no flagged break in the AI series intervenes, so the interval is regarded as provisionally comparable. Respondents may nevertheless have reclassified existing tools as generative AI became salient. Earlier wording differences and breaks affecting France and Sweden complicate comparisons with 2021. In 2025 the headline indicator broadened to eight items and changed the scope of language generation, and \citet{cette2026drives} likewise analyse that wave separately. The 2025 headline is neither pooled nor differenced with previous waves, and no regression uses 2025 data.
+
+The survey asks about current use, whereas the annual accounts cover the full calendar year, and country-specific interview dates have not been established. A reported increase could reflect adoption in response to a surge in orders within the outcome window. Conversely, a cost shock could induce both adoption and a reduction in hours. Year labels alone cannot distinguish these sequences.
+
+Figure~\ref{fig:adoption} shows the diffusion that underlies the comparison. In 2024 the median share of enterprises using AI across the covered countries ranged from 5.76\% in construction to 46.53\% in information and communication, and the median rose between 2023 and 2024 in every industry group. The median change was largest in information and communication (18.29 pp) and in professional and technical activities (12.07 pp) and smallest in metals (2.01 pp). Within industries, changes differed widely across countries, and some countries recorded declines in ten of the twelve groups. This dispersion across countries within industries, together with the dispersion across industries within countries, is the variation that the primary comparison exploits after country and industry means are removed.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{Figure_2.pdf}
+\caption{Enterprise AI adoption by industry, 2023 and 2024. (a) Median share of enterprises with at least ten persons employed using at least one AI technology, across the countries of each industry in the primary sample. (b) Change in the share between 2023 and 2024 for each of the 302 country--industry units (dots) and its industry median (diamonds). The number of countries per industry is shown in parentheses. Source: Eurostat (isoc\_eb\_ain2), data version v1.}\label{fig:adoption}
+\end{figure}
+
+\subsection{Outcomes and the production boundary}\label{sec:data-outcomes}
+
+Real GVA is measured in chain-linked volumes. Where a published series is unavailable for an exact industry group, annual links are chained using the group's value added at previous-year prices divided by the prior year's current-price total over the same components. This procedure avoids adding non-additive volume levels. Labour input comprises total hours worked under the domestic employment concept, and persons employed and hours per person separate the two margins. Productivity is an average labour product and can move with capital intensity or industry composition.
+
+Direct GHG emissions are the annual emissions of resident producers in tonnes of CO\textsubscript{2} equivalent, excluding households. These accounts follow economic residence, so emissions from resident transport operators can occur abroad. Electricity generation is recorded at the producer. A manufacturer that moves computation to a cloud provider may reduce its own emissions while the increased power demand appears in another industry or country. Purchased electricity, imported inputs, outsourced computing and hardware production are not allocated back to AI users, so these data cannot establish the global climate balance of adoption.
+
+\subsection{Sample and variation}\label{sec:data-sample}
+
+The main classification covers four manufacturing groups, utilities and waste, construction, trade, transport, accommodation and food, information and communication, professional activities and administrative services. Across 27 EU members these 12 groups yield 324 possible observations. Eight lack an AI share in one or both waves, and 14 more, all in manufacturing, lack a required change in GVA, hours or persons. The common sample comprises 302 observations from all 27 countries. The Supplementary Information documents industry codes, coverage and flags.
+
+\begin{table}[htbp]
+\small
+\caption{Distribution of changes across country--industry units, 2023--2024}\label{tab:descriptives}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrr}
+\toprule
+Change & Mean & SD & P25 & Median & P75 \\
+\midrule
+AI share (pp) & 6.16 & 6.35 & 1.61 & 4.48 & 9.12 \\
+GVA per hour & 0.61 & 7.69 & $-$2.57 & 0.83 & 4.91 \\
+Total hours & 1.30 & 4.20 & $-$1.05 & 1.00 & 2.94 \\
+Direct GHG & 0.66 & 12.89 & $-$4.24 & 0.13 & 5.47 \\
+Persons employed & 1.19 & 3.89 & $-$0.87 & 0.83 & 2.73 \\
+Real GVA & 1.91 & 7.19 & $-$1.71 & 1.92 & 5.91 \\
+GHG per GVA & $-$1.25 & 14.48 & $-$6.91 & $-$2.02 & 4.94 \\
+GVA per person & 0.71 & 7.57 & $-$2.59 & 1.19 & 4.95 \\
+Hours per person & 0.10 & 1.86 & $-$0.78 & 0.05 & 0.92 \\
+\botrule
+\end{tabular*}
+\footnotetext{Each of 302 units has equal weight. AI is in percentage points (pp). Other changes are 100 times the natural log difference. P25 and P75 denote quartiles. All tables and figures use the Eurostat series listed in Table~\ref{tab:variables}.}
+\end{table}
+
+The mean change in the AI share was 6.16 pp, above the median of 4.48 pp (Table~\ref{tab:descriptives}). Removing national and industry means by joint projection leaves 23.0\% of the original variation and a residual standard deviation of 3.25 pp. A 10 pp contrast is reported for interpretability across studies. It is a large reporting contrast relative to the variation that identifies the slope, about three residual standard deviations, and the linear projection scales smaller contrasts proportionally.
+
+\section{Empirical strategy}\label{sec:strategy}
+
+\subsection{Primary comparison and timing}\label{sec:strategy-primary}
+
+For country $c$, industry $j$ and outcome $Y$, the primary specification S1 is
+\begin{equation}
+100\,\Delta \ln Y_{cj} = \alpha_c + \gamma_j + \beta_Y \left(\Delta \mathit{AI}_{cj} / 10\right) + u_{cj}. \label{eq:s1}
+\end{equation}
+
+Both changes run from 2023 to 2024, with AI measured in pp, so S1 is a single cross-section of changes. Each observation receives unit weight. The slope describes how outcome growth varies with adoption growth after common country and industry changes are accounted for. Differencing removes fixed unit differences in log levels. National developments such as a broad fiscal expansion and Europe-wide industry developments such as a common transport shock are absorbed to the extent that they enter additively. Country-specific sector shocks, changing exporter composition, pre-existing differential trends and investment responses to expected demand remain. A country-specific manufacturing demand shock, for example, could raise orders, hiring and adoption together. The design contains no source of exogenous variation in adoption, and displacement, complementarity, price responses and rebound remain competing explanations that these data cannot distinguish.
+
+The analysis plan was frozen before the relationships were estimated, after separate variable distributions, data support and previous studies had been examined. S1 replaced an earlier proposed baseline that related adoption levels to subsequent growth. Its advantages are the questionnaire match, the common outcome coverage and the removal of persistent level differences. Its costs are simultaneous measurement and the noise introduced by subtracting two survey estimates. The secondary designs use baseline adoption levels in 2023 (B$'$) and 2021 (B). Both outcome windows begin in the survey year, so these designs offer different timing comparisons without establishing strict precedence.
+
+\subsection{Inference and decision rules}\label{sec:strategy-inference}
+
+Errors may be correlated across industries within a country, because national surveys, accounting practices and macroeconomic shocks are shared by the industries of a country, and the clustering level is treated as a design choice~\citep{abadie2023clustering}. Standard errors are clustered by country, with the finite-sample CR1 adjustment and a $t$ reference distribution with 26 degrees of freedom. Country contributions to residual adoption variation imply an effective count of about 19.5 clusters under the design diagnostic. A null-imposed wild cluster bootstrap with Rademacher weights, 9,999 draws and common country signs across observations within each draw is also reported~\citep{cameron2008bootstrap,mackinnon2023cluster}. Both procedures rely on adequate independence across countries, an approximation that common shocks with heterogeneous national incidence can violate. Results with two-way clustering by country and industry~\citep{cameron2011multiway} are reported in the Supplementary Information.
+
+For individual two-sided claims, the Holm adjustment is applied over productivity, hours and absolute GHG separately within each inference procedure, and both adjusted p-values must fall below 0.05. Reported 95\% intervals are marginal CR1 intervals. The joint criterion uses an intersection--union test~\citep{berger1982iut}. Each directional component must pass both the corresponding interval endpoint and a one-sided bootstrap test at 2.5\% on the same design. Productivity must exceed zero, hours must exceed $-$0.50 and emissions must be below zero in the units of Eq.~(\ref{eq:s1}). Requiring every component to pass controls the joint claim when any component null holds. The individual two-sided family answers a separate question.
+
+The hours margin was chosen before estimation as approximately one quarter of median annual hours growth in 2016--2019, about 1.9\%. It is a judgement about materiality for a 10 pp contrast and bounds the hours-growth differential, not the change in hours itself. Failing to detect a decline cannot demonstrate preservation. Narrower and wider margins are also considered, together with the effect of survey error on the comparison. Precision was a concern before the estimates were seen: even under the more optimistic of two planning assumptions, a conventional test had only about 10\% power to establish non-inferiority at a true zero association. The Supplementary Information gives the assumptions and sensitivity checks.
+
+\section{Results}\label{sec:results}
+
+\subsection{Productivity, labour input and direct emissions}\label{sec:results-primary}
+
+\begin{table}[htbp]
+\small
+\caption{Primary associations and accounting components, 2023--2024}\label{tab:primary}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrr}
+\toprule
+Outcome & Slope & SE & 95\% CI & p, C / W & Holm, C / W \\
+\midrule
+GVA per hour & 2.50 & 1.58 & [$-$0.75, 5.75] & 0.125 / 0.120 & 0.376 / 0.361 \\
+Total hours & $-$0.75 & 1.09 & [$-$2.98, 1.48] & 0.496 / 0.551 & 0.496 / 0.551 \\
+Direct GHG & $-$3.45 & 2.51 & [$-$8.62, 1.72] & 0.181 / 0.155 & 0.376 / 0.361 \\
+Persons employed & $-$0.80 & 0.98 & [$-$2.82, 1.21] & 0.420 / 0.478 & --- \\
+Real GVA & 1.75 & 0.94 & [$-$0.19, 3.69] & 0.074 / 0.075 & --- \\
+GHG per GVA & $-$5.20 & 2.83 & [$-$11.01, 0.61] & 0.077 / 0.062 & --- \\
+GVA per person & 2.56 & 1.49 & [$-$0.50, 5.61] & 0.098 / 0.082 & --- \\
+Hours per person & 0.05 & 0.29 & [$-$0.55, 0.66] & 0.854 / 0.853 & --- \\
+\botrule
+\end{tabular*}
+\footnotetext{S1, 302 units, 27 countries, country and industry effects. Slopes and standard errors (SE) use 100 times the log change per 10 pp larger rise in AI use. C denotes country CR1 inference and W the restricted wild cluster bootstrap. P-values are two-sided. The first three rows constitute the primary family. The next four rows are secondary and the final row is exploratory. These five rows receive no family adjustment. Intervals are marginal.}
+\end{table}
+
+A 10 pp larger increase in adoption is associated with 2.50 log points higher productivity growth, 0.75 points lower hours growth and 3.45 points lower emissions growth (Table~\ref{tab:primary}). Here and below, a log point means 100 times a natural log change, approximately a percentage change for small values. All three intervals cross zero, and neither inference method distinguishes any primary association from zero under the individual testing rule. The data therefore do not discriminate between the competing hypotheses H1a and H1b, H2a and H2b, or H4a and H4b.
+
+The hours interval of [$-$2.98, 1.48] is the central constraint on interpretation. It includes stability and declines approaching six times the tolerance. The estimate for persons employed ($-$0.80) is close to the hours estimate, while the estimate for hours per person is near zero, so the data give no indication that the intensive margin adjusted first (H2c). Nor can they establish that adjustment operated through headcount. The hours classification remains inconclusive at margins of 0.25 and 1.00. One-sided bootstrap p-values for the three joint components are 0.064 for productivity, 0.583 for hours against the pre-specified margin and 0.080 for emissions, and each component also fails its interval criterion.
+
+The output estimate of 1.75 and the emissions intensity estimate of $-$5.20 sum to the emissions estimate of $-$3.45. The intensity association has the negative sign anticipated by H3, but its interval includes zero. The two estimates are correlated at $-$0.48, so adding interval endpoints would misrepresent uncertainty. A joint exploratory CR1 test of zero output and intensity slopes gives $p = 0.119$. The productivity estimate combines faster output growth with lower hours growth. As an illustration using point estimates alone, the compatible range from Eq.~(\ref{eq:range}) runs from 2.00 inclusive to 5.20 exclusive, and output at 1.75 falls below its lower limit. These estimated endpoints are themselves uncertain, and their ordering cannot establish that the population slopes violate the criterion.
+
+\subsection{Which industries account for the observed decline in tonnes?}\label{sec:results-tonnes}
+
+The 302 units emitted 1,965.9 million tonnes of CO\textsubscript{2} equivalent in 2023. Emissions fell by 1.98\% in 2024 while aggregate real GVA grew by 1.19 log points. An additive logarithmic mean Divisia index (LMDI) decomposition~\citep{ang2004decomposition,ang2015lmdi} assigns +50.51 million tonnes to output changes and $-$89.39 million to intensity changes (Figure~\ref{fig:lmdi}). Each industry's contribution sums changes in tonnes across countries. This calculation uses no adoption variable.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{Figure_3.pdf}
+\caption{Contributions to the change in direct emissions, 2023--2024. The bars separate output and intensity contributions. Diamonds and the right column give their sum in million tonnes CO\textsubscript{2} equivalent. All 302 units enter. These are accounting totals without sampling intervals. Source: Eurostat, data version v1.}\label{fig:lmdi}
+\end{figure}
+
+Utilities and waste recorded a net decline of 51.6 million tonnes, whereas transport and storage added 16.1 million. The contrast explains how the total fell while mean log emissions growth across equally weighted observations was +0.66: large emitters contribute many more tonnes for the same proportional change. The conditional adoption slope in Table~\ref{tab:primary} answers a third question, because it also removes industry and national developments.
+
+Using a one-log-point tolerance for observed changes, 65 units combined rising output with falling emissions and another 19 combined rising output with stable emissions, the two forms of absolute decoupling distinguished in the Supplementary Information. In 37 units emissions increased despite a sufficiently large decline in intensity, a case of relative decoupling only~\citep{tapio2005decoupling}. A separate descriptive count identifies 41 units with rising productivity, stable or increasing hours and falling emissions, the joint pattern of H5. They comprised 13.6\% of observations, 7.7\% of measured 2019 hours and 22.7\% of 2023 emissions. Their incidence was only weakly related to adoption growth in the exploratory linear probability model, with a slope of 0.59 percentage points per 10 pp and a 95\% interval of [$-$10.55, 11.74]. This classification describes individual histories. It uses a different tolerance and answers a different question from the slope-based joint test.
+
+\subsection{Timing and earlier trends}\label{sec:results-timing}
+
+\begin{table}[htbp]
+\footnotesize
+\caption{Baseline adoption and falsification comparisons}\label{tab:designs}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrr}
+\toprule
+Design & N/G & GVA per hour & Hours & Direct GHG \\
+\midrule
+B$'$ $\cdot$ 2023 level & 305/27 & 1.46 [$-$1.21, 4.13] & 0.52 [$-$1.33, 2.37] & $-$0.96 [$-$4.33, 2.40] \\
+B $\cdot$ 2021 level & 302/27 & 3.76 [$-$0.92, 8.45] & $-$0.67 [$-$3.41, 2.07] & 2.52 [$-$10.27, 15.32] \\
+P1 $\cdot$ earlier growth & 300/27 & 0.20 [$-$1.47, 1.88] & 0.64 [$-$0.26, 1.54] & 0.94 [$-$1.36, 3.24] \\
+B $\cdot$ earlier growth & 302/27 & 3.76 [0.84, 6.67] & $-$0.03 [$-$1.72, 1.66] & $-$0.69 [$-$11.16, 9.77] \\
+\botrule
+\end{tabular*}
+\footnotetext{Entries are slopes [95\% CR1 intervals] in log points per 10 pp. N/G gives observations and country clusters. All include country and industry effects. B$'$ uses growth in 2023--2024 and B cumulative growth in 2021--2024. P1 relates the 2023--2024 adoption change to annualised 2016--2019 growth. The B falsification uses 2021 adoption and cumulative 2016--2019 growth.}
+\end{table}
+
+The shorter baseline design gives a smaller productivity slope and a positive hours slope, whereas the longer design changes the sign of the emissions estimate, and both yield wide intervals (Table~\ref{tab:designs}). More revealingly, industries with higher adoption in 2021 had already experienced faster productivity growth in 2016--2019. To two decimals the coefficient for earlier growth equals that for 2021--2024. The earlier-growth Holm p-values are 0.041 for CR1 and 0.065 for the bootstrap. The warning rule for B, implemented in code before estimation but formally recorded afterwards, flags a concern if either method rejects, and that interpretation is therefore treated as post-estimation. The disagreement between the methods tempers the warning, but the similarity of the estimates makes a growth response to adoption especially difficult to infer from B.
+
+P1 yields no comparable rejection for any primary outcome. Its intervals allow nonzero prior relationships, and even precisely parallel earlier trends would leave open the possibility of country-specific industry shocks in 2023--2024.
+
+\subsection{Sensitivity to coverage, specification and industry class}\label{sec:results-sensitivity}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{Figure_4.pdf}
+\caption{Sensitivity to weighting, coverage and period. Points show slopes and bars show marginal 95\% country CR1 intervals. Diamonds denote S1. Open circles mark weak support. The dashed hours line is $-$0.50. Table~\ref{tab:weights} and Supplementary Table A1 give counts and definitions. S3 stacks two intervals of unequal duration and C spans 2021--2024; their scales refer to whole intervals. Source: Eurostat, data version v1.}\label{fig:sensitivity}
+\end{figure}
+
+No single country or industry deletion changes the primary classification. The direction of the relationship is less stable across designs (Figure~\ref{fig:sensitivity}). Productivity turns negative in the stacked intervals ($-$1.11) and at a finer industry resolution ($-$0.54), where support is weak. Excluding provisional changes raises the productivity estimate to 3.85 [0.21, 7.49] on 234 observations, but the emissions sample then differs, precluding a common-sample conclusion. Exploratory models omitting either set of effects even change the assessment of labour preservation. These differences illustrate the role of the comparison group.
+
+Using all 316 observations with adoption and emissions data yields a GHG slope of $-$3.64 [$-$7.30, 0.01], with a two-sided CR1 p-value of 0.051 and a bootstrap value of 0.009. Adding manufacturing observations with unusually large adoption changes, especially in Luxembourg and Ireland, increases residual exposure variation, while Estonia still accounts for much of the uncertainty. The bootstrap distribution is bimodal, and the methods disagree in 15 of 27 country deletions. Inference on emissions therefore depends on which units are observed, and this sensitivity argues against drawing an environmental conclusion from the larger sample alone.
+
+Exploratory slopes by industry class give no evidence that the associations differ across classes (Supplementary Table A2), and no omnibus equality test rejects at 5\%. The point estimates do not follow the directional part of H6: the emissions slope is $-$3.57 in the 95 units of the energy- and emission-intensive class and $-$9.20 [$-$16.76, $-$1.65] in the 48 units of other manufacturing. An individual interval that excludes zero does not establish a difference between classes.
+
+\subsection{Supplementary evidence on weighting}\label{sec:results-weighting}
+
+\begin{table}[htbp]
+\footnotesize
+\caption{Equal weights and pre-specified size weights}\label{tab:weights}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrr}
+\toprule
+Design & N/G & GVA per hour & Hours & Direct GHG \\
+\midrule
+S1 $\cdot$ equal & 302/27 & 2.50 [$-$0.75, 5.75] & $-$0.75 [$-$2.98, 1.48] & $-$3.45 [$-$8.62, 1.72] \\
+R11a $\cdot$ hours & 300/27 & 3.24 [0.63, 5.86] & $-$1.00 [$-$2.34, 0.34] & $-$4.38 [$-$7.69, $-$1.07] \\
+R11b $\cdot$ specific & 300/27, 302/27 & 3.25 [1.16, 5.34]$^{\dagger}$ & $-$1.00 [$-$2.34, 0.34] & $-$1.77 [$-$7.01, 3.47]$^{\dagger}$ \\
+\botrule
+\end{tabular*}
+\footnotetext{Values are slopes [95\% CR1 intervals] as in Table~\ref{tab:primary}. N/G denotes units and country clusters in column order, showing each distinct pair once. R11a gives each outcome the same 2019 hours weights. R11b uses 2019 real GVA for productivity, hours for hours and GHG for emissions. The first two R11b outcomes use 300 units and the third uses 302. A dagger denotes weak support.}
+\end{table}
+
+Under common hours weights, productivity and emissions meet the individual testing rule within that variant, with Holm-adjusted p-values of 0.034 under CR1 and 0.044 under the bootstrap for each (Table~\ref{tab:weights}). Hours remain inconclusive at $-$1.00 [$-$2.34, 0.34]. Outcome-specific weights give a smaller absolute emissions estimate and preclude a joint test. The choice of weights changes both the relative importance of observations and the fitted country and industry effects~\citep{solon2015weighting}. Each slope is a conditional linear projection, and neither weighted specification directly measures an EU aggregate response or a simple population mean of local slopes.
+
+The precision change was investigated \textbf{after the results had been seen}. On the same 300 observations, hours weighting reduces Ireland's share of squared country scores for hours from 57.4\% to 8.3\% and Estonia's share for emissions from 65.3\% to 3.5\%. A country's score sums its residual adoption times the regression residual in the transformed model, and large scores matter for the clustered variance. For productivity, the ratio of the clustered to the heteroskedasticity-robust standard error rises despite less concentration, so changes in precision have several sources.
+
+In covariance-aware comparisons, the weighted slopes minus their matched equal-weight counterparts are +0.75 for productivity, $-$0.24 for hours and $-$0.94 for emissions, and all three intervals cover zero (Supplementary Table A3). These comparisons are too imprecise to demonstrate a difference or to establish equivalence. The distinction matters because greater precision alone can move a result across a testing threshold.
+
+A second post-results diagnostic examines Eq.~(\ref{eq:nonempty}). The S1 association for emissions per hour is $-$2.70 [$-$8.58, 3.17], and the common hours-weighted association is $-$3.38 [$-$6.53, $-$0.22] (Supplementary Table A4). Only the latter clears the necessary threshold of +0.50 under both methods, and even there the observed hours response fails the non-inferiority test. The weighted evidence leaves the joint conclusion unchanged.
+
+\section{Discussion}\label{sec:discussion}
+
+\subsection{Comparison with previous studies}\label{sec:discussion-comparison}
+
+The productivity estimate points in the same direction as the European evidence of \citet{bick2026mind} and \citet{aldasoro2026ai} and the firm-level associations reviewed in Section~\ref{sec:lit-productivity}, but its interval also includes small negative values, as do the imprecise estimates of \citet{kahrovic2026ai} and \citet{kadarova2026ai}. Because the outcome windows and survey waves overlap with those of earlier European studies, this agreement is not independent confirmation. The interval is wide enough to include both the modest aggregate gains projected by task-based models~\citep{acemoglu2025simple,misch2026europe} and much larger industry differentials, so it does not discriminate between optimistic and cautious views of the productivity potential of AI. The earlier-growth test for design B echoes the firm-level finding that more productive and digitally capable firms select into early adoption~\citep{calvino2026early,aghion2025uses}: industries with higher adoption in 2021 were already on faster productivity paths.
+
+For labour input, the negative point estimates for hours and persons, together with their wide intervals, are compatible both with the displacement evidence from US labour markets~\citep{acemoglu2020robots,bonfiglioli2025commuting} and with the European evidence of stable or rising employment~\citep{dauth2021adjustment,klenert2023robots,albanesi2025europe}, and the data cannot distinguish between them. The contrast with \citet{humlum2025llm} is instructive. Linked administrative data allowed effects larger than 2\% to be ruled out, whereas aggregate survey shares and industry accounts leave declines of almost three log points per 10 pp plausible. Claims that AI diffusion has preserved European employment therefore require more information than the present data provide, and the absence of a significant negative coefficient is not such evidence.
+
+For emissions, the negative intensity estimate agrees in sign with the studies that associate AI with lower energy or emissions intensity~\citep{liu2021energyintensity,li2024firmenergy,xu2023conflict,geise2026energy}, while its imprecision is consistent with the null average reported for EU industries by \citet{he2025sectoral}. The accounting split of the slope shows why intensity alone is insufficient: lower intensity growth is accompanied by faster output growth, so the absolute emissions association is smaller in magnitude than the intensity association. This is the pattern that scale and rebound arguments anticipate~\citep{lange2020digitalization,gillingham2016rebound}, although the estimates do not identify a rebound. The observed tonnes tell a familiar decoupling story. The aggregate absolute decline was concentrated in utilities and waste, reflecting developments in energy supply that the adoption slope does not capture, and in 37 units intensity fell while emissions still rose, consistent with evidence that lower intensity does not guarantee lower tonnes~\citep{smedescu2026hospitality}.
+
+\subsection{Implications for sustainable development policy}\label{sec:discussion-policy}
+
+The data distinguish three economic questions. Did emissions fall while output grew? Across the covered producers they did, with much of the decline concentrated in utilities. Did industries with faster measured AI diffusion improve along all three dimensions relative to their peers? The primary comparison is inconclusive. Would shifting investment towards AI lower emissions while preserving labour demand? The design cannot identify that policy effect.
+
+The first distinction is important for evaluating industrial strategies against the 2030 Agenda. Targets 8.2, 8.4 and 8.5 concern productivity, decoupling and employment respectively, and the results show that progress on one need not imply progress on another within the same industries. A power system that becomes cleaner can reduce aggregate emissions even if AI adoption is concentrated in service industries. Conversely, an industry can report a smaller direct footprint after transferring computation elsewhere. In both cases a policy evaluation based on the adopting industry's emissions intensity alone would misstate the environmental question. A useful monitoring system would report tonnes alongside output and separate direct emissions from purchased electricity and computing services. Similar care is needed for labour. Stable headcount can mask a change in hours, and stable total hours can conceal job losses at some firms and recruitment at others.
+
+For the labour objective, subtracting the estimated output floor from estimated output gives $-$0.25 log points. Algebraically this is the hours slope plus the allowed loss, and it contains precisely the same uncertainty as the hours slope. Shifting its reported interval by the 0.50 margin gives [$-$2.48, 1.98], spanning both a shortfall and room above the floor. The policy-relevant information is the magnitude of the losses still compatible with the data.
+
+The results also qualify what can be inferred from existing productivity evidence. The positive productivity slope is compatible with gains documented at particular workplaces, but translating a task improvement into an industry growth rate requires information on the tasks affected, the share of hours exposed and changes in demand. The longer-window placebo suggests that industries already on different trajectories may adopt at different rates. Neither the favourable weighted signs nor the absence of significant primary estimates justifies a recommendation for or against adoption subsidies.
+
+Three implications for the design of statistics and policy follow nonetheless. First, the twin transition cannot be assessed with intensity indicators alone. Monitoring frameworks for digitalisation and greening~\citep{bruno2026twin} would be more informative if they reported absolute direct emissions, purchased electricity and computing services alongside output and total hours for the same industries. Second, the enterprise survey that underpins European AI statistics measures the share of enterprises, not the share of employment or production exposed. Given the strong size gradient in adoption~\citep{mcelheran2024adoption,umoru2026scaling}, employment-weighted indicators and published sampling variances would make industry comparisons considerably more informative. Third, the results provide no basis for treating the promotion of AI as an instrument of climate policy. Instruments that act directly on emissions, such as the EU Emissions Trading System, have documented reductions without measurable employment losses~\citep{dechezlepretre2023joint}, whereas the association between AI diffusion and direct emissions remains uncertain, and the electricity used for AI computation is recorded at power producers rather than in the adopting industries.
+
+\subsection{Limitations}\label{sec:discussion-limitations}
+
+A short interval reduces the scope for changes in questionnaire content but may capture investment costs before gains emerge~\citep{brynjolfsson2021jcurve}. Subtracting waves can amplify sampling error~\citep{griliches1986errors}, and cell-specific survey variances are unavailable. Under restrictive classical-error assumptions, a separate three-wave diagnostic yields an upper bound of 0.495 on reliability in that diagnostic sample. Mean reversion in genuine adoption changes could invalidate the bound, and no correction is made. Non-classical reporting changes could bias estimates in either direction.
+
+The common sample omits some manufacturing activity and excludes sectors without suitable matches. A comparison across observed groups cannot recover the economy-wide effect of reallocating activity between them. Annual accounts include provisional observations and some imputation. Correlated revisions, small survey cells and only 27 country clusters further limit precision, and the design is particularly ill suited to demonstrating that a modest labour loss can be excluded. The emissions measure covers the direct emissions of resident producers only, so the study gives no estimate of avoided emissions, net climate benefit or rebound. More informative evidence would require repeated comparable waves, survey design information and linked data on establishments, workers and purchases of electricity and computing services.
+
+\section{Conclusions}\label{sec:conclusion}
+
+This study has examined whether the diffusion of AI across European industries in 2023--2024 was associated with the combination of outcomes that sustainable growth requires: higher productivity, preserved labour input and lower direct emissions. The data allow productivity gains and direct emissions reductions alongside several materially different paths for hours. A decline in labour input large enough to matter under the stated margin remains plausible, as does preservation, and the joint criterion is therefore unresolved. Total tonnes show where the observed environmental improvement occurred, while the common-sample estimates show how much uncertainty surrounds its association with diffusion. The illustrative distance between estimated output and its labour threshold adds no independent evidence for a shortfall.
+
+Three conclusions follow for research and policy. First, productivity, labour input and emissions need to be evaluated on common observations, because a favourable result on one dimension carries little information about the others: emissions intensity can fall while tonnes rise, and productivity can rise while hours fall. Second, statements that AI adoption preserves employment should rest on a test that excludes material losses rather than on an insignificant coefficient, and with the current European statistics such a test lacks power. Third, the reduction in direct emissions observed in 2023--2024 was concentrated in utilities and waste and cannot be attributed to AI diffusion on this evidence.
+
+Further work could extend the analysis as comparable survey waves and non-provisional 2025 accounts become available, use survey design information to address measurement error, and link adoption to establishments, workers and purchases of electricity and computing services. Such data would allow the channels set out in the framework, namely displacement, reinstatement, demand, rebound and relocation, to be distinguished rather than only bounded.
+
+\backmatter
+
+\bmhead{Supplementary information}
+
+The online Supplementary Information documents the harmonisation of industries and the construction of the sample, gives further details of inference, precision and the emissions accounting, reports sensitivity and heterogeneity results (Supplementary Tables A1 and A2), presents the post-results exploratory weighting comparisons (Supplementary Tables A3 and A4) and describes the reproduction protocol.
+
+%% \bmhead{Acknowledgements}
+%% [Optional. To be completed by the authors.]
+
+\section*{Declarations}
+
+\bmhead{Funding}
+[To be completed by the authors.]
+
+\bmhead{Competing interests}
+[To be completed by the authors.]
+
+\bmhead{Ethics approval and consent to participate}
+Not applicable. The study uses only published aggregate statistics; it involves no human participants, personal data or animals.
+
+\bmhead{Consent for publication}
+Not applicable.
+
+\bmhead{Data availability}
+The study uses public Eurostat aggregates retrieved on 12 December 2026: enterprise use of artificial intelligence (\href{https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ain2/default/table?lang=en}{isoc\_eb\_ain2}), value added by industry (\href{https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64/default/table?lang=en}{nama\_10\_a64}), domestic employment and hours worked (\href{https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64_e/default/table?lang=en}{nama\_10\_a64\_e}) and air emissions accounts (\href{https://ec.europa.eu/eurostat/databrowser/view/env_ac_ainah_r2/default/table?lang=en}{env\_ac\_ainah\_r2}). Enterprise counts for the structural business statistics check (\href{https://ec.europa.eu/eurostat/databrowser/view/sbs_sc_ovw/default/table?lang=en}{sbs\_sc\_ovw}) were retrieved on 16 December 2026. No confidential microdata were used. The retrieved files with their request records and SHA-256 checksums, the industry and country crosswalks and the processed panels are included in the replication package, which is available at [repository name, persistent identifier and DOI to be added by the authors]. Revisions and the transition from NACE Rev.~2 to Rev.~2.1 can prevent exact recovery of the historical series from a fresh download; exact replication uses the archived files.
+
+\bmhead{Materials availability}
+Not applicable.
+
+\bmhead{Code availability}
+The Python code that verifies the raw files, builds the panel, estimates every model and produces every table and figure is included in the replication package [repository and DOI to be added by the authors]. It runs with Python 3.12 and the pinned dependencies listed in the package; a single command reproduces all results.
+
+\bmhead{Author contributions}
+[To be completed by the authors.]
+
+\bibliography{references}
+
+\end{document}

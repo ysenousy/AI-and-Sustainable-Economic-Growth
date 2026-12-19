@@ -1,0 +1,244 @@
+tau,industry_class,prod_hour,hours,ghg,pattern_J,count,n_units,share
+0.01,E,up,up,up,false,8,95,0.0842105
+0.01,E,up,up,near zero,false,0,95,0
+0.01,E,up,up,down,true,14,95,0.147368
+0.01,E,up,near zero,up,false,5,95,0.0526316
+0.01,E,up,near zero,near zero,false,1,95,0.0105263
+0.01,E,up,near zero,down,true,5,95,0.0526316
+0.01,E,up,down,up,false,6,95,0.0631579
+0.01,E,up,down,near zero,false,1,95,0.0105263
+0.01,E,up,down,down,false,6,95,0.0631579
+0.01,E,near zero,up,up,false,0,95,0
+0.01,E,near zero,up,near zero,false,1,95,0.0105263
+0.01,E,near zero,up,down,false,4,95,0.0421053
+0.01,E,near zero,near zero,up,false,2,95,0.0210526
+0.01,E,near zero,near zero,near zero,false,0,95,0
+0.01,E,near zero,near zero,down,false,4,95,0.0421053
+0.01,E,near zero,down,up,false,2,95,0.0210526
+0.01,E,near zero,down,near zero,false,0,95,0
+0.01,E,near zero,down,down,false,1,95,0.0105263
+0.01,E,down,up,up,false,8,95,0.0842105
+0.01,E,down,up,near zero,false,4,95,0.0421053
+0.01,E,down,up,down,false,8,95,0.0842105
+0.01,E,down,near zero,up,false,3,95,0.0315789
+0.01,E,down,near zero,near zero,false,0,95,0
+0.01,E,down,near zero,down,false,2,95,0.0210526
+0.01,E,down,down,up,false,3,95,0.0315789
+0.01,E,down,down,near zero,false,2,95,0.0210526
+0.01,E,down,down,down,false,5,95,0.0526316
+0.01,M,up,up,up,false,4,48,0.0833333
+0.01,M,up,up,near zero,false,2,48,0.0416667
+0.01,M,up,up,down,true,3,48,0.0625
+0.01,M,up,near zero,up,false,3,48,0.0625
+0.01,M,up,near zero,near zero,false,2,48,0.0416667
+0.01,M,up,near zero,down,true,3,48,0.0625
+0.01,M,up,down,up,false,5,48,0.104167
+0.01,M,up,down,near zero,false,0,48,0
+0.01,M,up,down,down,false,3,48,0.0625
+0.01,M,near zero,up,up,false,0,48,0
+0.01,M,near zero,up,near zero,false,0,48,0
+0.01,M,near zero,up,down,false,0,48,0
+0.01,M,near zero,near zero,up,false,1,48,0.0208333
+0.01,M,near zero,near zero,near zero,false,0,48,0
+0.01,M,near zero,near zero,down,false,1,48,0.0208333
+0.01,M,near zero,down,up,false,1,48,0.0208333
+0.01,M,near zero,down,near zero,false,0,48,0
+0.01,M,near zero,down,down,false,2,48,0.0416667
+0.01,M,down,up,up,false,2,48,0.0416667
+0.01,M,down,up,near zero,false,0,48,0
+0.01,M,down,up,down,false,3,48,0.0625
+0.01,M,down,near zero,up,false,2,48,0.0416667
+0.01,M,down,near zero,near zero,false,0,48,0
+0.01,M,down,near zero,down,false,6,48,0.125
+0.01,M,down,down,up,false,3,48,0.0625
+0.01,M,down,down,near zero,false,0,48,0
+0.01,M,down,down,down,false,2,48,0.0416667
+0.01,S,up,up,up,false,17,159,0.106918
+0.01,S,up,up,near zero,false,3,159,0.0188679
+0.01,S,up,up,down,true,13,159,0.081761
+0.01,S,up,near zero,up,false,11,159,0.0691824
+0.01,S,up,near zero,near zero,false,3,159,0.0188679
+0.01,S,up,near zero,down,true,3,159,0.0188679
+0.01,S,up,down,up,false,15,159,0.0943396
+0.01,S,up,down,near zero,false,2,159,0.0125786
+0.01,S,up,down,down,false,7,159,0.0440252
+0.01,S,near zero,up,up,false,10,159,0.0628931
+0.01,S,near zero,up,near zero,false,2,159,0.0125786
+0.01,S,near zero,up,down,false,6,159,0.0377358
+0.01,S,near zero,near zero,up,false,3,159,0.0188679
+0.01,S,near zero,near zero,near zero,false,2,159,0.0125786
+0.01,S,near zero,near zero,down,false,7,159,0.0440252
+0.01,S,near zero,down,up,false,3,159,0.0188679
+0.01,S,near zero,down,near zero,false,0,159,0
+0.01,S,near zero,down,down,false,2,159,0.0125786
+0.01,S,down,up,up,false,21,159,0.132075
+0.01,S,down,up,near zero,false,3,159,0.0188679
+0.01,S,down,up,down,false,15,159,0.0943396
+0.01,S,down,near zero,up,false,2,159,0.0125786
+0.01,S,down,near zero,near zero,false,1,159,0.00628931
+0.01,S,down,near zero,down,false,3,159,0.0188679
+0.01,S,down,down,up,false,2,159,0.0125786
+0.01,S,down,down,near zero,false,1,159,0.00628931
+0.01,S,down,down,down,false,2,159,0.0125786
+0.005,E,up,up,up,false,11,95,0.115789
+0.005,E,up,up,near zero,false,0,95,0
+0.005,E,up,up,down,true,18,95,0.189474
+0.005,E,up,near zero,up,false,3,95,0.0315789
+0.005,E,up,near zero,near zero,false,0,95,0
+0.005,E,up,near zero,down,true,2,95,0.0210526
+0.005,E,up,down,up,false,7,95,0.0736842
+0.005,E,up,down,near zero,false,1,95,0.0105263
+0.005,E,up,down,down,false,9,95,0.0947368
+0.005,E,near zero,up,up,false,1,95,0.0105263
+0.005,E,near zero,up,near zero,false,0,95,0
+0.005,E,near zero,up,down,false,3,95,0.0315789
+0.005,E,near zero,near zero,up,false,1,95,0.0105263
+0.005,E,near zero,near zero,near zero,false,0,95,0
+0.005,E,near zero,near zero,down,false,0,95,0
+0.005,E,near zero,down,up,false,1,95,0.0105263
+0.005,E,near zero,down,near zero,false,0,95,0
+0.005,E,near zero,down,down,false,1,95,0.0105263
+0.005,E,down,up,up,false,8,95,0.0842105
+0.005,E,down,up,near zero,false,2,95,0.0210526
+0.005,E,down,up,down,false,12,95,0.126316
+0.005,E,down,near zero,up,false,2,95,0.0210526
+0.005,E,down,near zero,near zero,false,0,95,0
+0.005,E,down,near zero,down,false,1,95,0.0105263
+0.005,E,down,down,up,false,5,95,0.0526316
+0.005,E,down,down,near zero,false,1,95,0.0105263
+0.005,E,down,down,down,false,6,95,0.0631579
+0.005,M,up,up,up,false,5,48,0.104167
+0.005,M,up,up,near zero,false,1,48,0.0208333
+0.005,M,up,up,down,true,5,48,0.104167
+0.005,M,up,near zero,up,false,2,48,0.0416667
+0.005,M,up,near zero,near zero,false,1,48,0.0208333
+0.005,M,up,near zero,down,true,2,48,0.0416667
+0.005,M,up,down,up,false,6,48,0.125
+0.005,M,up,down,near zero,false,0,48,0
+0.005,M,up,down,down,false,3,48,0.0625
+0.005,M,near zero,up,up,false,0,48,0
+0.005,M,near zero,up,near zero,false,0,48,0
+0.005,M,near zero,up,down,false,0,48,0
+0.005,M,near zero,near zero,up,false,1,48,0.0208333
+0.005,M,near zero,near zero,near zero,false,0,48,0
+0.005,M,near zero,near zero,down,false,0,48,0
+0.005,M,near zero,down,up,false,0,48,0
+0.005,M,near zero,down,near zero,false,0,48,0
+0.005,M,near zero,down,down,false,3,48,0.0625
+0.005,M,down,up,up,false,3,48,0.0625
+0.005,M,down,up,near zero,false,0,48,0
+0.005,M,down,up,down,false,5,48,0.104167
+0.005,M,down,near zero,up,false,0,48,0
+0.005,M,down,near zero,near zero,false,0,48,0
+0.005,M,down,near zero,down,false,4,48,0.0833333
+0.005,M,down,down,up,false,5,48,0.104167
+0.005,M,down,down,near zero,false,0,48,0
+0.005,M,down,down,down,false,2,48,0.0416667
+0.005,S,up,up,up,false,24,159,0.150943
+0.005,S,up,up,near zero,false,2,159,0.0125786
+0.005,S,up,up,down,true,21,159,0.132075
+0.005,S,up,near zero,up,false,4,159,0.0251572
+0.005,S,up,near zero,near zero,false,1,159,0.00628931
+0.005,S,up,near zero,down,true,0,159,0
+0.005,S,up,down,up,false,21,159,0.132075
+0.005,S,up,down,near zero,false,1,159,0.00628931
+0.005,S,up,down,down,false,9,159,0.0566038
+0.005,S,near zero,up,up,false,4,159,0.0251572
+0.005,S,near zero,up,near zero,false,1,159,0.00628931
+0.005,S,near zero,up,down,false,4,159,0.0251572
+0.005,S,near zero,near zero,up,false,1,159,0.00628931
+0.005,S,near zero,near zero,near zero,false,1,159,0.00628931
+0.005,S,near zero,near zero,down,false,4,159,0.0251572
+0.005,S,near zero,down,up,false,3,159,0.0188679
+0.005,S,near zero,down,near zero,false,0,159,0
+0.005,S,near zero,down,down,false,3,159,0.0188679
+0.005,S,down,up,up,false,25,159,0.157233
+0.005,S,down,up,near zero,false,2,159,0.0125786
+0.005,S,down,up,down,false,19,159,0.119497
+0.005,S,down,near zero,up,false,1,159,0.00628931
+0.005,S,down,near zero,near zero,false,0,159,0
+0.005,S,down,near zero,down,false,2,159,0.0125786
+0.005,S,down,down,up,false,2,159,0.0125786
+0.005,S,down,down,near zero,false,0,159,0
+0.005,S,down,down,down,false,4,159,0.0251572
+0.02,E,up,up,up,false,5,95,0.0526316
+0.02,E,up,up,near zero,false,1,95,0.0105263
+0.02,E,up,up,down,true,4,95,0.0421053
+0.02,E,up,near zero,up,false,8,95,0.0842105
+0.02,E,up,near zero,near zero,false,6,95,0.0631579
+0.02,E,up,near zero,down,true,12,95,0.126316
+0.02,E,up,down,up,false,2,95,0.0210526
+0.02,E,up,down,near zero,false,1,95,0.0105263
+0.02,E,up,down,down,false,4,95,0.0421053
+0.02,E,near zero,up,up,false,2,95,0.0210526
+0.02,E,near zero,up,near zero,false,1,95,0.0105263
+0.02,E,near zero,up,down,false,6,95,0.0631579
+0.02,E,near zero,near zero,up,false,4,95,0.0421053
+0.02,E,near zero,near zero,near zero,false,0,95,0
+0.02,E,near zero,near zero,down,false,7,95,0.0736842
+0.02,E,near zero,down,up,false,1,95,0.0105263
+0.02,E,near zero,down,near zero,false,1,95,0.0105263
+0.02,E,near zero,down,down,false,2,95,0.0210526
+0.02,E,down,up,up,false,4,95,0.0421053
+0.02,E,down,up,near zero,false,4,95,0.0421053
+0.02,E,down,up,down,false,7,95,0.0736842
+0.02,E,down,near zero,up,false,3,95,0.0315789
+0.02,E,down,near zero,near zero,false,4,95,0.0421053
+0.02,E,down,near zero,down,false,2,95,0.0210526
+0.02,E,down,down,up,false,2,95,0.0210526
+0.02,E,down,down,near zero,false,0,95,0
+0.02,E,down,down,down,false,2,95,0.0210526
+0.02,M,up,up,up,false,0,48,0
+0.02,M,up,up,near zero,false,1,48,0.0208333
+0.02,M,up,up,down,true,1,48,0.0208333
+0.02,M,up,near zero,up,false,6,48,0.125
+0.02,M,up,near zero,near zero,false,4,48,0.0833333
+0.02,M,up,near zero,down,true,3,48,0.0625
+0.02,M,up,down,up,false,2,48,0.0416667
+0.02,M,up,down,near zero,false,0,48,0
+0.02,M,up,down,down,false,2,48,0.0416667
+0.02,M,near zero,up,up,false,1,48,0.0208333
+0.02,M,near zero,up,near zero,false,1,48,0.0208333
+0.02,M,near zero,up,down,false,0,48,0
+0.02,M,near zero,near zero,up,false,3,48,0.0625
+0.02,M,near zero,near zero,near zero,false,1,48,0.0208333
+0.02,M,near zero,near zero,down,false,4,48,0.0833333
+0.02,M,near zero,down,up,false,0,48,0
+0.02,M,near zero,down,near zero,false,0,48,0
+0.02,M,near zero,down,down,false,2,48,0.0416667
+0.02,M,down,up,up,false,2,48,0.0416667
+0.02,M,down,up,near zero,false,0,48,0
+0.02,M,down,up,down,false,1,48,0.0208333
+0.02,M,down,near zero,up,false,3,48,0.0625
+0.02,M,down,near zero,near zero,false,1,48,0.0208333
+0.02,M,down,near zero,down,false,6,48,0.125
+0.02,M,down,down,up,false,2,48,0.0416667
+0.02,M,down,down,near zero,false,1,48,0.0208333
+0.02,M,down,down,down,false,1,48,0.0208333
+0.02,S,up,up,up,false,10,159,0.0628931
+0.02,S,up,up,near zero,false,9,159,0.0566038
+0.02,S,up,up,down,true,4,159,0.0251572
+0.02,S,up,near zero,up,false,10,159,0.0628931
+0.02,S,up,near zero,near zero,false,5,159,0.0314465
+0.02,S,up,near zero,down,true,5,159,0.0314465
+0.02,S,up,down,up,false,11,159,0.0691824
+0.02,S,up,down,near zero,false,3,159,0.0188679
+0.02,S,up,down,down,false,3,159,0.0188679
+0.02,S,near zero,up,up,false,10,159,0.0628931
+0.02,S,near zero,up,near zero,false,5,159,0.0314465
+0.02,S,near zero,up,down,false,4,159,0.0251572
+0.02,S,near zero,near zero,up,false,16,159,0.100629
+0.02,S,near zero,near zero,near zero,false,7,159,0.0440252
+0.02,S,near zero,near zero,down,false,15,159,0.0943396
+0.02,S,near zero,down,up,false,1,159,0.00628931
+0.02,S,near zero,down,near zero,false,1,159,0.00628931
+0.02,S,near zero,down,down,false,2,159,0.0125786
+0.02,S,down,up,up,false,17,159,0.106918
+0.02,S,down,up,near zero,false,1,159,0.00628931
+0.02,S,down,up,down,false,8,159,0.0503145
+0.02,S,down,near zero,up,false,3,159,0.0188679
+0.02,S,down,near zero,near zero,false,2,159,0.0125786
+0.02,S,down,near zero,down,false,7,159,0.0440252
+0.02,S,down,down,up,false,0,159,0
+0.02,S,down,down,near zero,false,0,159,0
+0.02,S,down,down,down,false,0,159,0

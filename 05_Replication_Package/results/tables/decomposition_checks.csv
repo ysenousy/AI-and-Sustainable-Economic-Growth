@@ -1,0 +1,12 @@
+check,n_checked,n_failed,result,detail
+data version verified,115,0,pass,v1
+econometrics outputs match results/econometrics_outputs_manifest.csv,1,0,pass,
+no year after 2024 in any input (2025 rows removed),10,0,pass,324 rows of 2025 removed
+rebuilt S1 sample identical to the econometrics-stage S1 sample (sample hash),302,0,pass,d90b8aed2e1645d8fe527fb7404034d41fa53bb825292705d84148de3a4691e3
+"unit contributions reconstruct the observed GHG change (relative to the larger endpoint, tolerance 1e-9)",313,0,pass,largest relative residual 4.6e-17
+summed contributions reconstruct every aggregate change,86,0,pass,largest relative residual 1.1e-16
+re-estimated S1 coefficients and bootstrap p-values equal the econometrics-stage values,9,0,pass,"estimate, CR1 SE, bootstrap p for GHG, real GVA, GHG intensity"
+"coefficient identity GHG = real GVA + GHG intensity (same sample, regressor, effects, weights)",1,0,pass,gap 8.7e-19
+CR1 variance identity Var(GHG) = Var(GVA) + Var(intensity) + 2 Cov,1,0,pass,gap 1.7e-21
+recomputed joint classification reproduces the econometrics-stage cell counts,81,0,pass,
+decoupling classes exhaustive and exclusive (counts sum to units in every group and threshold),24,0,pass,

@@ -1,0 +1,10 @@
+check,n_checked,n_failed,result,detail
+data version verified (every recorded file matches its SHA-256),115,0,pass,v1
+deferred designs refused by the eligibility guard,4,0,pass,refused: S2 A A2 T25
+TAR exposure refused by the eligibility guard,1,0,pass,
+no year after 2024 in any estimation input (2025 rows removed before samples are built),10,0,pass,324 main-sample rows of 2025 removed
+designs estimated here are eligible; the eligible robustness designs are left to the robustness stage,5,0,pass,robustness stage: S3 C A_to2024 A2_to2024
+"S1 common sample is 302 units, 27 country clusters, 12 industries",3,0,pass,"302 units, 27 clusters, 12 industries"
+"estimated samples reproduce the design diagnostics (n, identifying variation, G*)",5,0,pass,S1 B_prime B P1 B_placebo
+"accounting identities hold across coefficients from identical samples, regressors and weights",20,0,pass,largest gap 8.7e-19
+R9 pre-period control run only for outcomes whose P1 test rejects,3,0,pass,not triggered

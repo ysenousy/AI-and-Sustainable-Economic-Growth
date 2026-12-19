@@ -1,0 +1,91 @@
+sample,metric,value
+main,units (country x group),324
+main,countries,27
+main,groups,12
+main,units with AI headline in 0 of the 3 provisionally comparable waves,1
+main,units with AI headline in 1 of the 3 provisionally comparable waves,1
+main,units with AI headline in 2 of the 3 provisionally comparable waves,10
+main,units with AI headline in 3 of the 3 provisionally comparable waves,312
+main,units with AI headline in 0 of all 4 waves,1
+main,units with AI headline in 1 of all 4 waves,0
+main,units with AI headline in 2 of all 4 waves,3
+main,units with AI headline in 3 of all 4 waves,12
+main,units with AI headline in 4 of all 4 waves,308
+main,units with AI and all core contemporaneous changes in 0 of the 3 provisionally comparable waves,14
+main,units with AI and all core contemporaneous changes in 1 of the 3 provisionally comparable waves,2
+main,units with AI and all core contemporaneous changes in 2 of the 3 provisionally comparable waves,12
+main,units with AI and all core contemporaneous changes in 3 of the 3 provisionally comparable waves,296
+main,countries (clusters) in the contemporaneous joint sample of the provisionally comparable waves,27
+main,groups in the contemporaneous joint sample of the provisionally comparable waves,12
+national_incl_L68,units (country x group),351
+national_incl_L68,countries,27
+national_incl_L68,groups,13
+national_incl_L68,units with AI headline in 0 of the 3 provisionally comparable waves,2
+national_incl_L68,units with AI headline in 1 of the 3 provisionally comparable waves,2
+national_incl_L68,units with AI headline in 2 of the 3 provisionally comparable waves,14
+national_incl_L68,units with AI headline in 3 of the 3 provisionally comparable waves,333
+national_incl_L68,units with AI headline in 0 of all 4 waves,2
+national_incl_L68,units with AI headline in 1 of all 4 waves,0
+national_incl_L68,units with AI headline in 2 of all 4 waves,5
+national_incl_L68,units with AI headline in 3 of all 4 waves,18
+national_incl_L68,units with AI headline in 4 of all 4 waves,326
+national_incl_L68,units with AI and all core contemporaneous changes in 0 of the 3 provisionally comparable waves,15
+national_incl_L68,units with AI and all core contemporaneous changes in 1 of the 3 provisionally comparable waves,3
+national_incl_L68,units with AI and all core contemporaneous changes in 2 of the 3 provisionally comparable waves,16
+national_incl_L68,units with AI and all core contemporaneous changes in 3 of the 3 provisionally comparable waves,317
+national_incl_L68,countries (clusters) in the contemporaneous joint sample of the provisionally comparable waves,27
+national_incl_L68,groups in the contemporaneous joint sample of the provisionally comparable waves,13
+detailed,units (country x group),783
+detailed,countries,27
+detailed,groups,29
+detailed,units with AI headline in 0 of the 3 provisionally comparable waves,103
+detailed,units with AI headline in 1 of the 3 provisionally comparable waves,53
+detailed,units with AI headline in 2 of the 3 provisionally comparable waves,45
+detailed,units with AI headline in 3 of the 3 provisionally comparable waves,582
+detailed,units with AI headline in 0 of all 4 waves,82
+detailed,units with AI headline in 1 of all 4 waves,49
+detailed,units with AI headline in 2 of all 4 waves,44
+detailed,units with AI headline in 3 of all 4 waves,67
+detailed,units with AI headline in 4 of all 4 waves,541
+detailed,units with AI and all core contemporaneous changes in 0 of the 3 provisionally comparable waves,164
+detailed,units with AI and all core contemporaneous changes in 1 of the 3 provisionally comparable waves,55
+detailed,units with AI and all core contemporaneous changes in 2 of the 3 provisionally comparable waves,44
+detailed,units with AI and all core contemporaneous changes in 3 of the 3 provisionally comparable waves,520
+detailed,countries (clusters) in the contemporaneous joint sample of the provisionally comparable waves,27
+detailed,groups in the contemporaneous joint sample of the provisionally comparable waves,29
+main_outcomes_to_2024,units (country x group),324
+main_outcomes_to_2024,countries,27
+main_outcomes_to_2024,groups,12
+main_outcomes_to_2024,units with AI headline in 0 of the 3 provisionally comparable waves,1
+main_outcomes_to_2024,units with AI headline in 1 of the 3 provisionally comparable waves,1
+main_outcomes_to_2024,units with AI headline in 2 of the 3 provisionally comparable waves,10
+main_outcomes_to_2024,units with AI headline in 3 of the 3 provisionally comparable waves,312
+main_outcomes_to_2024,units with AI headline in 0 of all 4 waves,1
+main_outcomes_to_2024,units with AI headline in 1 of all 4 waves,0
+main_outcomes_to_2024,units with AI headline in 2 of all 4 waves,3
+main_outcomes_to_2024,units with AI headline in 3 of all 4 waves,12
+main_outcomes_to_2024,units with AI headline in 4 of all 4 waves,308
+main_outcomes_to_2024,units with AI and all core contemporaneous changes in 0 of the 3 provisionally comparable waves,14
+main_outcomes_to_2024,units with AI and all core contemporaneous changes in 1 of the 3 provisionally comparable waves,2
+main_outcomes_to_2024,units with AI and all core contemporaneous changes in 2 of the 3 provisionally comparable waves,12
+main_outcomes_to_2024,units with AI and all core contemporaneous changes in 3 of the 3 provisionally comparable waves,296
+main_outcomes_to_2024,countries (clusters) in the contemporaneous joint sample of the provisionally comparable waves,27
+main_outcomes_to_2024,groups in the contemporaneous joint sample of the provisionally comparable waves,12
+main_excl_NL,units (country x group),312
+main_excl_NL,countries,26
+main_excl_NL,groups,12
+main_excl_NL,units with AI headline in 0 of the 3 provisionally comparable waves,1
+main_excl_NL,units with AI headline in 1 of the 3 provisionally comparable waves,1
+main_excl_NL,units with AI headline in 2 of the 3 provisionally comparable waves,10
+main_excl_NL,units with AI headline in 3 of the 3 provisionally comparable waves,300
+main_excl_NL,units with AI headline in 0 of all 4 waves,1
+main_excl_NL,units with AI headline in 1 of all 4 waves,0
+main_excl_NL,units with AI headline in 2 of all 4 waves,3
+main_excl_NL,units with AI headline in 3 of all 4 waves,12
+main_excl_NL,units with AI headline in 4 of all 4 waves,296
+main_excl_NL,units with AI and all core contemporaneous changes in 0 of the 3 provisionally comparable waves,14
+main_excl_NL,units with AI and all core contemporaneous changes in 1 of the 3 provisionally comparable waves,2
+main_excl_NL,units with AI and all core contemporaneous changes in 2 of the 3 provisionally comparable waves,12
+main_excl_NL,units with AI and all core contemporaneous changes in 3 of the 3 provisionally comparable waves,284
+main_excl_NL,countries (clusters) in the contemporaneous joint sample of the provisionally comparable waves,26
+main_excl_NL,groups in the contemporaneous joint sample of the provisionally comparable waves,12

@@ -1,0 +1,601 @@
+outcome,measure,status,bootstrap,bootstrap_role,margin,assumed_reliability,threshold,cr1_condition,boot_p_greater,passes
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.01,-5e-06,false,0.725473,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.02,-1e-05,false,0.723572,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.03,-1.5e-05,false,0.721872,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.04,-2e-05,false,0.720472,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.05,-2.5e-05,false,0.719372,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.06,-3e-05,false,0.718672,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.07,-3.5e-05,false,0.717472,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.08,-4e-05,false,0.716072,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.09,-4.5e-05,false,0.713971,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.1,-5e-05,false,0.712571,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.11,-5.5e-05,false,0.710571,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.12,-6e-05,false,0.709271,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.13,-6.5e-05,false,0.707771,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.14,-7e-05,false,0.706371,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.15,-7.5e-05,false,0.70447,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.16,-8e-05,false,0.70227,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.17,-8.5e-05,false,0.70057,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.18,-9e-05,false,0.69957,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.19,-9.5e-05,false,0.69827,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.2,-0.0001,false,0.69697,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.21,-0.000105,false,0.69577,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.22,-0.00011,false,0.694069,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.23,-0.000115,false,0.692669,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.24,-0.00012,false,0.691169,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.25,-0.000125,false,0.689669,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.26,-0.00013,false,0.688669,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.27,-0.000135,false,0.687269,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.28,-0.00014,false,0.685869,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.29,-0.000145,false,0.685269,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.3,-0.00015,false,0.683968,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.31,-0.000155,false,0.682268,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.32,-0.00016,false,0.681368,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.33,-0.000165,false,0.680268,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.34,-0.00017,false,0.678868,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.35,-0.000175,false,0.678068,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.36,-0.00018,false,0.675868,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.37,-0.000185,false,0.674867,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.38,-0.00019,false,0.673167,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.39,-0.000195,false,0.671767,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.4,-0.0002,false,0.670267,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.41,-0.000205,false,0.668667,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.42,-0.00021,false,0.667267,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.43,-0.000215,false,0.666167,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.44,-0.00022,false,0.664666,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.45,-0.000225,false,0.663166,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.46,-0.00023,false,0.662366,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.47,-0.000235,false,0.660866,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.48,-0.00024,false,0.659366,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.49,-0.000245,false,0.658266,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.5,-0.00025,false,0.656766,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.51,-0.000255,false,0.655466,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.52,-0.00026,false,0.654165,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.53,-0.000265,false,0.652565,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.54,-0.00027,false,0.651265,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.55,-0.000275,false,0.649365,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.56,-0.00028,false,0.647465,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.57,-0.000285,false,0.646365,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.58,-0.00029,false,0.645265,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.59,-0.000295,false,0.643964,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.6,-0.0003,false,0.642564,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.61,-0.000305,false,0.641064,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.62,-0.00031,false,0.639664,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.63,-0.000315,false,0.638264,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.64,-0.00032,false,0.637064,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.65,-0.000325,false,0.636364,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.66,-0.00033,false,0.634763,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.67,-0.000335,false,0.633163,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.68,-0.00034,false,0.631863,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.69,-0.000345,false,0.630863,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.7,-0.00035,false,0.629063,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.71,-0.000355,false,0.628163,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.72,-0.00036,false,0.626963,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.73,-0.000365,false,0.625663,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.74,-0.00037,false,0.623762,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.75,-0.000375,false,0.622262,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.76,-0.00038,false,0.619862,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.77,-0.000385,false,0.618262,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.78,-0.00039,false,0.616862,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.79,-0.000395,false,0.615462,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.8,-0.0004,false,0.614061,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.81,-0.000405,false,0.612361,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.82,-0.00041,false,0.611661,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.83,-0.000415,false,0.610161,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.84,-0.00042,false,0.608461,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.85,-0.000425,false,0.606361,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.86,-0.00043,false,0.60446,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.87,-0.000435,false,0.60286,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.88,-0.00044,false,0.60186,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.89,-0.000445,false,0.60036,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.9,-0.00045,false,0.59876,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.91,-0.000455,false,0.59776,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.92,-0.00046,false,0.59606,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.93,-0.000465,false,0.593559,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.94,-0.00047,false,0.591659,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.95,-0.000475,false,0.590659,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.96,-0.00048,false,0.588959,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.97,-0.000485,false,0.587159,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.98,-0.00049,false,0.585459,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,0.99,-0.000495,false,0.584158,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.0005,1,-0.0005,false,0.583058,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.01,-2.5e-06,false,0.726273,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.02,-5e-06,false,0.725473,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.03,-7.5e-06,false,0.724872,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.04,-1e-05,false,0.723572,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.05,-1.25e-05,false,0.722772,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.06,-1.5e-05,false,0.721872,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.07,-1.75e-05,false,0.721472,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.08,-2e-05,false,0.720472,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.09,-2.25e-05,false,0.719572,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.1,-2.5e-05,false,0.719372,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.11,-2.75e-05,false,0.719172,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.12,-3e-05,false,0.718672,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.13,-3.25e-05,false,0.718372,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.14,-3.5e-05,false,0.717472,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.15,-3.75e-05,false,0.716572,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.16,-4e-05,false,0.716072,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.17,-4.25e-05,false,0.715172,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.18,-4.5e-05,false,0.713971,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.19,-4.75e-05,false,0.712971,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.2,-5e-05,false,0.712571,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.21,-5.25e-05,false,0.711971,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.22,-5.5e-05,false,0.710571,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.23,-5.75e-05,false,0.709871,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.24,-6e-05,false,0.709271,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.25,-6.25e-05,false,0.708671,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.26,-6.5e-05,false,0.707771,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.27,-6.75e-05,false,0.707171,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.28,-7e-05,false,0.706371,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.29,-7.25e-05,false,0.705571,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.3,-7.5e-05,false,0.70447,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.31,-7.75e-05,false,0.70327,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.32,-8e-05,false,0.70227,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.33,-8.25e-05,false,0.70127,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.34,-8.5e-05,false,0.70057,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.35,-8.75e-05,false,0.69997,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.36,-9e-05,false,0.69957,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.37,-9.25e-05,false,0.69927,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.38,-9.5e-05,false,0.69827,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.39,-9.75e-05,false,0.69737,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.4,-0.0001,false,0.69697,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.41,-0.0001025,false,0.69627,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.42,-0.000105,false,0.69577,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.43,-0.0001075,false,0.694669,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.44,-0.00011,false,0.694069,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.45,-0.0001125,false,0.693369,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.46,-0.000115,false,0.692669,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.47,-0.0001175,false,0.691769,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.48,-0.00012,false,0.691169,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.49,-0.0001225,false,0.690369,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.5,-0.000125,false,0.689669,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.51,-0.0001275,false,0.689369,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.52,-0.00013,false,0.688669,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.53,-0.0001325,false,0.688269,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.54,-0.000135,false,0.687269,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.55,-0.0001375,false,0.686669,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.56,-0.00014,false,0.685869,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.57,-0.0001425,false,0.685669,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.58,-0.000145,false,0.685269,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.59,-0.0001475,false,0.684668,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.6,-0.00015,false,0.683968,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.61,-0.0001525,false,0.682968,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.62,-0.000155,false,0.682268,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.63,-0.0001575,false,0.681768,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.64,-0.00016,false,0.681368,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.65,-0.0001625,false,0.680868,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.66,-0.000165,false,0.680268,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.67,-0.0001675,false,0.679468,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.68,-0.00017,false,0.678868,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.69,-0.0001725,false,0.678368,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.7,-0.000175,false,0.678068,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.71,-0.0001775,false,0.676868,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.72,-0.00018,false,0.675868,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.73,-0.0001825,false,0.675468,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.74,-0.000185,false,0.674867,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.75,-0.0001875,false,0.673867,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.76,-0.00019,false,0.673167,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.77,-0.0001925,false,0.672667,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.78,-0.000195,false,0.671767,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.79,-0.0001975,false,0.670967,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.8,-0.0002,false,0.670267,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.81,-0.0002025,false,0.669467,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.82,-0.000205,false,0.668667,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.83,-0.0002075,false,0.667967,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.84,-0.00021,false,0.667267,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.85,-0.0002125,false,0.666367,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.86,-0.000215,false,0.666167,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.87,-0.0002175,false,0.665367,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.88,-0.00022,false,0.664666,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.89,-0.0002225,false,0.663866,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.9,-0.000225,false,0.663166,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.91,-0.0002275,false,0.662766,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.92,-0.00023,false,0.662366,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.93,-0.0002325,false,0.661866,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.94,-0.000235,false,0.660866,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.95,-0.0002375,false,0.660166,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.96,-0.00024,false,0.659366,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.97,-0.0002425,false,0.658866,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.98,-0.000245,false,0.658266,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,0.99,-0.0002475,false,0.657466,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.00025,1,-0.00025,false,0.656766,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.01,-1e-05,false,0.723572,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.02,-2e-05,false,0.720472,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.03,-3e-05,false,0.718672,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.04,-4e-05,false,0.716072,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.05,-5e-05,false,0.712571,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.06,-6e-05,false,0.709271,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.07,-7e-05,false,0.706371,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.08,-8e-05,false,0.70227,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.09,-9e-05,false,0.69957,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.1,-0.0001,false,0.69697,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.11,-0.00011,false,0.694069,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.12,-0.00012,false,0.691169,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.13,-0.00013,false,0.688669,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.14,-0.00014,false,0.685869,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.15,-0.00015,false,0.683968,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.16,-0.00016,false,0.681368,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.17,-0.00017,false,0.678868,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.18,-0.00018,false,0.675868,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.19,-0.00019,false,0.673167,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.2,-0.0002,false,0.670267,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.21,-0.00021,false,0.667267,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.22,-0.00022,false,0.664666,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.23,-0.00023,false,0.662366,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.24,-0.00024,false,0.659366,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.25,-0.00025,false,0.656766,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.26,-0.00026,false,0.654165,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.27,-0.00027,false,0.651265,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.28,-0.00028,false,0.647465,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.29,-0.00029,false,0.645265,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.3,-0.0003,false,0.642564,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.31,-0.00031,false,0.639664,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.32,-0.00032,false,0.637064,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.33,-0.00033,false,0.634763,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.34,-0.00034,false,0.631863,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.35,-0.00035,false,0.629063,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.36,-0.00036,false,0.626963,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.37,-0.00037,false,0.623762,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.38,-0.00038,false,0.619862,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.39,-0.00039,false,0.616862,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.4,-0.0004,false,0.614061,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.41,-0.00041,false,0.611661,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.42,-0.00042,false,0.608461,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.43,-0.00043,false,0.60446,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.44,-0.00044,false,0.60186,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.45,-0.00045,false,0.59876,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.46,-0.00046,false,0.59606,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.47,-0.00047,false,0.591659,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.48,-0.00048,false,0.588959,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.49,-0.00049,false,0.585459,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.5,-0.0005,false,0.583058,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.51,-0.00051,false,0.580458,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.52,-0.00052,false,0.577558,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.53,-0.00053,false,0.574657,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.54,-0.00054,false,0.572357,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.55,-0.00055,false,0.569057,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.56,-0.00056,false,0.566057,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.57,-0.00057,false,0.563856,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.58,-0.00058,false,0.560856,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.59,-0.00059,false,0.558356,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.6,-0.0006,false,0.553155,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.61,-0.00061,false,0.550055,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.62,-0.00062,false,0.546955,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.63,-0.00063,false,0.543854,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.64,-0.00064,false,0.540254,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.65,-0.00065,false,0.537254,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.66,-0.00066,false,0.534553,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.67,-0.00067,false,0.531453,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.68,-0.00068,false,0.527753,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.69,-0.00069,false,0.524552,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.7,-0.0007,false,0.520852,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.71,-0.00071,false,0.517552,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.72,-0.00072,false,0.514251,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.73,-0.00073,false,0.510651,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.74,-0.00074,false,0.507451,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.75,-0.00075,false,0.50405,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.76,-0.00076,false,0.50115,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.77,-0.00077,false,0.49845,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.78,-0.00078,false,0.494949,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.79,-0.00079,false,0.492349,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.8,-0.0008,false,0.488849,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.81,-0.00081,false,0.484748,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.82,-0.00082,false,0.481748,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.83,-0.00083,false,0.478148,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.84,-0.00084,false,0.473747,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.85,-0.00085,false,0.470547,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.86,-0.00086,false,0.466447,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.87,-0.00087,false,0.463246,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.88,-0.00088,false,0.458846,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.89,-0.00089,false,0.455846,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.9,-0.0009,false,0.452845,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.91,-0.00091,false,0.448545,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.92,-0.00092,false,0.444944,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.93,-0.00093,false,0.442944,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.94,-0.00094,false,0.439644,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.95,-0.00095,false,0.436744,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.96,-0.00096,false,0.432543,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.97,-0.00097,false,0.428843,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.98,-0.00098,false,0.425943,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,0.99,-0.00099,false,0.422942,false
+hours,Hours worked (labour input),pre-specified claim: labour input,rademacher,claim,0.001,1,-0.001,false,0.419242,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.01,-5e-06,false,0.762576,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.02,-1e-05,false,0.761176,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.03,-1.5e-05,false,0.759076,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.04,-2e-05,false,0.758476,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.05,-2.5e-05,false,0.756576,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.06,-3e-05,false,0.755076,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.07,-3.5e-05,false,0.753475,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.08,-4e-05,false,0.751975,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.09,-4.5e-05,false,0.750675,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.1,-5e-05,false,0.749275,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.11,-5.5e-05,false,0.747975,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.12,-6e-05,false,0.746475,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.13,-6.5e-05,false,0.745175,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.14,-7e-05,false,0.743174,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.15,-7.5e-05,false,0.741374,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.16,-8e-05,false,0.739874,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.17,-8.5e-05,false,0.737774,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.18,-9e-05,false,0.736074,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.19,-9.5e-05,false,0.735174,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.2,-0.0001,false,0.733173,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.21,-0.000105,false,0.732173,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.22,-0.00011,false,0.730273,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.23,-0.000115,false,0.729673,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.24,-0.00012,false,0.728473,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.25,-0.000125,false,0.727173,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.26,-0.00013,false,0.725373,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.27,-0.000135,false,0.723972,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.28,-0.00014,false,0.722272,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.29,-0.000145,false,0.720272,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.3,-0.00015,false,0.719072,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.31,-0.000155,false,0.717672,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.32,-0.00016,false,0.716672,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.33,-0.000165,false,0.715072,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.34,-0.00017,false,0.713871,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.35,-0.000175,false,0.713171,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.36,-0.00018,false,0.712071,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.37,-0.000185,false,0.711171,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.38,-0.00019,false,0.709871,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.39,-0.000195,false,0.708371,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.4,-0.0002,false,0.706971,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.41,-0.000205,false,0.705171,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.42,-0.00021,false,0.70327,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.43,-0.000215,false,0.70207,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.44,-0.00022,false,0.70057,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.45,-0.000225,false,0.69907,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.46,-0.00023,false,0.69747,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.47,-0.000235,false,0.69547,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.48,-0.00024,false,0.694269,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.49,-0.000245,false,0.693269,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.5,-0.00025,false,0.690969,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.51,-0.000255,false,0.689869,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.52,-0.00026,false,0.688369,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.53,-0.000265,false,0.687069,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.54,-0.00027,false,0.685469,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.55,-0.000275,false,0.684568,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.56,-0.00028,false,0.683268,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.57,-0.000285,false,0.682068,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.58,-0.00029,false,0.681168,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.59,-0.000295,false,0.680168,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.6,-0.0003,false,0.678568,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.61,-0.000305,false,0.676768,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.62,-0.00031,false,0.675368,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.63,-0.000315,false,0.673967,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.64,-0.00032,false,0.672067,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.65,-0.000325,false,0.670467,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.66,-0.00033,false,0.668367,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.67,-0.000335,false,0.667167,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.68,-0.00034,false,0.665267,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.69,-0.000345,false,0.662866,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.7,-0.00035,false,0.661466,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.71,-0.000355,false,0.659666,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.72,-0.00036,false,0.658066,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.73,-0.000365,false,0.656566,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.74,-0.00037,false,0.655166,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.75,-0.000375,false,0.652665,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.76,-0.00038,false,0.651265,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.77,-0.000385,false,0.649765,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.78,-0.00039,false,0.648465,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.79,-0.000395,false,0.646965,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.8,-0.0004,false,0.645365,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.81,-0.000405,false,0.644164,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.82,-0.00041,false,0.642064,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.83,-0.000415,false,0.641064,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.84,-0.00042,false,0.639064,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.85,-0.000425,false,0.637364,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.86,-0.00043,false,0.635364,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.87,-0.000435,false,0.633863,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.88,-0.00044,false,0.631463,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.89,-0.000445,false,0.629863,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.9,-0.00045,false,0.628263,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.91,-0.000455,false,0.627163,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.92,-0.00046,false,0.625363,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.93,-0.000465,false,0.623662,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.94,-0.00047,false,0.622162,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.95,-0.000475,false,0.620362,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.96,-0.00048,false,0.617762,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.97,-0.000485,false,0.616362,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.98,-0.00049,false,0.614961,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,0.99,-0.000495,false,0.612661,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.0005,1,-0.0005,false,0.611261,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.01,-2.5e-06,false,0.763176,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.02,-5e-06,false,0.762576,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.03,-7.5e-06,false,0.761476,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.04,-1e-05,false,0.761176,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.05,-1.25e-05,false,0.760376,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.06,-1.5e-05,false,0.759076,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.07,-1.75e-05,false,0.758876,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.08,-2e-05,false,0.758476,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.09,-2.25e-05,false,0.757376,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.1,-2.5e-05,false,0.756576,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.11,-2.75e-05,false,0.755776,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.12,-3e-05,false,0.755076,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.13,-3.25e-05,false,0.754075,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.14,-3.5e-05,false,0.753475,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.15,-3.75e-05,false,0.752675,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.16,-4e-05,false,0.751975,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.17,-4.25e-05,false,0.751275,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.18,-4.5e-05,false,0.750675,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.19,-4.75e-05,false,0.749975,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.2,-5e-05,false,0.749275,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.21,-5.25e-05,false,0.748475,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.22,-5.5e-05,false,0.747975,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.23,-5.75e-05,false,0.747375,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.24,-6e-05,false,0.746475,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.25,-6.25e-05,false,0.745875,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.26,-6.5e-05,false,0.745175,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.27,-6.75e-05,false,0.744374,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.28,-7e-05,false,0.743174,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.29,-7.25e-05,false,0.742074,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.3,-7.5e-05,false,0.741374,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.31,-7.75e-05,false,0.740674,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.32,-8e-05,false,0.739874,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.33,-8.25e-05,false,0.738874,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.34,-8.5e-05,false,0.737774,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.35,-8.75e-05,false,0.736974,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.36,-9e-05,false,0.736074,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.37,-9.25e-05,false,0.735674,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.38,-9.5e-05,false,0.735174,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.39,-9.75e-05,false,0.734373,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.4,-0.0001,false,0.733173,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.41,-0.0001025,false,0.732373,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.42,-0.000105,false,0.732173,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.43,-0.0001075,false,0.731273,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.44,-0.00011,false,0.730273,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.45,-0.0001125,false,0.730073,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.46,-0.000115,false,0.729673,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.47,-0.0001175,false,0.729173,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.48,-0.00012,false,0.728473,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.49,-0.0001225,false,0.727673,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.5,-0.000125,false,0.727173,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.51,-0.0001275,false,0.726473,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.52,-0.00013,false,0.725373,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.53,-0.0001325,false,0.724672,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.54,-0.000135,false,0.723972,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.55,-0.0001375,false,0.723272,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.56,-0.00014,false,0.722272,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.57,-0.0001425,false,0.721372,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.58,-0.000145,false,0.720272,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.59,-0.0001475,false,0.719572,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.6,-0.00015,false,0.719072,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.61,-0.0001525,false,0.718472,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.62,-0.000155,false,0.717672,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.63,-0.0001575,false,0.717072,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.64,-0.00016,false,0.716672,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.65,-0.0001625,false,0.716072,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.66,-0.000165,false,0.715072,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.67,-0.0001675,false,0.714771,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.68,-0.00017,false,0.713871,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.69,-0.0001725,false,0.713271,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.7,-0.000175,false,0.713171,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.71,-0.0001775,false,0.712371,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.72,-0.00018,false,0.712071,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.73,-0.0001825,false,0.711571,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.74,-0.000185,false,0.711171,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.75,-0.0001875,false,0.710471,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.76,-0.00019,false,0.709871,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.77,-0.0001925,false,0.709371,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.78,-0.000195,false,0.708371,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.79,-0.0001975,false,0.707571,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.8,-0.0002,false,0.706971,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.81,-0.0002025,false,0.705871,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.82,-0.000205,false,0.705171,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.83,-0.0002075,false,0.70427,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.84,-0.00021,false,0.70327,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.85,-0.0002125,false,0.70247,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.86,-0.000215,false,0.70207,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.87,-0.0002175,false,0.70097,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.88,-0.00022,false,0.70057,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.89,-0.0002225,false,0.69987,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.9,-0.000225,false,0.69907,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.91,-0.0002275,false,0.69847,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.92,-0.00023,false,0.69747,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.93,-0.0002325,false,0.69647,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.94,-0.000235,false,0.69547,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.95,-0.0002375,false,0.694769,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.96,-0.00024,false,0.694269,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.97,-0.0002425,false,0.693669,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.98,-0.000245,false,0.693269,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,0.99,-0.0002475,false,0.692169,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.00025,1,-0.00025,false,0.690969,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.01,-1e-05,false,0.761176,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.02,-2e-05,false,0.758476,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.03,-3e-05,false,0.755076,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.04,-4e-05,false,0.751975,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.05,-5e-05,false,0.749275,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.06,-6e-05,false,0.746475,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.07,-7e-05,false,0.743174,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.08,-8e-05,false,0.739874,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.09,-9e-05,false,0.736074,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.1,-0.0001,false,0.733173,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.11,-0.00011,false,0.730273,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.12,-0.00012,false,0.728473,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.13,-0.00013,false,0.725373,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.14,-0.00014,false,0.722272,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.15,-0.00015,false,0.719072,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.16,-0.00016,false,0.716672,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.17,-0.00017,false,0.713871,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.18,-0.00018,false,0.712071,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.19,-0.00019,false,0.709871,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.2,-0.0002,false,0.706971,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.21,-0.00021,false,0.70327,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.22,-0.00022,false,0.70057,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.23,-0.00023,false,0.69747,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.24,-0.00024,false,0.694269,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.25,-0.00025,false,0.690969,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.26,-0.00026,false,0.688369,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.27,-0.00027,false,0.685469,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.28,-0.00028,false,0.683268,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.29,-0.00029,false,0.681168,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.3,-0.0003,false,0.678568,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.31,-0.00031,false,0.675368,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.32,-0.00032,false,0.672067,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.33,-0.00033,false,0.668367,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.34,-0.00034,false,0.665267,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.35,-0.00035,false,0.661466,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.36,-0.00036,false,0.658066,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.37,-0.00037,false,0.655166,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.38,-0.00038,false,0.651265,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.39,-0.00039,false,0.648465,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.4,-0.0004,false,0.645365,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.41,-0.00041,false,0.642064,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.42,-0.00042,false,0.639064,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.43,-0.00043,false,0.635364,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.44,-0.00044,false,0.631463,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.45,-0.00045,false,0.628263,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.46,-0.00046,false,0.625363,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.47,-0.00047,false,0.622162,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.48,-0.00048,false,0.617762,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.49,-0.00049,false,0.614961,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.5,-0.0005,false,0.611261,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.51,-0.00051,false,0.607961,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.52,-0.00052,false,0.60426,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.53,-0.00053,false,0.60086,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.54,-0.00054,false,0.59776,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.55,-0.00055,false,0.593759,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.56,-0.00056,false,0.590459,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.57,-0.00057,false,0.586559,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.58,-0.00058,false,0.583258,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.59,-0.00059,false,0.579358,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.6,-0.0006,false,0.575658,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.61,-0.00061,false,0.571157,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.62,-0.00062,false,0.568257,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.63,-0.00063,false,0.564956,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.64,-0.00064,false,0.562056,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.65,-0.00065,false,0.558756,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.66,-0.00066,false,0.555256,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.67,-0.00067,false,0.551555,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.68,-0.00068,false,0.547355,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.69,-0.00069,false,0.544154,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.7,-0.0007,false,0.541254,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.71,-0.00071,false,0.538754,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.72,-0.00072,false,0.534553,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.73,-0.00073,false,0.529753,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.74,-0.00074,false,0.526453,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.75,-0.00075,false,0.523552,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.76,-0.00076,false,0.519552,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.77,-0.00077,false,0.516852,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.78,-0.00078,false,0.513551,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.79,-0.00079,false,0.509251,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.8,-0.0008,false,0.50445,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.81,-0.00081,false,0.50095,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.82,-0.00082,false,0.49765,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.83,-0.00083,false,0.492849,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.84,-0.00084,false,0.489849,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.85,-0.00085,false,0.485549,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.86,-0.00086,false,0.482548,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.87,-0.00087,false,0.479048,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.88,-0.00088,false,0.476248,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.89,-0.00089,false,0.471747,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.9,-0.0009,false,0.468047,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.91,-0.00091,false,0.463946,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.92,-0.00092,false,0.458846,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.93,-0.00093,false,0.455846,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.94,-0.00094,false,0.451945,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.95,-0.00095,false,0.448345,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.96,-0.00096,false,0.444344,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.97,-0.00097,false,0.441644,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.98,-0.00098,false,0.437444,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,0.99,-0.00099,false,0.432943,false
+persons,Persons employed (headcount),"secondary: employment headcount; same rules, no confirmatory claim",rademacher,claim,0.001,1,-0.001,false,0.428443,false

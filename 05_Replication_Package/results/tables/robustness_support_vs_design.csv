@@ -1,0 +1,23 @@
+spec_id,design,sample,exposure,n_obs,design_n_obs,x_identifying_ss,design_x_identifying_ss,g_star_rho0,design_g_star_rho0,design_support_flag,support_flag,result
+S1,S1,main,headline,302,302,2784.73,2784.73,19.549,19.549,not flagged,not flagged,pass
+R1,S1,main,among_classified,302,302,2819.32,2819.32,19.6687,19.6687,not flagged,not flagged,pass
+R2_TML,S1,main,TML,294,294,980.97,980.97,15.6652,15.6652,not flagged,not flagged,pass
+R2_TSR,S1,main,TSR,291,291,960.192,960.192,17.5636,17.5636,not flagged,not flagged,pass
+R2_TTM,S1,main,TTM,297,297,2026.71,2026.71,15.9144,15.9144,not flagged,not flagged,pass
+R2_TNLG,S1,main,TNLG,296,296,1922.64,1922.64,15.1099,15.1099,not flagged,not flagged,pass
+R2_TIR,S1,main,TIR,298,298,1144.72,1144.72,9.77989,9.77989,weak,weak,pass
+R2_TPA,S1,main,TPA,303,303,1143.13,1143.13,15.2025,15.2025,not flagged,not flagged,pass
+R14_S3_headline_main,S3,main,headline,601,601,4868.27,4868.27,18.904,18.904,not flagged,not flagged,pass
+R14_S3_among_classified_main,S3,main,among_classified,601,601,4962.9,4962.9,19.1473,19.1473,not flagged,not flagged,pass
+R14_S3_TML_main,S3,main,TML,578,578,1880.48,1880.48,17.5952,17.5952,not flagged,not flagged,pass
+R14_S3_TSR_main,S3,main,TSR,577,577,1564.65,1564.65,17.7522,17.7522,not flagged,not flagged,pass
+R14_C_headline_main,C,main,headline,299,299,3647.81,3647.81,15.6638,15.6638,not flagged,not flagged,pass
+R14_C_among_classified_main,C,main,among_classified,299,299,3731.83,3731.83,15.8813,15.8813,not flagged,not flagged,pass
+R14_S3_headline_no_break,S3,no_break,headline,578,578,4777.55,4777.55,18.7396,18.7396,not flagged,not flagged,pass
+R14_S3_among_classified_no_break,S3,no_break,among_classified,578,578,4870.03,4870.03,18.9697,18.9697,not flagged,not flagged,pass
+R14_S3_TML_no_break,S3,no_break,TML,555,555,1826.12,1826.12,17.1744,17.1744,not flagged,not flagged,pass
+R14_S3_TSR_no_break,S3,no_break,TSR,554,554,1524.65,1524.65,17.6868,17.6868,not flagged,not flagged,pass
+R14_C_headline_no_break,C,no_break,headline,276,276,3192.49,3192.49,14.3844,14.3844,not flagged,not flagged,pass
+R14_C_among_classified_no_break,C,no_break,among_classified,276,276,3273.03,3273.03,14.6142,14.6142,not flagged,not flagged,pass
+R14_A_to2024,A_to2024,main,headline,609,609,2206.51,2206.51,7.29652,7.29652,weak,weak,pass
+R14_A2_to2024,A2_to2024,main,headline,609,609,1041.77,1041.77,15.1282,15.1282,not flagged,not flagged,pass

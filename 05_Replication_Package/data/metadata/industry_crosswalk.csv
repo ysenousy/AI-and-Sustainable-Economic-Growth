@@ -1,0 +1,51 @@
+ai_group,ai_group_label,match,target,grains,published_in_nama_10_a64,published_in_nama_10_a64_e,published_in_env_ac_ainah_r2,exact_decomposition,leaf_codes,note
+C-F,"Manufacturing, electricity, gas, steam and air conditioning supply; water supply and construction",exact,C-F,,false,false,false,C + D + E + F,C10-C12 + C13-C15 + C16 + C17 + C18 + C19 + C20 + C21 + C22 + C23 + C24 + C25 + C26 + C27 + C28 + C29 + C30 + C31_C32 + C33 + D35 + E36 + E37-E39 + F,matched; overlaps the analysis grains (reference only)
+C-E,"Manufacturing, electricity, gas, steam and air conditioning; water supply, sewerage, waste management and remediation activities",exact,C-E,,false,false,false,C + D + E,C10-C12 + C13-C15 + C16 + C17 + C18 + C19 + C20 + C21 + C22 + C23 + C24 + C25 + C26 + C27 + C28 + C29 + C30 + C31_C32 + C33 + D35 + E36 + E37-E39,matched; overlaps the analysis grains (reference only)
+C,Manufacturing,exact,C,,true,true,true,C10-C12 + C13-C15 + C16-C18 + C19 + C20 + C21 + C22_C23 + C24_C25 + C26 + C27 + C28 + C29_C30 + C31-C33,C10-C12 + C13-C15 + C16 + C17 + C18 + C19 + C20 + C21 + C22 + C23 + C24 + C25 + C26 + C27 + C28 + C29 + C30 + C31_C32 + C33,matched; overlaps the analysis grains (reference only)
+C10-S951_X_K,"All activities (except agriculture, forestry and fishing, and mining and quarrying), without financial sector",no exact match,,,,,,,,survey total: includes NACE group 95.1 and excludes K; no exact national accounts aggregate
+C10-C18,"Manufacture of products based on: food, beverages, tobacco, textile, leather, wood, pulp and paper; publishing and printing",exact,C10-C18,national,false,false,false,C10-C12 + C13-C15 + C16-C18,C10-C12 + C13-C15 + C16 + C17 + C18,matched
+C10-C12,Manufacture of food products; beverages and tobacco products,exact,C10-C12,detailed,true,true,true,,C10-C12,matched
+C13-C15,"Manufacture of textiles, wearing apparel, leather and related products",exact,C13-C15,detailed,true,true,true,,C13-C15,matched
+C16-C18,"Manufacture of wood, paper, printing and reproduction",exact,C16-C18,detailed,true,true,false,C16 + C17 + C18,C16 + C17 + C18,matched
+C19-C23,"Manufacture of coke, refined petroleum, chemical and basic pharmaceutical products, rubber and plastics, other non-metallic mineral products",exact,C19-C23,national,false,false,false,C19 + C20 + C21 + C22_C23,C19 + C20 + C21 + C22 + C23,matched
+C19,Manufacture of coke and refined petroleum products,exact,C19,detailed,true,true,true,,C19,matched
+C20,Manufacture of chemicals and chemical products,exact,C20,detailed,true,true,true,,C20,matched
+C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations,exact,C21,detailed,true,true,true,,C21,matched
+C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products,exact,C22_C23,detailed,true,true,false,C22 + C23,C22 + C23,matched
+C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment",exact,C24_C25,national detailed,true,true,false,C24 + C25,C24 + C25,matched
+C26-C33,"Manufacture of computers, electric and optical products, electrical equipment, machinery and equipment n.e.c, motor vehicles, other transport equipment, furniture, other manufacturing, repair and installation of machinery and equipment",exact,C26-C33,national,false,false,false,C26 + C27 + C28 + C29_C30 + C31-C33,C26 + C27 + C28 + C29 + C30 + C31_C32 + C33,matched
+C26,"Manufacture of computer, electronic and optical products",exact,C26,detailed,true,true,true,,C26,matched
+C27_C28,"Manufacture of electrical equipment, machinery and equipment n.e.c.",exact,C27_C28,,false,false,false,C27 + C28,C27 + C28,matched; overlaps the analysis grains (reference only)
+C27,Manufacture of electrical equipment,exact,C27,detailed,true,true,true,,C27,matched
+C28,Manufacture of machinery and equipment n.e.c.,exact,C28,detailed,true,true,true,,C28,matched
+C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment",exact,C29_C30,detailed,true,true,false,C29 + C30,C29 + C30,matched
+C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment",exact,C31-C33,detailed,true,true,false,C31_C32 + C33,C31_C32 + C33,matched
+D_E,"Electricity, gas, steam and air conditioning supply; water supply; sewerage, waste management and remediation activities",exact,D_E,national,false,false,false,D + E,D35 + E36 + E37-E39,matched
+D,"Electricity, gas, steam and air conditioning supply",exact,D,,true,true,true,D35,D35,matched; overlaps the analysis grains (reference only)
+D35,"Electricity, gas, steam and air conditioning supply",exact,D35,detailed,true,true,false,D,D,matched
+E,"Water supply; sewerage, waste management and remediation activities",exact,E,detailed,true,true,true,E36 + E37-E39,E36 + E37-E39,matched
+F,Construction,exact,F,national detailed,true,true,true,,F,matched
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,exact,G,national,true,true,true,G45 + G46 + G47,G45 + G46 + G47,matched
+G45-S951_X_K,"Services, without financial sector",no exact match,,,,,,,,survey services total: includes NACE group 95.1; no exact national accounts aggregate
+G45,Wholesale and retail trade and repair of motor vehicles and motorcycles,exact,G45,detailed,true,true,true,,G45,matched
+G46,"Wholesale trade, except of motor vehicles and motorcycles",exact,G46,detailed,true,true,true,,G46,matched
+G47,"Retail trade, except of motor vehicles and motorcycles",exact,G47,detailed,true,true,true,,G47,matched
+H,Transportation and storage,exact,H,national detailed,true,true,true,H49 + H50 + H51 + H52 + H53,H49 + H50 + H51 + H52 + H53,matched
+I,Accommodation and food service activities,exact,I,national detailed,true,true,true,,I,matched
+I55,Accommodation,no exact match,,,,,,,,NACE division 55: national accounts publish only I (divisions 55-56)
+J,Information and communication,exact,J,national,true,true,true,J58-J60 + J61 + J62_J63,J58 + J59_J60 + J61 + J62_J63,matched
+J58-J60,"Publishing, motion picture, video, television programme production; sound recording, programming and broadcasting activities",exact,J58-J60,detailed,true,true,false,J58 + J59_J60,J58 + J59_J60,matched
+J61,Telecommunications,exact,J61,detailed,true,true,true,,J61,matched
+J62_J63,"Computer programming, consultancy, and information service activities",exact,J62_J63,detailed,true,true,true,,J62_J63,matched
+L_M,"Real estate activities; professional, scientific and technical activities",exact,L_M,,false,false,false,L + M,L68 + M69_M70 + M71 + M72 + M73 + M74_M75,matched; overlaps the analysis grains (reference only)
+L,Real estate activities,exact,L,,true,true,true,L68,L68,matched; overlaps the analysis grains (reference only)
+L68,Real estate activities,exact,L68,national detailed,true,true,false,L,L,matched
+M,"Professional, scientific and technical activities",exact,M,national,true,true,true,M69-M71 + M72 + M73-M75,M69_M70 + M71 + M72 + M73 + M74_M75,matched
+M69-M71,Legal and accounting activities; activities of head offices; management consultancy activities; architectural and engineering activities; technical testing and analysis,exact,M69-M71,detailed,true,true,false,M69_M70 + M71,M69_M70 + M71,matched
+M72,Scientific research and development,exact,M72,detailed,true,true,true,,M72,matched
+M73-M75,"Advertising and market research; other professional, scientific and technical activities; veterinary activities",exact,M73-M75,detailed,true,true,false,M73 + M74_M75,M73 + M74_M75,matched
+N77-N82_X_N79,"Activities for rental and leasing, employment, security and investigation, services to buildings and landscape, office administrative, office support and other business support",exact,N77-N82_X_N79,detailed,false,false,false,N77 + N78 + N80-N82,N77 + N78 + N80-N82,matched
+N,Administrative and support service activities,exact,N,national,true,true,true,N77 + N78 + N79 + N80-N82,N77 + N78 + N79 + N80-N82,matched
+N79,"Travel agency, tour operator and other reservation service and related activities",exact,N79,detailed,true,true,true,,N79,matched
+S951,Repair of computers and communication equipment,no exact match,,,,,,,,NACE group 95.1: national accounts publish only S95 (groups 95.1 and 95.2)
+ICT,Information and Communication Technology - total,no exact match,,,,,,,,"ICT sector (NACE groups 26.1-26.4, 26.8, 46.5, 58.2, 61, 62, 63.1, 95.1): not published by industry accounts"

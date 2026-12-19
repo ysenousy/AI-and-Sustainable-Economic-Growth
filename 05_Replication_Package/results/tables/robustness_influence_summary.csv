@@ -1,0 +1,6 @@
+model,outcome,n_obs,n_over_half_se,n_over_one_se,top_unit,top_change_over_se,max_leverage,max_share_of_identifying_variation
+B-placebo,prod_hour,302,2,0,IE J,-0.602623,0.187758,0.0523191
+GHG 316 units,ghg,316,1,0,EE M,0.615078,0.264328,0.146943
+S1,ghg,302,1,0,EE M,0.605333,0.193729,0.0521804
+S1,hours,302,1,0,IE C24_C25,0.557608,0.193729,0.0521804
+S1,prod_hour,302,1,0,LU D_E,0.710501,0.193729,0.0521804

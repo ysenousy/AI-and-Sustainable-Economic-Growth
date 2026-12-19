@@ -1,0 +1,11 @@
+check,n_checked,n_failed,result,detail
+data version verified (every recorded file matches its SHA-256),115,0,pass,v1
+"design, econometrics and decomposition outputs match their manifests",37,0,pass,design: 7 econometrics: 20 decomposition: 10
+no year after 2024 in any estimation input (2025 rows removed first),10,0,pass,324 main-sample rows of 2025 removed
+deferred designs and TAR refused by the eligibility guard,5,0,pass,deferred: S2 A A2 T25; TAR refused
+"econometrics-stage estimates, Holm values, joint classification and decomposition split reproduced; identities hold",487,0,pass,
+"robustness samples reproduce the design diagnostics (n, identifying variation, G*)",22,0,pass,
+no non-finite bootstrap statistic in the econometrics-stage bootstraps (audit),12438756,0,pass,
+no non-finite bootstrap statistic in any robustness row,595,0,pass,
+"R5 provisional countries equal the pre-specified list (FR, DE, EL, ES, LU; NL for hours and persons)",4,0,pass,"{'gva_real': ['DE', 'EL', 'ES', 'FR', 'LU'], 'hours': ['DE', 'EL', 'ES', 'FR', 'LU', 'NL'], 'persons': ['DE', 'EL', 'ES', 'FR', 'LU', 'NL'], 'ghg': []}"
+"joint rule only where eligible: identical observations and order, exposure, fixed effects, controls and normalized weights, valid inference (S1 eligible; R5, R9, R11b not)",81,0,pass,ineligible: R5 R9 R11b

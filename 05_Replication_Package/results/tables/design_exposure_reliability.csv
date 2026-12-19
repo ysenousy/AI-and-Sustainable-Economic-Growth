@@ -1,0 +1,43 @@
+exposure,waves,sample,excluded,fixed_effects,n_units,var_first,var_second,cov,corr,noise_var_lower_bound,reliability_upper_bound,n_s1_units,n_s1_units_covered,s1_variation_covered
+headline,2021-2023-2024,diagnostic sample,break-crossing changes,none,288,15.6533,39.135,-0.79132,-0.0319718,0.79132,0.959559,302,275,0.861154
+headline,2021-2023-2024,diagnostic sample,break-crossing changes,country+industry,288,7.91602,11.913,-3.00659,-0.309607,3.00659,0.49524,302,275,0.861154
+headline,2021-2023-2024,diagnostic units in S1,break-crossing changes,none,275,15.3919,36.4366,0.233505,0.00986012,0,1,302,275,0.861154
+headline,2021-2023-2024,diagnostic units in S1,break-crossing changes,country+industry,275,7.22561,8.70199,-2.12313,-0.26775,2.12313,0.512036,302,275,0.861154
+among_classified,2021-2023-2024,diagnostic sample,break-crossing changes,none,288,15.9107,39.4473,-0.941251,-0.0375709,0.941251,0.952278,302,275,0.86106
+among_classified,2021-2023-2024,diagnostic sample,break-crossing changes,country+industry,288,8.12031,12.0111,-2.98772,-0.302525,2.98772,0.502507,302,275,0.86106
+among_classified,2021-2023-2024,diagnostic units in S1,break-crossing changes,none,275,15.6581,36.7408,0.0316153,0.00131811,0,1,302,275,0.86106
+among_classified,2021-2023-2024,diagnostic units in S1,break-crossing changes,country+industry,275,7.43055,8.80769,-2.13328,-0.263698,2.13328,0.515587,302,275,0.86106
+TTM,2021-2023-2024,diagnostic sample,break-crossing changes,none,277,6.82281,29.234,0.999386,0.0707631,0,1,297,264,0.868081
+TTM,2021-2023-2024,diagnostic sample,break-crossing changes,country+industry,277,5.27927,7.93546,-1.27689,-0.197279,1.27689,0.678181,297,264,0.868081
+TTM,2021-2023-2024,diagnostic units in S1,break-crossing changes,none,264,5.75121,28.5068,1.45529,0.113657,0,1,297,264,0.868081
+TTM,2021-2023-2024,diagnostic units in S1,break-crossing changes,country+industry,264,4.17382,6.65538,-1.06107,-0.201322,1.06107,0.681138,297,264,0.868081
+TSR,2021-2023-2024,diagnostic sample,break-crossing changes,none,276,3.07848,10.0979,0.594139,0.106563,0,1,291,263,0.875513
+TSR,2021-2023-2024,diagnostic sample,break-crossing changes,country+industry,276,2.16509,4.29131,-0.942413,-0.309178,0.942413,0.560781,291,263,0.875513
+TSR,2021-2023-2024,diagnostic units in S1,break-crossing changes,none,263,3.11554,8.98181,0.731433,0.138269,0,1,291,263,0.875513
+TSR,2021-2023-2024,diagnostic units in S1,break-crossing changes,country+industry,263,2.14972,3.1901,-0.869404,-0.331993,0.869404,0.454935,291,263,0.875513
+TNLG,2021-2023-2024,diagnostic sample,break-crossing changes,none,279,4.4284,28.334,3.80946,0.340084,0,1,296,266,0.892184
+TNLG,2021-2023-2024,diagnostic sample,break-crossing changes,country+industry,279,2.3962,6.56434,-0.986122,-0.248642,0.986122,0.699552,296,266,0.892184
+TNLG,2021-2023-2024,diagnostic units in S1,break-crossing changes,none,266,4.53113,29.1004,4.11306,0.358189,0,1,296,266,0.892184
+TNLG,2021-2023-2024,diagnostic units in S1,break-crossing changes,country+industry,266,2.42453,6.44534,-0.938744,-0.237471,0.938744,0.708706,296,266,0.892184
+TIR,2021-2023-2024,diagnostic sample,break-crossing changes,none,284,3.77333,6.59213,-1.76564,-0.354019,1.76564,0.46432,298,271,0.953645
+TIR,2021-2023-2024,diagnostic sample,break-crossing changes,country+industry,284,3.1055,3.98995,-1.38567,-0.393651,1.38567,0.305418,298,271,0.953645
+TIR,2021-2023-2024,diagnostic units in S1,break-crossing changes,none,271,3.80491,6.76051,-1.83571,-0.361944,1.83571,0.456933,298,271,0.953645
+TIR,2021-2023-2024,diagnostic units in S1,break-crossing changes,country+industry,271,3.11774,4.03076,-1.44105,-0.406505,1.44105,0.284973,298,271,0.953645
+TML,2021-2023-2024,diagnostic sample,break-crossing changes,none,276,4.05325,9.77325,0.552901,0.0878469,0,1,294,263,0.870098
+TML,2021-2023-2024,diagnostic sample,break-crossing changes,country+industry,276,3.17619,3.34038,-0.263623,-0.0809344,0.263623,0.842159,294,263,0.870098
+TML,2021-2023-2024,diagnostic units in S1,break-crossing changes,none,263,4.22249,9.9929,0.628922,0.0968204,0,1,294,263,0.870098
+TML,2021-2023-2024,diagnostic units in S1,break-crossing changes,country+industry,263,3.24488,3.22916,-0.171891,-0.0531018,0.171891,0.893538,294,263,0.870098
+TPA,2021-2023-2024,diagnostic sample,break-crossing changes,none,289,9.83096,9.94047,-0.644115,-0.0651572,0.644115,0.870405,303,276,0.890933
+TPA,2021-2023-2024,diagnostic sample,break-crossing changes,country+industry,289,3.97537,3.75528,-0.989638,-0.256134,0.989638,0.472934,303,276,0.890933
+TPA,2021-2023-2024,diagnostic units in S1,break-crossing changes,none,276,10.0996,10.146,-0.600418,-0.0593135,0.600418,0.881644,303,276,0.890933
+TPA,2021-2023-2024,diagnostic units in S1,break-crossing changes,country+industry,276,3.9474,3.65489,-0.935703,-0.246346,0.935703,0.487973,303,276,0.890933
+TAR,2021-2023-2024,diagnostic sample,break-crossing changes,none,270,2.07944,2.16842,-0.739132,-0.348078,0.739132,0.318277,284,257,0.97195
+TAR,2021-2023-2024,diagnostic sample,break-crossing changes,country+industry,270,1.43321,1.81895,-0.609567,-0.377534,0.609567,0.329759,284,257,0.97195
+TAR,2021-2023-2024,diagnostic units in S1,break-crossing changes,none,257,2.12802,2.07963,-0.752694,-0.357797,0.752694,0.276128,284,257,0.97195
+TAR,2021-2023-2024,diagnostic units in S1,break-crossing changes,country+industry,257,1.44914,1.73464,-0.604701,-0.3814,0.604701,0.302793,284,257,0.97195
+TSR,2023-2024-2025,diagnostic sample,break-crossing changes; Germany,none,291,9.51886,14.6212,2.77595,0.235303,0,1,,,
+TSR,2023-2024-2025,diagnostic sample,break-crossing changes; Germany,country+industry,291,4.23653,6.64547,-2.40678,-0.453595,2.40678,0.275663,,,
+TML,2023-2024-2025,diagnostic sample,break-crossing changes; Germany,none,291,8.90041,7.41758,0.374455,0.0460854,0,1,,,
+TML,2023-2024-2025,diagnostic sample,break-crossing changes; Germany,country+industry,291,3.3461,4.63924,-1.54984,-0.393364,1.54984,0.331854,,,
+TAR,2023-2024-2025,diagnostic sample,break-crossing changes; Germany,none,283,2.08523,2.155,-1.02428,-0.483191,1.02428,0.0493914,,,
+TAR,2023-2024-2025,diagnostic sample,break-crossing changes; Germany,country+industry,283,1.76636,1.80579,-1.05033,-0.588101,1.05033,-0.163289,,,

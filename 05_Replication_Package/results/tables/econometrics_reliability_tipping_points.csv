@@ -1,0 +1,13 @@
+outcome,measure,status,bootstrap,bootstrap_role,margin,lower_bound,cr1_value,cr1_grid,boot_grid,reported,monotone,n_grid_passing
+hours,Hours worked (labour input),fails on the observed scale; no tipping point,rademacher,claim,0.0005,-0.00298193,5.96386,,,,true,0
+hours,Hours worked (labour input),fails on the observed scale; no tipping point,rademacher,claim,0.00025,-0.00298193,11.9277,,,,true,0
+hours,Hours worked (labour input),fails on the observed scale; no tipping point,rademacher,claim,0.001,-0.00298193,2.98193,,,,true,0
+hours,Hours worked (labour input),fails on the observed scale; no tipping point,webb,sensitivity (Webb weights),0.0005,-0.00298193,5.96386,,,,true,0
+hours,Hours worked (labour input),fails on the observed scale; no tipping point,webb,sensitivity (Webb weights),0.00025,-0.00298193,11.9277,,,,true,0
+hours,Hours worked (labour input),fails on the observed scale; no tipping point,webb,sensitivity (Webb weights),0.001,-0.00298193,2.98193,,,,true,0
+persons,Persons employed (headcount),fails on the observed scale; no tipping point,rademacher,claim,0.0005,-0.00282143,5.64286,,,,true,0
+persons,Persons employed (headcount),fails on the observed scale; no tipping point,rademacher,claim,0.00025,-0.00282143,11.2857,,,,true,0
+persons,Persons employed (headcount),fails on the observed scale; no tipping point,rademacher,claim,0.001,-0.00282143,2.82143,,,,true,0
+persons,Persons employed (headcount),fails on the observed scale; no tipping point,webb,sensitivity (Webb weights),0.0005,-0.00282143,5.64286,,,,true,0
+persons,Persons employed (headcount),fails on the observed scale; no tipping point,webb,sensitivity (Webb weights),0.00025,-0.00282143,11.2857,,,,true,0
+persons,Persons employed (headcount),fails on the observed scale; no tipping point,webb,sensitivity (Webb weights),0.001,-0.00282143,2.82143,,,,true,0

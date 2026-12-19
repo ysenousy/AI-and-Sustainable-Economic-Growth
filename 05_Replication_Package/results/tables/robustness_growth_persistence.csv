@@ -1,0 +1,5 @@
+outcome,n_units,window_pre,window_post,correlation_after_fe,slope_post_on_pre,note
+prod_hour,302,2016→2019 (cumulative),2021→2024 (cumulative),0.0979189,0.131771,"outcome-only description; no exposure, no control added to design B"
+gva_real,302,2016→2019 (cumulative),2021→2024 (cumulative),0.0721172,0.106586,"outcome-only description; no exposure, no control added to design B"
+hours,302,2016→2019 (cumulative),2021→2024 (cumulative),0.141788,0.161174,"outcome-only description; no exposure, no control added to design B"
+ghg,302,2016→2019 (cumulative),2021→2024 (cumulative),-0.0109393,-0.0124952,"outcome-only description; no exposure, no control added to design B"

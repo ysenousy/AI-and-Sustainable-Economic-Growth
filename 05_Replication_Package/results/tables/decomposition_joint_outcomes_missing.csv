@@ -1,0 +1,7 @@
+exposure_change,real_gva_change,hours_change,persons_change,ghg_change,n_units,classifiable_hours,classifiable_headcount,in_s1_sample,units
+true,true,true,true,true,302,true,true,true,302 units
+false,true,true,true,true,7,true,true,false,BE:C24_C25 BE:D_E BE:J BG:D_E BG:F DK:D_E PT:M
+true,false,false,false,true,6,false,false,false,LT:C19-C23 LU:C10-C18 LU:C19-C23 LU:C24_C25 LU:C26-C33 SE:C19-C23
+true,true,false,true,true,4,false,true,false,EE:C10-C18 EE:C19-C23 EE:C24_C25 EE:C26-C33
+true,false,true,true,true,4,false,false,false,IE:C19-C23 IE:C26-C33 PL:C10-C18 PL:C19-C23
+false,false,false,false,true,1,false,false,false,MT:D_E

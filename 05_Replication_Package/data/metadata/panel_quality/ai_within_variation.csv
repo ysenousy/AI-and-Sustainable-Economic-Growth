@@ -1,0 +1,56 @@
+sample,waves,pair,n_units,n_obs,mean_pct,sd_total_pp,sd_within_pp,within_share_of_variance,change_mean_pp,change_sd_pp,change_p10_pp,change_p50_pp,change_p90_pp,share_abs_change_below_1pp,n_crossing_break_in_series
+main,provisionally comparable waves 2021/2023/2024,all units (levels),322,956,11.32,10.787,4.747,0.1936,,,,,,,
+main,provisionally comparable waves 2021/2023/2024,2021->2023,315,315,,,,,0.544,3.867,-3.31,0.8,4.814,0.276,24
+main,provisionally comparable waves 2021/2023/2024,2021->2024,3,3,,,,,10.74,13.209,-1.43,2.73,45.338,0.333,0
+main,provisionally comparable waves 2021/2023/2024,2023->2024,316,316,,,,,6.319,6.5,0.057,4.535,15.181,0.123,0
+main,all waves incl. 2025 (headline not comparable),all units (levels),323,1274,14.092,13.584,7.363,0.2938,,,,,,,
+main,all waves incl. 2025 (headline not comparable),2021->2023,315,315,,,,,0.544,3.867,-3.31,0.8,4.814,0.276,24
+main,all waves incl. 2025 (headline not comparable),2021->2024,3,3,,,,,10.74,13.209,-1.43,2.73,45.338,0.333,0
+main,all waves incl. 2025 (headline not comparable),2021->2025,1,1,,,,,10.7,0.0,,10.7,,0.0,0
+main,all waves incl. 2025 (headline not comparable),2023->2024,316,316,,,,,6.319,6.5,0.057,4.535,15.181,0.123,0
+main,all waves incl. 2025 (headline not comparable),2023->2025,1,1,,,,,15.0,0.0,,15.0,,0.0,0
+main,all waves incl. 2025 (headline not comparable),2024->2025,315,315,,,,,6.758,6.407,-0.502,6.15,14.928,0.086,1
+national_incl_L68,provisionally comparable waves 2021/2023/2024,all units (levels),347,1027,11.19,10.616,4.696,0.1957,,,,,,,
+national_incl_L68,provisionally comparable waves 2021/2023/2024,2021->2023,338,338,,,,,0.635,3.843,-3.265,0.86,4.893,0.275,26
+national_incl_L68,provisionally comparable waves 2021/2023/2024,2021->2024,3,3,,,,,10.74,13.209,-1.43,2.73,45.338,0.333,0
+national_incl_L68,provisionally comparable waves 2021/2023/2024,2023->2024,339,339,,,,,6.234,6.425,0.06,4.52,14.98,0.124,0
+national_incl_L68,all waves incl. 2025 (headline not comparable),all units (levels),349,1368,13.932,13.405,7.346,0.3003,,,,,,,
+national_incl_L68,all waves incl. 2025 (headline not comparable),2021->2023,338,338,,,,,0.635,3.843,-3.265,0.86,4.893,0.275,26
+national_incl_L68,all waves incl. 2025 (headline not comparable),2021->2024,3,3,,,,,10.74,13.209,-1.43,2.73,45.338,0.333,0
+national_incl_L68,all waves incl. 2025 (headline not comparable),2021->2025,1,1,,,,,10.7,0.0,,10.7,,0.0,0
+national_incl_L68,all waves incl. 2025 (headline not comparable),2023->2024,339,339,,,,,6.234,6.425,0.06,4.52,14.98,0.124,0
+national_incl_L68,all waves incl. 2025 (headline not comparable),2023->2025,3,3,,,,,10.953,3.163,5.3,10.58,17.652,0.0,0
+national_incl_L68,all waves incl. 2025 (headline not comparable),2024->2025,335,335,,,,,6.885,6.529,-0.312,6.24,15.072,0.09,1
+detailed,provisionally comparable waves 2021/2023/2024,all units (levels),627,1836,12.581,12.654,6.431,0.2583,,,,,,,
+detailed,provisionally comparable waves 2021/2023/2024,2021->2023,600,600,,,,,0.461,7.819,-5.776,0.815,7.188,0.215,55
+detailed,provisionally comparable waves 2021/2023/2024,2021->2024,8,8,,,,,12.349,33.753,-16.129,1.91,109.078,0.25,0
+detailed,provisionally comparable waves 2021/2023/2024,2023->2024,601,601,,,,,6.972,8.716,-0.338,4.81,17.676,0.126,0
+detailed,all waves incl. 2025 (headline not comparable),all units (levels),652,2453,15.366,14.998,8.48,0.3197,,,,,,,
+detailed,all waves incl. 2025 (headline not comparable),2021->2023,600,600,,,,,0.461,7.819,-5.776,0.815,7.188,0.215,55
+detailed,all waves incl. 2025 (headline not comparable),2021->2024,8,8,,,,,12.349,33.753,-16.129,1.91,109.078,0.25,0
+detailed,all waves incl. 2025 (headline not comparable),2021->2025,2,2,,,,,26.445,26.505,-37.167,26.445,90.057,0.5,0
+detailed,all waves incl. 2025 (headline not comparable),2023->2024,601,601,,,,,6.972,8.716,-0.338,4.81,17.676,0.126,0
+detailed,all waves incl. 2025 (headline not comparable),2023->2025,8,8,,,,,18.65,22.047,-20.05,24.31,46.288,0.0,0
+detailed,all waves incl. 2025 (headline not comparable),2024->2025,582,582,,,,,6.636,8.821,-1.676,6.09,15.997,0.088,1
+main_outcomes_to_2024,provisionally comparable waves 2021/2023/2024,all units (levels),322,956,11.32,10.787,4.747,0.1936,,,,,,,
+main_outcomes_to_2024,provisionally comparable waves 2021/2023/2024,2021->2023,315,315,,,,,0.544,3.867,-3.31,0.8,4.814,0.276,24
+main_outcomes_to_2024,provisionally comparable waves 2021/2023/2024,2021->2024,3,3,,,,,10.74,13.209,-1.43,2.73,45.338,0.333,0
+main_outcomes_to_2024,provisionally comparable waves 2021/2023/2024,2023->2024,316,316,,,,,6.319,6.5,0.057,4.535,15.181,0.123,0
+main_outcomes_to_2024,all waves incl. 2025 (headline not comparable),all units (levels),323,1274,14.092,13.584,7.363,0.2938,,,,,,,
+main_outcomes_to_2024,all waves incl. 2025 (headline not comparable),2021->2023,315,315,,,,,0.544,3.867,-3.31,0.8,4.814,0.276,24
+main_outcomes_to_2024,all waves incl. 2025 (headline not comparable),2021->2024,3,3,,,,,10.74,13.209,-1.43,2.73,45.338,0.333,0
+main_outcomes_to_2024,all waves incl. 2025 (headline not comparable),2021->2025,1,1,,,,,10.7,0.0,,10.7,,0.0,0
+main_outcomes_to_2024,all waves incl. 2025 (headline not comparable),2023->2024,316,316,,,,,6.319,6.5,0.057,4.535,15.181,0.123,0
+main_outcomes_to_2024,all waves incl. 2025 (headline not comparable),2023->2025,1,1,,,,,15.0,0.0,,15.0,,0.0,0
+main_outcomes_to_2024,all waves incl. 2025 (headline not comparable),2024->2025,315,315,,,,,6.758,6.407,-0.502,6.15,14.928,0.086,1
+main_excl_NL,provisionally comparable waves 2021/2023/2024,all units (levels),310,920,11.106,10.731,4.729,0.1942,,,,,,,
+main_excl_NL,provisionally comparable waves 2021/2023/2024,2021->2023,303,303,,,,,0.531,3.898,-3.34,0.77,4.714,0.281,24
+main_excl_NL,provisionally comparable waves 2021/2023/2024,2021->2024,3,3,,,,,10.74,13.209,-1.43,2.73,45.338,0.333,0
+main_excl_NL,provisionally comparable waves 2021/2023/2024,2023->2024,304,304,,,,,6.267,6.516,0.055,4.52,15.255,0.128,0
+main_excl_NL,all waves incl. 2025 (headline not comparable),all units (levels),311,1226,13.833,13.513,7.314,0.2929,,,,,,,
+main_excl_NL,all waves incl. 2025 (headline not comparable),2021->2023,303,303,,,,,0.531,3.898,-3.34,0.77,4.714,0.281,24
+main_excl_NL,all waves incl. 2025 (headline not comparable),2021->2024,3,3,,,,,10.74,13.209,-1.43,2.73,45.338,0.333,0
+main_excl_NL,all waves incl. 2025 (headline not comparable),2021->2025,1,1,,,,,10.7,0.0,,10.7,,0.0,0
+main_excl_NL,all waves incl. 2025 (headline not comparable),2023->2024,304,304,,,,,6.267,6.516,0.055,4.52,15.255,0.128,0
+main_excl_NL,all waves incl. 2025 (headline not comparable),2023->2025,1,1,,,,,15.0,0.0,,15.0,,0.0,0
+main_excl_NL,all waves incl. 2025 (headline not comparable),2024->2025,303,303,,,,,6.616,6.456,-0.688,5.98,14.816,0.089,0

@@ -1,0 +1,9 @@
+method,p_two_sided,note
+"CR1, t(26)",0.0135221,pre-specified
+"WCR bootstrap, Rademacher",0.0218022,pre-specified
+Holm-adjusted CR1 (family of three),0.0405664,pre-trend warning rule (warning if either Holm-adjusted p < 0.05): below 0.05
+Holm-adjusted bootstrap (family of three),0.0654065,pre-trend warning rule (warning if either Holm-adjusted p < 0.05): not below 0.05
+"WCR bootstrap, Webb",0.0192019,sensitivity (pre-specified)
+"HC1, t(N-K)",0.0791096,not for claims
+"two-way country and industry, t(11)",,"not for claims; the two-way variance estimate is negative (−1.04 in squared table units), so no standard error or p-value exists"
+"CV3 cluster jackknife, t(26)",0.0125695,exploratory

@@ -1,0 +1,39 @@
+# Project configuration. All paths are relative to the package root (the folder that contains config/).
+
+[project]
+title = "Artificial Intelligence and Sustainable Economic Growth: Evidence from European Industries"
+unit_of_analysis = "EU member state x comparable NACE Rev. 2 industry x year"
+economic_objective = "Whether enterprise AI adoption is associated with productivity growth alongside employment preservation and lower greenhouse gas emissions, and how these relationships differ across industries"
+
+[reproducibility]
+# Seed for every stochastic step (wild cluster bootstrap draws).
+random_seed = 20261212
+
+[paths]
+data_raw = "data/raw"
+data_processed = "data/processed"
+data_metadata = "data/metadata"
+src = "src"
+results_tables = "results/tables"
+results_figures = "results/figures"
+config = "config"
+
+[scope]
+# EU-27 member states using Eurostat geo codes (EL for Greece). Aggregates such as EU27_2020 are excluded.
+countries = [
+  "AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "EL", "HU", "IE",
+  "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE",
+]
+# Enterprise AI survey waves. There is no 2022 wave; none is interpolated.
+candidate_ai_waves = [2021, 2023, 2024, 2025]
+# Annual outcome history requested for changes, lags and pre-period checks (where available).
+outcome_history_start = 2015
+outcome_history_end = 2025
+
+[eurostat]
+api_base = "https://ec.europa.eu/eurostat/api/dissemination"
+timeout_seconds = 30
+# Pause between requests to respect source access limits.
+pause_seconds = 1.0
+# Datasets retrieved from Eurostat (env_ac_aeint_r2 is optional and not used in the estimates).
+candidate_datasets = ["isoc_eb_ain2", "nama_10_a64", "nama_10_a64_e", "env_ac_ainah_r2", "env_ac_aeint_r2"]

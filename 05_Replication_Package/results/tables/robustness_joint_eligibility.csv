@@ -1,0 +1,23 @@
+spec_id,variant,status,n_obs,weights,controls,sample_hashes_equal,joint_eligible,joint_ineligibility_reason,elig_same_observations,elig_same_exposure,elig_same_fixed_effects,elig_same_controls,elig_same_weights,elig_same_estimated_regressors,elig_valid_inference,in_classification_table,joint_rule
+S1,Primary specification S1 (reproduced),primary (reproduced),302,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+R1,Exposure: share among classified enterprises,pre-specified,302,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+R2_TML,Exposure: technology item TML (primary technology robustness),pre-specified,294,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+R2_TSR,Exposure: technology item TSR (primary technology robustness),pre-specified,291,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+R2_TTM,Exposure: technology item TTM (supplementary),pre-specified,297,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+R2_TNLG,Exposure: technology item TNLG (supplementary),pre-specified,296,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+R2_TIR,"Exposure: technology item TIR (supplementary; flagged for weak support (G* 9.8, below 10))",pre-specified,298,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+R2_TPA,Exposure: technology item TPA (supplementary),pre-specified,303,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+R3,Sample: without Denmark and Sweden,pre-specified,280,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+R5,Flags: without provisional 2024 outcome changes,pre-specified,234 / 302,none,none,false,false,identical observation membership and ordering; identical exposure vectors; identical fixed-effects structure; identical normalized numerical weights; identical regressor matrices as estimated (exposure and nuisance columns after weighting),false,false,false,true,false,false,true,false,not evaluated (ineligible)
+R7a,Outliers: without changes above 0.5 log points,pre-specified,297,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+R7b,Outliers: without residual exposure changes above 3 SD,pre-specified,300,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+R9,Confounding: control for the unit's 2016–2019 growth of the same outcome,pre-specified,300,none,2016–2019 average annual change of the same outcome,true,false,identical additional control vectors; identical regressor matrices as estimated (exposure and nuisance columns after weighting),true,true,true,false,true,false,true,true,not evaluated (ineligible)
+R10,Shocks: without energy-intensive industries (class E),pre-specified,207,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+R11a,Weights: common 2019 hours,pre-specified,300,2019 hours worked (common to all outcomes),none,true,true,,true,true,true,true,true,true,true,true,evaluated
+R11b,Weights: outcome-specific 2019 weights,pre-specified,300 / 302,"2019 real GVA (productivity, GVA), hours (hours, persons) or GHG (GHG, intensity)",none,false,false,identical observation membership and ordering; identical exposure vectors; identical fixed-effects structure; identical normalized numerical weights; identical regressor matrices as estimated (exposure and nuisance columns after weighting),false,false,false,true,false,false,true,false,not evaluated (ineligible)
+R13a,Grain: national grain with real estate (L68),pre-specified,325,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+R13b,Grain: detailed grain,pre-specified,539,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+E1_country,Fixed effects: country effects only,exploratory,302,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+E1_industry,Fixed effects: industry effects only,exploratory,302,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+E1_none,Fixed effects: no fixed effects,exploratory,302,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated
+E3,Flags: without AI shares flagged low reliability ('u') in 2023 or 2024,exploratory,302,none,none,true,true,,true,true,true,true,true,true,true,true,evaluated

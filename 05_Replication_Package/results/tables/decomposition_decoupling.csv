@@ -1,0 +1,217 @@
+sample,tau,tau_role,group,class,decoupling_type,label,count,n_units,share_units,share_ghg_2023
+S1,0.01,primary,all units,abs_falling,absolute,"absolute decoupling: output up, emissions down",65,302,0.215232,0.422899
+S1,0.01,primary,all units,abs_stable,absolute,"absolute decoupling: output up, emissions stable",19,302,0.0629139,0.0874217
+S1,0.01,primary,all units,relative,relative,"relative decoupling: output and emissions up, intensity down",37,302,0.122517,0.0996591
+S1,0.01,primary,all units,none,none,"no decoupling: output and emissions up, intensity not down",53,302,0.175497,0.0596635
+S1,0.01,primary,all units,flat_down,output not growing,"output stable, emissions down",17,302,0.0562914,0.0248429
+S1,0.01,primary,all units,flat_stable,output not growing,"output stable, emissions stable",4,302,0.013245,0.0107619
+S1,0.01,primary,all units,flat_up,output not growing,"output stable, emissions up",17,302,0.0562914,0.0572029
+S1,0.01,primary,all units,fall_int_down,output not growing,"output down, intensity down",29,302,0.0960265,0.0748605
+S1,0.01,primary,all units,fall_int_not_down,output not growing,"output down, intensity not down",61,302,0.201987,0.162689
+S1,0.01,primary,E,abs_falling,absolute,"absolute decoupling: output up, emissions down",29,95,0.305263,0.480082
+S1,0.01,primary,E,abs_stable,absolute,"absolute decoupling: output up, emissions stable",5,95,0.0526316,0.0965474
+S1,0.01,primary,E,relative,relative,"relative decoupling: output and emissions up, intensity down",11,95,0.115789,0.0901302
+S1,0.01,primary,E,none,none,"no decoupling: output and emissions up, intensity not down",10,95,0.105263,0.0503993
+S1,0.01,primary,E,flat_down,output not growing,"output stable, emissions down",4,95,0.0421053,0.0126383
+S1,0.01,primary,E,flat_stable,output not growing,"output stable, emissions stable",1,95,0.0105263,0.00519331
+S1,0.01,primary,E,flat_up,output not growing,"output stable, emissions up",3,95,0.0315789,0.0477992
+S1,0.01,primary,E,fall_int_down,output not growing,"output down, intensity down",12,95,0.126316,0.0623687
+S1,0.01,primary,E,fall_int_not_down,output not growing,"output down, intensity not down",20,95,0.210526,0.154842
+S1,0.01,primary,M,abs_falling,absolute,"absolute decoupling: output up, emissions down",7,48,0.145833,0.0813065
+S1,0.01,primary,M,abs_stable,absolute,"absolute decoupling: output up, emissions stable",4,48,0.0833333,0.0518032
+S1,0.01,primary,M,relative,relative,"relative decoupling: output and emissions up, intensity down",9,48,0.1875,0.312629
+S1,0.01,primary,M,none,none,"no decoupling: output and emissions up, intensity not down",3,48,0.0625,0.00982034
+S1,0.01,primary,M,flat_down,output not growing,"output stable, emissions down",4,48,0.0833333,0.0868381
+S1,0.01,primary,M,flat_stable,output not growing,"output stable, emissions stable",0,48,0,0
+S1,0.01,primary,M,flat_up,output not growing,"output stable, emissions up",2,48,0.0416667,0.00626464
+S1,0.01,primary,M,fall_int_down,output not growing,"output down, intensity down",8,48,0.166667,0.350017
+S1,0.01,primary,M,fall_int_not_down,output not growing,"output down, intensity not down",11,48,0.229167,0.101322
+S1,0.01,primary,S,abs_falling,absolute,"absolute decoupling: output up, emissions down",29,159,0.18239,0.126998
+S1,0.01,primary,S,abs_stable,absolute,"absolute decoupling: output up, emissions stable",10,159,0.0628931,0.0289973
+S1,0.01,primary,S,relative,relative,"relative decoupling: output and emissions up, intensity down",17,159,0.106918,0.056452
+S1,0.01,primary,S,none,none,"no decoupling: output and emissions up, intensity not down",40,159,0.251572,0.169962
+S1,0.01,primary,S,flat_down,output not growing,"output stable, emissions down",9,159,0.0566038,0.0944655
+S1,0.01,primary,S,flat_stable,output not growing,"output stable, emissions stable",3,159,0.0188679,0.0656788
+S1,0.01,primary,S,flat_up,output not growing,"output stable, emissions up",12,159,0.0754717,0.169367
+S1,0.01,primary,S,fall_int_down,output not growing,"output down, intensity down",9,159,0.0566038,0.0206106
+S1,0.01,primary,S,fall_int_not_down,output not growing,"output down, intensity not down",30,159,0.188679,0.267469
+S1,0.005,sensitivity,all units,abs_falling,absolute,"absolute decoupling: output up, emissions down",77,302,0.254967,0.475
+S1,0.005,sensitivity,all units,abs_stable,absolute,"absolute decoupling: output up, emissions stable",10,302,0.0331126,0.0456272
+S1,0.005,sensitivity,all units,relative,relative,"relative decoupling: output and emissions up, intensity down",42,302,0.139073,0.112833
+S1,0.005,sensitivity,all units,none,none,"no decoupling: output and emissions up, intensity not down",54,302,0.178808,0.0537925
+S1,0.005,sensitivity,all units,flat_down,output not growing,"output stable, emissions down",8,302,0.0264901,0.00889418
+S1,0.005,sensitivity,all units,flat_stable,output not growing,"output stable, emissions stable",1,302,0.00331126,0.000469488
+S1,0.005,sensitivity,all units,flat_up,output not growing,"output stable, emissions up",11,302,0.0364238,0.0478558
+S1,0.005,sensitivity,all units,fall_int_down,output not growing,"output down, intensity down",36,302,0.119205,0.0870645
+S1,0.005,sensitivity,all units,fall_int_not_down,output not growing,"output down, intensity not down",63,302,0.208609,0.168464
+S1,0.005,sensitivity,E,abs_falling,absolute,"absolute decoupling: output up, emissions down",33,95,0.347368,0.529691
+S1,0.005,sensitivity,E,abs_stable,absolute,"absolute decoupling: output up, emissions stable",2,95,0.0210526,0.050895
+S1,0.005,sensitivity,E,relative,relative,"relative decoupling: output and emissions up, intensity down",13,95,0.136842,0.0998859
+S1,0.005,sensitivity,E,none,none,"no decoupling: output and emissions up, intensity not down",9,95,0.0947368,0.0463688
+S1,0.005,sensitivity,E,flat_down,output not growing,"output stable, emissions down",2,95,0.0210526,0.0029565
+S1,0.005,sensitivity,E,flat_stable,output not growing,"output stable, emissions stable",0,95,0,0
+S1,0.005,sensitivity,E,flat_up,output not growing,"output stable, emissions up",3,95,0.0315789,0.0477992
+S1,0.005,sensitivity,E,fall_int_down,output not growing,"output down, intensity down",13,95,0.136842,0.0682425
+S1,0.005,sensitivity,E,fall_int_not_down,output not growing,"output down, intensity not down",20,95,0.210526,0.154161
+S1,0.005,sensitivity,M,abs_falling,absolute,"absolute decoupling: output up, emissions down",8,48,0.166667,0.102443
+S1,0.005,sensitivity,M,abs_stable,absolute,"absolute decoupling: output up, emissions stable",2,48,0.0416667,0.017187
+S1,0.005,sensitivity,M,relative,relative,"relative decoupling: output and emissions up, intensity down",10,48,0.208333,0.326109
+S1,0.005,sensitivity,M,none,none,"no decoupling: output and emissions up, intensity not down",3,48,0.0625,0.00982034
+S1,0.005,sensitivity,M,flat_down,output not growing,"output stable, emissions down",2,48,0.0416667,0.0153186
+S1,0.005,sensitivity,M,flat_stable,output not growing,"output stable, emissions stable",0,48,0,0
+S1,0.005,sensitivity,M,flat_up,output not growing,"output stable, emissions up",2,48,0.0416667,0.00626464
+S1,0.005,sensitivity,M,fall_int_down,output not growing,"output down, intensity down",10,48,0.208333,0.421536
+S1,0.005,sensitivity,M,fall_int_not_down,output not growing,"output down, intensity not down",11,48,0.229167,0.101322
+S1,0.005,sensitivity,S,abs_falling,absolute,"absolute decoupling: output up, emissions down",36,159,0.226415,0.219176
+S1,0.005,sensitivity,S,abs_stable,absolute,"absolute decoupling: output up, emissions stable",6,159,0.0377358,0.0165738
+S1,0.005,sensitivity,S,relative,relative,"relative decoupling: output and emissions up, intensity down",19,159,0.119497,0.09924
+S1,0.005,sensitivity,S,none,none,"no decoupling: output and emissions up, intensity not down",42,159,0.264151,0.144569
+S1,0.005,sensitivity,S,flat_down,output not growing,"output stable, emissions down",4,159,0.0251572,0.0568394
+S1,0.005,sensitivity,S,flat_stable,output not growing,"output stable, emissions stable",1,159,0.00628931,0.00483998
+S1,0.005,sensitivity,S,flat_up,output not growing,"output stable, emissions up",6,159,0.0377358,0.0730066
+S1,0.005,sensitivity,S,fall_int_down,output not growing,"output down, intensity down",13,159,0.081761,0.0528239
+S1,0.005,sensitivity,S,fall_int_not_down,output not growing,"output down, intensity not down",32,159,0.201258,0.332932
+S1,0.02,sensitivity,all units,abs_falling,absolute,"absolute decoupling: output up, emissions down",47,302,0.155629,0.399599
+S1,0.02,sensitivity,all units,abs_stable,absolute,"absolute decoupling: output up, emissions stable",36,302,0.119205,0.1173
+S1,0.02,sensitivity,all units,relative,relative,"relative decoupling: output and emissions up, intensity down",20,302,0.0662252,0.0527605
+S1,0.02,sensitivity,all units,none,none,"no decoupling: output and emissions up, intensity not down",47,302,0.155629,0.0308641
+S1,0.02,sensitivity,all units,flat_down,output not growing,"output stable, emissions down",33,302,0.109272,0.0955552
+S1,0.02,sensitivity,all units,flat_stable,output not growing,"output stable, emissions stable",13,302,0.0430464,0.0469393
+S1,0.02,sensitivity,all units,flat_up,output not growing,"output stable, emissions up",35,302,0.115894,0.09266
+S1,0.02,sensitivity,all units,fall_int_down,output not growing,"output down, intensity down",17,302,0.0562914,0.0250112
+S1,0.02,sensitivity,all units,fall_int_not_down,output not growing,"output down, intensity not down",54,302,0.178808,0.13931
+S1,0.02,sensitivity,E,abs_falling,absolute,"absolute decoupling: output up, emissions down",23,95,0.242105,0.460688
+S1,0.02,sensitivity,E,abs_stable,absolute,"absolute decoupling: output up, emissions stable",9,95,0.0947368,0.112869
+S1,0.02,sensitivity,E,relative,relative,"relative decoupling: output and emissions up, intensity down",8,95,0.0842105,0.0519537
+S1,0.02,sensitivity,E,none,none,"no decoupling: output and emissions up, intensity not down",8,95,0.0842105,0.0160248
+S1,0.02,sensitivity,E,flat_down,output not growing,"output stable, emissions down",12,95,0.126316,0.0827522
+S1,0.02,sensitivity,E,flat_stable,output not growing,"output stable, emissions stable",4,95,0.0421053,0.0407957
+S1,0.02,sensitivity,E,flat_up,output not growing,"output stable, emissions up",6,95,0.0631579,0.0822778
+S1,0.02,sensitivity,E,fall_int_down,output not growing,"output down, intensity down",8,95,0.0842105,0.0165852
+S1,0.02,sensitivity,E,fall_int_not_down,output not growing,"output down, intensity not down",17,95,0.178947,0.136054
+S1,0.02,sensitivity,M,abs_falling,absolute,"absolute decoupling: output up, emissions down",6,48,0.125,0.0400788
+S1,0.02,sensitivity,M,abs_stable,absolute,"absolute decoupling: output up, emissions stable",6,48,0.125,0.240177
+S1,0.02,sensitivity,M,relative,relative,"relative decoupling: output and emissions up, intensity down",5,48,0.104167,0.115266
+S1,0.02,sensitivity,M,none,none,"no decoupling: output and emissions up, intensity not down",5,48,0.104167,0.0465572
+S1,0.02,sensitivity,M,flat_down,output not growing,"output stable, emissions down",6,48,0.125,0.240177
+S1,0.02,sensitivity,M,flat_stable,output not growing,"output stable, emissions stable",1,48,0.0208333,0.0134801
+S1,0.02,sensitivity,M,flat_up,output not growing,"output stable, emissions up",2,48,0.0416667,0.00626464
+S1,0.02,sensitivity,M,fall_int_down,output not growing,"output down, intensity down",5,48,0.104167,0.186016
+S1,0.02,sensitivity,M,fall_int_not_down,output not growing,"output down, intensity not down",12,48,0.25,0.111983
+S1,0.02,sensitivity,S,abs_falling,absolute,"absolute decoupling: output up, emissions down",18,159,0.113208,0.0802835
+S1,0.02,sensitivity,S,abs_stable,absolute,"absolute decoupling: output up, emissions stable",21,159,0.132075,0.0830785
+S1,0.02,sensitivity,S,relative,relative,"relative decoupling: output and emissions up, intensity down",7,159,0.0440252,0.0227352
+S1,0.02,sensitivity,S,none,none,"no decoupling: output and emissions up, intensity not down",34,159,0.213836,0.150902
+S1,0.02,sensitivity,S,flat_down,output not growing,"output stable, emissions down",15,159,0.0943396,0.121407
+S1,0.02,sensitivity,S,flat_stable,output not growing,"output stable, emissions stable",8,159,0.0503145,0.120325
+S1,0.02,sensitivity,S,flat_up,output not growing,"output stable, emissions up",27,159,0.169811,0.234374
+S1,0.02,sensitivity,S,fall_int_down,output not growing,"output down, intensity down",4,159,0.0251572,0.00299956
+S1,0.02,sensitivity,S,fall_int_not_down,output not growing,"output down, intensity not down",25,159,0.157233,0.183895
+feasible,0.01,primary,all units,abs_falling,absolute,"absolute decoupling: output up, emissions down",68,313,0.217252,0.423902
+feasible,0.01,primary,all units,abs_stable,absolute,"absolute decoupling: output up, emissions stable",19,313,0.0607029,0.0854367
+feasible,0.01,primary,all units,relative,relative,"relative decoupling: output and emissions up, intensity down",38,313,0.121406,0.0976282
+feasible,0.01,primary,all units,none,none,"no decoupling: output and emissions up, intensity not down",57,313,0.182109,0.0586805
+feasible,0.01,primary,all units,flat_down,output not growing,"output stable, emissions down",17,313,0.0543131,0.0242788
+feasible,0.01,primary,all units,flat_stable,output not growing,"output stable, emissions stable",4,313,0.0127796,0.0105175
+feasible,0.01,primary,all units,flat_up,output not growing,"output stable, emissions up",17,313,0.0543131,0.0559041
+feasible,0.01,primary,all units,fall_int_down,output not growing,"output down, intensity down",30,313,0.0958466,0.0731875
+feasible,0.01,primary,all units,fall_int_not_down,output not growing,"output down, intensity not down",63,313,0.201278,0.170464
+feasible,0.01,primary,E,abs_falling,absolute,"absolute decoupling: output up, emissions down",32,101,0.316832,0.480085
+feasible,0.01,primary,E,abs_stable,absolute,"absolute decoupling: output up, emissions stable",5,101,0.049505,0.0940339
+feasible,0.01,primary,E,relative,relative,"relative decoupling: output and emissions up, intensity down",11,101,0.108911,0.0877837
+feasible,0.01,primary,E,none,none,"no decoupling: output and emissions up, intensity not down",11,101,0.108911,0.0491008
+feasible,0.01,primary,E,flat_down,output not growing,"output stable, emissions down",4,101,0.039604,0.0123093
+feasible,0.01,primary,E,flat_stable,output not growing,"output stable, emissions stable",1,101,0.00990099,0.00505811
+feasible,0.01,primary,E,flat_up,output not growing,"output stable, emissions up",3,101,0.029703,0.0465548
+feasible,0.01,primary,E,fall_int_down,output not growing,"output down, intensity down",12,101,0.118812,0.060745
+feasible,0.01,primary,E,fall_int_not_down,output not growing,"output down, intensity not down",22,101,0.217822,0.16433
+feasible,0.01,primary,M,abs_falling,absolute,"absolute decoupling: output up, emissions down",7,50,0.14,0.0811241
+feasible,0.01,primary,M,abs_stable,absolute,"absolute decoupling: output up, emissions stable",4,50,0.08,0.051687
+feasible,0.01,primary,M,relative,relative,"relative decoupling: output and emissions up, intensity down",9,50,0.18,0.311928
+feasible,0.01,primary,M,none,none,"no decoupling: output and emissions up, intensity not down",4,50,0.08,0.0115673
+feasible,0.01,primary,M,flat_down,output not growing,"output stable, emissions down",4,50,0.08,0.0866433
+feasible,0.01,primary,M,flat_stable,output not growing,"output stable, emissions stable",0,50,0,0
+feasible,0.01,primary,M,flat_up,output not growing,"output stable, emissions up",2,50,0.04,0.00625058
+feasible,0.01,primary,M,fall_int_down,output not growing,"output down, intensity down",9,50,0.18,0.349706
+feasible,0.01,primary,M,fall_int_not_down,output not growing,"output down, intensity not down",11,50,0.22,0.101094
+feasible,0.01,primary,S,abs_falling,absolute,"absolute decoupling: output up, emissions down",29,162,0.179012,0.126341
+feasible,0.01,primary,S,abs_stable,absolute,"absolute decoupling: output up, emissions stable",10,162,0.0617284,0.0288474
+feasible,0.01,primary,S,relative,relative,"relative decoupling: output and emissions up, intensity down",18,162,0.111111,0.0585944
+feasible,0.01,primary,S,none,none,"no decoupling: output and emissions up, intensity not down",42,162,0.259259,0.171818
+feasible,0.01,primary,S,flat_down,output not growing,"output stable, emissions down",9,162,0.0555556,0.0939773
+feasible,0.01,primary,S,flat_stable,output not growing,"output stable, emissions stable",3,162,0.0185185,0.0653394
+feasible,0.01,primary,S,flat_up,output not growing,"output stable, emissions up",12,162,0.0740741,0.168492
+feasible,0.01,primary,S,fall_int_down,output not growing,"output down, intensity down",9,162,0.0555556,0.020504
+feasible,0.01,primary,S,fall_int_not_down,output not growing,"output down, intensity not down",30,162,0.185185,0.266086
+feasible,0.005,sensitivity,all units,abs_falling,absolute,"absolute decoupling: output up, emissions down",80,313,0.255591,0.47482
+feasible,0.005,sensitivity,all units,abs_stable,absolute,"absolute decoupling: output up, emissions stable",10,313,0.0319489,0.0445912
+feasible,0.005,sensitivity,all units,relative,relative,"relative decoupling: output and emissions up, intensity down",43,313,0.13738,0.110503
+feasible,0.005,sensitivity,all units,none,none,"no decoupling: output and emissions up, intensity not down",58,313,0.185304,0.0529428
+feasible,0.005,sensitivity,all units,flat_down,output not growing,"output stable, emissions down",8,313,0.0255591,0.00869223
+feasible,0.005,sensitivity,all units,flat_stable,output not growing,"output stable, emissions stable",1,313,0.00319489,0.000458828
+feasible,0.005,sensitivity,all units,flat_up,output not growing,"output stable, emissions up",11,313,0.0351438,0.0467692
+feasible,0.005,sensitivity,all units,fall_int_down,output not growing,"output down, intensity down",37,313,0.118211,0.0851144
+feasible,0.005,sensitivity,all units,fall_int_not_down,output not growing,"output down, intensity not down",65,313,0.207668,0.176108
+feasible,0.005,sensitivity,E,abs_falling,absolute,"absolute decoupling: output up, emissions down",36,101,0.356436,0.528402
+feasible,0.005,sensitivity,E,abs_stable,absolute,"absolute decoupling: output up, emissions stable",2,101,0.019802,0.0495699
+feasible,0.005,sensitivity,E,relative,relative,"relative decoupling: output and emissions up, intensity down",13,101,0.128713,0.0972855
+feasible,0.005,sensitivity,E,none,none,"no decoupling: output and emissions up, intensity not down",10,101,0.0990099,0.0451752
+feasible,0.005,sensitivity,E,flat_down,output not growing,"output stable, emissions down",2,101,0.019802,0.00287953
+feasible,0.005,sensitivity,E,flat_stable,output not growing,"output stable, emissions stable",0,101,0,0
+feasible,0.005,sensitivity,E,flat_up,output not growing,"output stable, emissions up",3,101,0.029703,0.0465548
+feasible,0.005,sensitivity,E,fall_int_down,output not growing,"output down, intensity down",13,101,0.128713,0.0664659
+feasible,0.005,sensitivity,E,fall_int_not_down,output not growing,"output down, intensity not down",22,101,0.217822,0.163667
+feasible,0.005,sensitivity,M,abs_falling,absolute,"absolute decoupling: output up, emissions down",8,50,0.16,0.102213
+feasible,0.005,sensitivity,M,abs_stable,absolute,"absolute decoupling: output up, emissions stable",2,50,0.04,0.0171484
+feasible,0.005,sensitivity,M,relative,relative,"relative decoupling: output and emissions up, intensity down",10,50,0.2,0.325377
+feasible,0.005,sensitivity,M,none,none,"no decoupling: output and emissions up, intensity not down",4,50,0.08,0.0115673
+feasible,0.005,sensitivity,M,flat_down,output not growing,"output stable, emissions down",2,50,0.04,0.0152842
+feasible,0.005,sensitivity,M,flat_stable,output not growing,"output stable, emissions stable",0,50,0,0
+feasible,0.005,sensitivity,M,flat_up,output not growing,"output stable, emissions up",2,50,0.04,0.00625058
+feasible,0.005,sensitivity,M,fall_int_down,output not growing,"output down, intensity down",11,50,0.22,0.421065
+feasible,0.005,sensitivity,M,fall_int_not_down,output not growing,"output down, intensity not down",11,50,0.22,0.101094
+feasible,0.005,sensitivity,S,abs_falling,absolute,"absolute decoupling: output up, emissions down",36,162,0.222222,0.218043
+feasible,0.005,sensitivity,S,abs_stable,absolute,"absolute decoupling: output up, emissions stable",6,162,0.037037,0.0164881
+feasible,0.005,sensitivity,S,relative,relative,"relative decoupling: output and emissions up, intensity down",20,162,0.123457,0.101161
+feasible,0.005,sensitivity,S,none,none,"no decoupling: output and emissions up, intensity not down",44,162,0.271605,0.146555
+feasible,0.005,sensitivity,S,flat_down,output not growing,"output stable, emissions down",4,162,0.0246914,0.0565456
+feasible,0.005,sensitivity,S,flat_stable,output not growing,"output stable, emissions stable",1,162,0.00617284,0.00481497
+feasible,0.005,sensitivity,S,flat_up,output not growing,"output stable, emissions up",6,162,0.037037,0.0726293
+feasible,0.005,sensitivity,S,fall_int_down,output not growing,"output down, intensity down",13,162,0.0802469,0.0525509
+feasible,0.005,sensitivity,S,fall_int_not_down,output not growing,"output down, intensity not down",32,162,0.197531,0.331211
+feasible,0.02,sensitivity,all units,abs_falling,absolute,"absolute decoupling: output up, emissions down",50,313,0.159744,0.401132
+feasible,0.02,sensitivity,all units,abs_stable,absolute,"absolute decoupling: output up, emissions stable",36,313,0.115016,0.114637
+feasible,0.02,sensitivity,all units,relative,relative,"relative decoupling: output and emissions up, intensity down",21,313,0.0670927,0.0517945
+feasible,0.02,sensitivity,all units,none,none,"no decoupling: output and emissions up, intensity not down",51,313,0.162939,0.030535
+feasible,0.02,sensitivity,all units,flat_down,output not growing,"output stable, emissions down",33,313,0.105431,0.0933856
+feasible,0.02,sensitivity,all units,flat_stable,output not growing,"output stable, emissions stable",13,313,0.0415335,0.0458735
+feasible,0.02,sensitivity,all units,flat_up,output not growing,"output stable, emissions up",35,313,0.111821,0.0905561
+feasible,0.02,sensitivity,all units,fall_int_down,output not growing,"output down, intensity down",18,313,0.057508,0.02447
+feasible,0.02,sensitivity,all units,fall_int_not_down,output not growing,"output down, intensity not down",56,313,0.178914,0.147616
+feasible,0.02,sensitivity,E,abs_falling,absolute,"absolute decoupling: output up, emissions down",26,101,0.257426,0.461196
+feasible,0.02,sensitivity,E,abs_stable,absolute,"absolute decoupling: output up, emissions stable",9,101,0.0891089,0.10993
+feasible,0.02,sensitivity,E,relative,relative,"relative decoupling: output and emissions up, intensity down",8,101,0.0792079,0.0506011
+feasible,0.02,sensitivity,E,none,none,"no decoupling: output and emissions up, intensity not down",9,101,0.0891089,0.0156212
+feasible,0.02,sensitivity,E,flat_down,output not growing,"output stable, emissions down",12,101,0.118812,0.0805978
+feasible,0.02,sensitivity,E,flat_stable,output not growing,"output stable, emissions stable",4,101,0.039604,0.0397336
+feasible,0.02,sensitivity,E,flat_up,output not growing,"output stable, emissions up",6,101,0.0594059,0.0801357
+feasible,0.02,sensitivity,E,fall_int_down,output not growing,"output down, intensity down",8,101,0.0792079,0.0161534
+feasible,0.02,sensitivity,E,fall_int_not_down,output not growing,"output down, intensity not down",19,101,0.188119,0.146031
+feasible,0.02,sensitivity,M,abs_falling,absolute,"absolute decoupling: output up, emissions down",6,50,0.12,0.0399889
+feasible,0.02,sensitivity,M,abs_stable,absolute,"absolute decoupling: output up, emissions stable",6,50,0.12,0.239638
+feasible,0.02,sensitivity,M,relative,relative,"relative decoupling: output and emissions up, intensity down",5,50,0.1,0.115008
+feasible,0.02,sensitivity,M,none,none,"no decoupling: output and emissions up, intensity not down",6,50,0.12,0.0482217
+feasible,0.02,sensitivity,M,flat_down,output not growing,"output stable, emissions down",6,50,0.12,0.239638
+feasible,0.02,sensitivity,M,flat_stable,output not growing,"output stable, emissions stable",1,50,0.02,0.0134498
+feasible,0.02,sensitivity,M,flat_up,output not growing,"output stable, emissions up",2,50,0.04,0.00625058
+feasible,0.02,sensitivity,M,fall_int_down,output not growing,"output down, intensity down",6,50,0.12,0.186074
+feasible,0.02,sensitivity,M,fall_int_not_down,output not growing,"output down, intensity not down",12,50,0.24,0.111731
+feasible,0.02,sensitivity,S,abs_falling,absolute,"absolute decoupling: output up, emissions down",18,162,0.111111,0.0798686
+feasible,0.02,sensitivity,S,abs_stable,absolute,"absolute decoupling: output up, emissions stable",21,162,0.12963,0.0826492
+feasible,0.02,sensitivity,S,relative,relative,"relative decoupling: output and emissions up, intensity down",8,162,0.0493827,0.0250518
+feasible,0.02,sensitivity,S,none,none,"no decoupling: output and emissions up, intensity not down",36,162,0.222222,0.152856
+feasible,0.02,sensitivity,S,flat_down,output not growing,"output stable, emissions down",15,162,0.0925926,0.12078
+feasible,0.02,sensitivity,S,flat_stable,output not growing,"output stable, emissions stable",8,162,0.0493827,0.119703
+feasible,0.02,sensitivity,S,flat_up,output not growing,"output stable, emissions up",27,162,0.166667,0.233163
+feasible,0.02,sensitivity,S,fall_int_down,output not growing,"output down, intensity down",4,162,0.0246914,0.00298405
+feasible,0.02,sensitivity,S,fall_int_not_down,output not growing,"output down, intensity not down",25,162,0.154321,0.182944

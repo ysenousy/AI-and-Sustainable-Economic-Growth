@@ -1,0 +1,19 @@
+item,sample,n_units,n_pass,n_fail,value,result,detail
+main-sample units (27 member states x 12 industry groups),main sample,324,324,0,,pass,
+"GHG level reported at both endpoints (2023, 2024)",main sample,324,324,0,,pass,
+GHG level positive at both endpoints,main sample,324,324,0,,pass,
+real GVA log change 2023->2024 available,main sample,324,313,11,,excluded,IE:C19-C23 IE:C26-C33 LT:C19-C23 LU:C10-C18 LU:C19-C23 LU:C24_C25 LU:C26-C33 MT:D_E PL:C10-C18 PL:C19-C23 SE:C19-C23
+"real GVA positive at both endpoints (2024 at previous-year prices, 2023 at current prices)",main sample,313,313,0,,pass,
+GHG and GVA cover the same NACE divisions as the group at both endpoints,main sample,313,313,0,,pass,
+decomposition-feasible units (coverage-sensitivity sample),main sample,324,313,11,,information,IE:C19-C23 IE:C26-C33 LT:C19-C23 LU:C10-C18 LU:C19-C23 LU:C24_C25 LU:C26-C33 MT:D_E PL:C10-C18 PL:C19-C23 SE:C19-C23
+S1 common sample within the feasible units,S1,302,302,0,,pass,
+stored GHG log change equals ln(GHG 2024 / GHG 2023); largest gap (storage precision 1e-8),main sample,313,313,0,4.9752e-09,pass,
+stored real GVA log change against ln(PYP 2024 / CP 2023); largest gap (rounding of published CLV20),main sample,313,313,0,0.000658546,information,
+"hours and persons positive at both endpoints (needed only for a four-factor LMDI, not used)",main sample,313,309,4,,information,EE:C10-C18 EE:C19-C23 EE:C24_C25 EE:C26-C33
+GHG flag 'b' at an endpoint (retained),main sample,313,1,312,,information,DE
+GHG flag 'i' at an endpoint (retained),main sample,313,12,301,,information,NL
+real GVA change flag 'p' at an endpoint (retained),main sample,313,56,257,,information,DE EL ES FR LU
+share of main-sample GHG 2023 (tonnes) covered,S1,324,302,22,0.946484,information,
+share of main-sample GHG 2024 (tonnes) covered,S1,324,302,22,0.947686,information,
+share of main-sample GHG 2023 (tonnes) covered,feasible,324,313,11,0.968474,information,
+share of main-sample GHG 2024 (tonnes) covered,feasible,324,313,11,0.968143,information,

@@ -1,0 +1,154 @@
+dimension,dimension_label,code,label
+freq,Time frequency,A,Annual
+size_emp,Size classes in number of persons employed,GE10,10 persons employed or more
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C-F,"Manufacturing, electricity, gas, steam and air conditioning supply; water supply and construction"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C-E,"Manufacturing, electricity, gas, steam and air conditioning; water supply, sewerage, waste management and remediation activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C,Manufacturing
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C10-S951_X_K,"All activities (except agriculture, forestry and fishing, and mining and quarrying), without financial sector"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C10-C18,"Manufacture of products based on: food, beverages, tobacco, textile, leather, wood, pulp and paper; publishing and printing"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C10-C12,Manufacture of food products; beverages and tobacco products
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C13-C15,"Manufacture of textiles, wearing apparel, leather and related products"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C16-C18,"Manufacture of wood, paper, printing and reproduction"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C19-C23,"Manufacture of coke, refined petroleum, chemical and basic pharmaceutical products, rubber and plastics, other non-metallic mineral products"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C19,Manufacture of coke and refined petroleum products
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C20,Manufacture of chemicals and chemical products
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C26-C33,"Manufacture of computers, electric and optical products, electrical equipment, machinery and equipment n.e.c, motor vehicles, other transport equipment, furniture, other manufacturing, repair and installation of machinery and equipment"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C26,"Manufacture of computer, electronic and optical products"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C27_C28,"Manufacture of electrical equipment, machinery and equipment n.e.c."
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C27,Manufacture of electrical equipment
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C28,Manufacture of machinery and equipment n.e.c.
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),D_E,"Electricity, gas, steam and air conditioning supply; water supply; sewerage, waste management and remediation activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),D,"Electricity, gas, steam and air conditioning supply"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),D35,"Electricity, gas, steam and air conditioning supply"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),E,"Water supply; sewerage, waste management and remediation activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),F,Construction
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),G45-S951_X_K,"Services, without financial sector"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),G45,Wholesale and retail trade and repair of motor vehicles and motorcycles
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),G46,"Wholesale trade, except of motor vehicles and motorcycles"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),G47,"Retail trade, except of motor vehicles and motorcycles"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),H,Transportation and storage
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),I,Accommodation and food service activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),I55,Accommodation
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),J,Information and communication
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),J58-J60,"Publishing, motion picture, video, television programme production; sound recording, programming and broadcasting activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),J61,Telecommunications
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),J62_J63,"Computer programming, consultancy, and information service activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),L_M,"Real estate activities; professional, scientific and technical activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),L,Real estate activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),L68,Real estate activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),M,"Professional, scientific and technical activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),M69-M71,Legal and accounting activities; activities of head offices; management consultancy activities; architectural and engineering activities; technical testing and analysis
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),M72,Scientific research and development
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),M73-M75,"Advertising and market research; other professional, scientific and technical activities; veterinary activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),N77-N82_X_N79,"Activities for rental and leasing, employment, security and investigation, services to buildings and landscape, office administrative, office support and other business support"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),N,Administrative and support service activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),N79,"Travel agency, tour operator and other reservation service and related activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),S951,Repair of computers and communication equipment
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),ICT,Information and Communication Technology - total
+indic_is,Information society indicator,E_AI_TTM,Enterprises using AI technologies performing analysis of written language (text mining)
+indic_is,Information society indicator,E_AI_TSR,Enterprises using AI technologies converting spoken language into machine-readable format (speech recognition)
+indic_is,Information society indicator,E_AI_TNLG,"Enterprises using AI technologies generating written or spoken language or programming codes (natural language generation, speech synthesis)"
+indic_is,Information society indicator,E_AI_TIR,"Enterprises using AI technologies identifying objects or persons based on images (image recognition, image processing)"
+indic_is,Information society indicator,E_AI_TML,Enterprises using machine learning (e.g. deep learning) for data analysis
+indic_is,Information society indicator,E_AI_TPA,Enterprises using AI technologies automating different workflows or assisting in decision making (AI based software robotic process automation)
+indic_is,Information society indicator,E_AI_TAR,"Enterprises using AI technologies enabling physical movement of machines via autonomous decisions based on observation of surroundings (autonomous robots, self-driving vehicles, autonomous drones)"
+indic_is,Information society indicator,E_AI_TANY,"Enterprises using at least one of the AI technologies: AI_TTM, AI_TSR, AI_TNLG, AI_TIR, AI_TML, AI_TPA, AI_TAR, E_AI_TPVSG"
+indic_is,Information society indicator,E_AI_TX,"Enterprises don't use any of the AI technologies: AI_TTM, AI_TSR, AI_TNLG, AI_TIR, AI_TML, AI_TPA, AI_TAR, E_AI_TPVSG"
+indic_is,Information society indicator,E_AI_TGE2,"Enterprises using at least two of the AI technologies: AI_TTM, AI_TSR, AI_TNLG, AI_TIR, AI_TML, AI_TPA, AI_TAR, E_AI_TPVSG"
+indic_is,Information society indicator,E_AI_TGE3,"Enterprises using at least three of the AI technologies: AI_TTM, AI_TSR, AI_TNLG, AI_TIR, AI_TML, AI_TPA, AI_TAR, E_AI_TPVSG"
+indic_is,Information society indicator,E_AI_PMS,Enterprises using AI technologies for marketing or sales
+indic_is,Information society indicator,E_AI_PPP,Enterprises using AI technologies for production processes
+indic_is,Information society indicator,E_AI_PBA,Enterprises using AI technologies for organisation of business administration processes
+indic_is,Information society indicator,E_AI_PME,Enterprises using AI technologies for management of enterprises
+indic_is,Information society indicator,E_AI_PLOG,Enterprises using AI technologies for logistics
+indic_is,Information society indicator,E_AI_PITS,Enterprises using AI technologies for ICT security
+indic_is,Information society indicator,E_AI_PHR,Enterprises using AI technologies for human resources management or recruiting
+indic_is,Information society indicator,E_AI_ADOWN,Enterprises' AI technologies were developed by own employees
+indic_is,Information society indicator,E_AI_AMOWN,Enterprises' AI technologies were commercial software or systems modified by own employees
+indic_is,Information society indicator,E_AI_AOS,Enterprises' AI technologies were open-source software or systems modified by own employees
+indic_is,Information society indicator,E_AI_ARDY,Enterprises' AI technologies were commercial software or systems ready to use
+indic_is,Information society indicator,E_AI_AEXT,Enterprises' AI technologies were  developed or modified by external providers
+indic_is,Information society indicator,E_AI_EC,"Enterprises that ever considered to use one of the AI technologies: AI_TTM, AI_TSR, AI_TNLG, AI_TIR, AI_TML, AI_TPA, AI_TAR, E_AI_TPVSG"
+indic_is,Information society indicator,E_AI_BCST,"Enterprises do not use AI technologies, because the costs seem too high"
+indic_is,Information society indicator,E_AI_BLE,"Enterprises do not use AI technologies, because of a lack of relevant expertise"
+indic_is,Information society indicator,E_AI_BINC,"Enterprises do not use AI technologies, because of incompatibility with existing equipment, software or systems"
+indic_is,Information society indicator,E_AI_BDDT,"Enterprises do not use AI technologies, because of difficulties with availability or quality of the necessary data"
+indic_is,Information society indicator,E_AI_BCDP,"Enterprises do not use AI technologies, because of concerns regarding violation of data protection and privacy"
+indic_is,Information society indicator,E_AI_BLEG,"Enterprises do not use AI technologies, because of a lack of clarity about the legal consequences"
+indic_is,Information society indicator,E_AI_BEC,"Enterprises do not use AI technologies, because of ethical considerations"
+indic_is,Information society indicator,E_AI_BNU,"Enterprises do not use AI technologies, because artificial Intelligence technologies are not useful for Enterprise"
+indic_is,Information society indicator,E_AI_DA,Enterprises use AI technologies and perform data analytics
+indic_is,Information society indicator,E_AI_CC,Enterprises use AI technologies and buy any cloud computing services used over the internet
+indic_is,Information society indicator,E_AI_CC1SI_DASANY,Enterprises use AI technologies or buy sophisticated or intermediate cloud computing services or perform data analytics on data from any source
+indic_is,Information society indicator,E_AI_CC1SI_DASGE3,Enterprises use AI technologies or buy sophisticated or intermediate cloud computing services or perform data analytics on data from at least three sources
+indic_is,Information society indicator,E_AI_CC1SI_DASANY2,"Enterprises use AI technologies or buy sophisticated or intermediate cloud computing services or perform data analytics on data from any source among E_DASWEB, E_DASLOC, E_DASSDS, E_DASGOV and E_DASSAT"
+indic_is,Information society indicator,E_AI_CC1SI_DA_ANY,Enterprises use AI technologies or buy sophisticated or intermediate cloud computing services or perform data analytics
+indic_is,Information society indicator,E_AI_CC1SI_DA,Enterprises use AI technologies and buy sophisticated or intermediate cloud computing services and perform data analytics
+indic_is,Information society indicator,E_AIX_CC1SI_DA,"Enterprises buy sophisticated or intermediate cloud computing services and perform data analytics, but don't use AI technologies"
+indic_is,Information society indicator,E_AI_CC1SIX_DA,"Enterprises use AI technologies and perform data analytics, but don't buy sophisticated or intermediate cloud computing services"
+indic_is,Information society indicator,E_AI_CC1SI_DAX,"Enterprises use AI technologies and buy sophisticated or intermediate cloud computing services, but don't perform data analytics"
+indic_is,Information society indicator,E_AIX_CC1SIX_DA,"Enterprises perform data analytics, but don't use AI technologies and don't buy sophisticated or intermediate cloud computing services"
+indic_is,Information society indicator,E_AIX_CC1SI_DAX,"Enterprises buy sophisticated or intermediate cloud computing services, but don't use AI technologies and don't perform data analytics"
+indic_is,Information society indicator,E_AI_CC1SIX_DAX,"Enterprises use AI technologies, but don't buy sophisticated or intermediate cloud computing services and don't perform data analytics"
+indic_is,Information society indicator,E_AI_PBAM,Enterprises using AI technologies for organisation of business administration processes or management
+indic_is,Information society indicator,E_AI_PFIN,"Enterprises using AI technologies for accounting, controlling or finance management"
+indic_is,Information society indicator,E_AI_PRDI,Enterprises using AI technologies for research and development (R&D) or innovation activity
+indic_is,Information society indicator,E_AI_P1ANY,"Enterprises using AI technologies for at least one of the purposes: AI_PMS, AI_PPP, AI_PBAM, AI_PLOG, AI_PITS, AI_PFIN, AI_PRDI"
+indic_is,Information society indicator,E_AI_P1GE2,"Enterprises using AI technologies for at least two of the purposes: AI_PMS, AI_PPP, AI_PBAM, AI_PLOG, AI_PITS, AI_PFIN, AI_PRDI"
+indic_is,Information society indicator,E_AI_P1GE3,"Enterprises using AI technologies for at least three of the purposes: AI_PMS, AI_PPP, AI_PBAM, AI_PLOG, AI_PITS, AI_PFIN, AI_PRDI"
+indic_is,Information society indicator,E_DI3_VLO_AI_TANY,"Enterprises with very low digital intensity index, which use any artificial intelligence technology"
+indic_is,Information society indicator,E_DI3_LO_AI_TANY,"Enterprises with low digital intensity index, which use any artificial intelligence technology"
+indic_is,Information society indicator,E_DI3_HI_AI_TANY,"Enterprises with high digital intensity index, which use any artificial intelligence technology"
+indic_is,Information society indicator,E_DI3_VHI_AI_TANY,"Enterprises with very high digital intensity index, which use any artificial intelligence technology"
+indic_is,Information society indicator,E_AI_PDI,Enterprises which process data on individuals using AI technologies
+indic_is,Information society indicator,E_AI_BIAS,Enterprises which have measures to check the results generated by AI technologies for possible biases towards individuals
+indic_is,Information society indicator,E_AI_BIAS_ADOWN,"Enterprises which have measures to check the results generated by AI for possible biases towards individuals, and their AI technologies were developed by own employees"
+indic_is,Information society indicator,E_AI_BIAS_AMOWN,"Enterprises which have measures to check the results generated by AI for possible biases towards individuals, and their AI technologies were commercial software or systems modified by own employees"
+indic_is,Information society indicator,E_AI_BIAS_AOS,"Enterprises which have measures to check the results generated by AI for possible biases towards individuals, and their AI technologies were open-source software or systems modified by own employees"
+indic_is,Information society indicator,E_AI_BIAS_ARDY,"Enterprises which have measures to check the results generated by AI for possible biases towards individuals, and their AI technologies were purchased commercial software or systems ready to use"
+indic_is,Information society indicator,E_AI_BIAS_AEXT,"Enterprises which have measures to check the results generated by AI for possible biases towards individuals, and their AI technologies were developed or modified by external providers"
+indic_is,Information society indicator,E_AI_TPVSG,"Enterprises using AI technologies generating pictures, videos, sound/audio"
+unit,Unit of measure,PC_ENT,Percentage of enterprises
+unit,Unit of measure,PC_ENT_IUSE,Percentage of enterprises where persons employed have access to the internet
+unit,Unit of measure,PC_ENT_AI_EC,Percentage of the enterprises which ever considered to use any of the AI technologies
+unit,Unit of measure,PC_ENT_AI_TANY,Percentage of the enterprises using at least one AI technologies
+unit,Unit of measure,PC_ENT_AI_TX,Percentage of the enterprises using no AI technologies
+unit,Unit of measure,PC_ENT_AI_PDI,Percentage of the enterprises which process data on individuals using AI technologies
+geo,Geopolitical entity (reporting),AT,Austria
+geo,Geopolitical entity (reporting),BE,Belgium
+geo,Geopolitical entity (reporting),BG,Bulgaria
+geo,Geopolitical entity (reporting),CY,Cyprus
+geo,Geopolitical entity (reporting),CZ,Czechia
+geo,Geopolitical entity (reporting),DE,Germany
+geo,Geopolitical entity (reporting),DK,Denmark
+geo,Geopolitical entity (reporting),EE,Estonia
+geo,Geopolitical entity (reporting),EL,Greece
+geo,Geopolitical entity (reporting),ES,Spain
+geo,Geopolitical entity (reporting),EU27_2020,European Union - 27 countries (from 2020)
+geo,Geopolitical entity (reporting),FI,Finland
+geo,Geopolitical entity (reporting),FR,France
+geo,Geopolitical entity (reporting),HR,Croatia
+geo,Geopolitical entity (reporting),HU,Hungary
+geo,Geopolitical entity (reporting),IE,Ireland
+geo,Geopolitical entity (reporting),IT,Italy
+geo,Geopolitical entity (reporting),LT,Lithuania
+geo,Geopolitical entity (reporting),LU,Luxembourg
+geo,Geopolitical entity (reporting),LV,Latvia
+geo,Geopolitical entity (reporting),MT,Malta
+geo,Geopolitical entity (reporting),NL,Netherlands
+geo,Geopolitical entity (reporting),PL,Poland
+geo,Geopolitical entity (reporting),PT,Portugal
+geo,Geopolitical entity (reporting),RO,Romania
+geo,Geopolitical entity (reporting),SE,Sweden
+geo,Geopolitical entity (reporting),SI,Slovenia
+geo,Geopolitical entity (reporting),SK,Slovakia
+time,Time,2021,2021
+time,Time,2023,2023
+time,Time,2024,2024
+time,Time,2025,2025

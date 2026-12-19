@@ -1,0 +1,182 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+
+\captionsetup[table]{labelformat=simple, labelsep=period, name=Table, font=small, labelfont=bf}
+\renewcommand{\thetable}{A\arabic{table}}
+\newcommand{\botrule}{\bottomrule}
+\renewcommand{\footnotetext}[1]{\par\smallskip\noindent\parbox{\textwidth}{\footnotesize #1}}
+
+\title{Supplementary Information\\[0.5ex]\large Artificial Intelligence and Sustainable Economic Growth: Evidence from European Industries}
+\author{[Author names to be completed by the authors]}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\noindent All results use the data version v1 retrieved from Eurostat (see Section~\ref{sec:reproduction}). Slopes are 100 times the log change per 10 percentage points (pp) of enterprise AI adoption unless stated otherwise.
+
+\renewcommand{\thesection}{\Alph{section}}
+
+\section{Harmonisation and sample construction}
+
+The four primary sources are Eurostat's NACE Rev. 2 tables. Adoption is ICT indicator E\_AI\_TANY in enterprise percentages (PC\_ENT) for employment size class GE10. GVA is item B1G, with CLV20\_MEUR for published chain volumes and PYP\_MEUR and CP\_MEUR for the annual overlap. Labour uses EMP\_DC with THS\_HW and THS\_PER, and emissions use GHG in tonnes. The data dictionary and crosswalk in data/metadata record the exact Eurostat aggregates. The analysis groups are C10--18, C19--23, C24--25, C26--33, D with E, F, G, H, I, J, M and N. These are mutually exclusive. Real estate is omitted from S1 and included in a sensitivity check. Matching strings across NACE revisions would not ensure equivalent coverage.
+
+For constructed real growth, a link is defined as the sum of current-year GVA at prior-year prices divided by the sum of prior-year GVA at current prices over an identical disjoint set. These links are chained to 2020. The Finnish C19 discrepancy between the component's published volumes and its annual price link is retained. The grouped C19--23 calculation follows the link. Domestic hours and persons and residence-based emissions have different statistical boundaries, which matters especially in transport. Missing, zero or negative endpoints required for logarithms are never replaced by small positive constants.
+
+The eight missing survey pairs are in Belgium, Bulgaria, Denmark, Malta and Portugal. The other fourteen losses are in Estonia, Ireland, Lithuania, Luxembourg, Poland and Sweden. These omissions may be informative about the types of producers represented. The main sample retains provisional 2024 changes, imputed Dutch emissions and a German emissions break. Exclusion checks are reported separately. The absence of an intervening break applies to the primary AI comparison.
+
+An exploratory \href{https://ec.europa.eu/eurostat/databrowser/view/sbs_sc_ovw/default/table?lang=en}{structural business statistics} check on 16 December 2026 uses enterprise counts (ENT\_NR) in size classes 10--19, 20--49, 50--249 and 250 or more persons employed. Complete component sums exist for 273 of the 302 units in 2024. Counts range from 39 to 85,154 among these units. Compatibility of enterprise unit, employment threshold and activities is documented in the \href{https://ec.europa.eu/eurostat/cache/metadata/en/sbs_esms.htm}{SBS} and \href{https://ec.europa.eu/eurostat/cache/metadata/en/isoc_e_esms.htm}{ICT} metadata. Active market enterprises do not necessarily coincide with each survey's sampling frame. These counts provide context only. They are not used to infer survey sample sizes, construct weights or adjust for measurement error.
+
+\section{Inference, precision and accounting}
+
+S1 has 38 linearly independent fixed-effect columns and one slope. For the within-transformed regressor $x$ and residual $u$, the country score is the sum of $xu$ in that country. The CR1 variance is
+\[
+\frac{\sum_c \left(\sum_j x_{cj} u_{cj}\right)^2}{\left(\sum_{cj} x_{cj}^2\right)^2} \times \frac{G}{G-1}\,\frac{N-1}{N-K},
+\]
+with $G = 27$, $N = 302$ and $K = 39$. The effective count in the text describes the concentration of residual exposure variation under the zero-correlation diagnostic. It does not replace $G$ in inference. Bootstrap tests impose the boundary of the null, use a common sign within each country and studentise each draw. The seed is 20261212. Alternative Webb weights, HC1 and two-way country and industry clustering leave the qualitative primary reading intact.
+
+For a survey error $u$ in levels, the variance of its change is the sum of the two wave variances less twice their covariance. Precision targets cannot establish these quantities. In 288 units with three usable waves and no intervening break, the residual adoption changes from 2021 to 2023 and 2023 to 2024 correlate at $-0.31$. With classical errors independent across waves, the covariance of adjacent observed changes equals the covariance of the true changes minus the middle wave error variance. Equal error variances in 2023 and 2024 and a nonnegative residual covariance of true changes are also assumed. The implied lower bound on error variance gives the reliability upper bound of 0.495. Only 275 of these units overlap S1. The assumptions could fail through genuine reversals, repeated respondents or changes in reporting.
+
+At assumed classical reliability $\lambda$ the observed slope for hours must clear $-\lambda\delta$ to exclude a decline beyond $\delta$ on the true scale. No tested reliability establishes preservation. Before estimation, a conventional one-sided test at zero true association with a design effect of one had approximately 9.8\% power. With realised CR1 precision and perfect reliability the corresponding information requirement for 80\% power is roughly 40 times current information, holding other assumptions fixed. This is an approximate calculation for one conventional test. It gives neither a required number of waves nor power for the combined bootstrap and joint procedures.
+
+For unit emissions $E_0$ and $E_1$ the logarithmic mean is $L = (E_1 - E_0)/(\ln E_1 - \ln E_0)$, with $L = E_0$ at equality. The contributions to the change in tonnes are $L$ times unscaled log GVA growth and $L$ times unscaled log intensity growth. Summing across units reproduces the total change. Aggregate GVA growth uses the annual price link across components. Intensity can change with the composition of production, utilisation, fuel mix or measurement. The decomposition cannot isolate a technical mechanism.
+
+For observed unit classifications, use log changes multiplied by 100. Output grows when $g > 1$. Absolute decoupling then requires $e \leq 1$, distinguishing outright declines below $-1$ from the stability band. Relative decoupling requires $e > 1$ and $i < -1$. A separate exploratory pattern requires $p > 1$, $h \geq -1$ and $e < -1$. Its shares use counts, available 2019 hours or 2023 emissions. Neither classification imposes the regression margin.
+
+For the illustrative output comparison, $g - (p - \delta) = h + \delta$. Adding a fixed margin translates both endpoints of the existing hours interval by the same amount. This calculation uses the primary hours estimate and interval directly.
+
+\section{Sensitivity and heterogeneity}
+
+\begin{table}[htbp]
+\footnotesize
+\caption{Alternative exposure, coverage, period and fixed effects}\label{tab:A1}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrr}
+\toprule
+Design & N/G & GVA per hour & Hours & Direct GHG \\
+\midrule
+Classified denominator & 302/27 & 2.61 [$-$0.60, 5.83] & $-$0.74 [$-$2.99, 1.51] & $-$3.42 [$-$8.51, 1.67] \\
+Machine learning & 294/27 & 5.42 [$-$1.78, 12.61] & $-$1.06 [$-$6.76, 4.63] & $-$0.34 [$-$7.80, 7.12] \\
+Speech recognition & 291/27 & $-$1.31 [$-$9.68, 7.05] & $-$1.17 [$-$4.59, 2.25] & $-$4.78 [$-$13.00, 3.44] \\
+Text mining & 297/27 & 3.34 [$-$0.34, 7.03] & $-$0.87 [$-$3.83, 2.08] & $-$1.05 [$-$7.09, 4.99] \\
+Language generation & 296/27 & 4.52 [$-$0.10, 9.13] & $-$1.87 [$-$5.19, 1.45] & $-$5.56 [$-$12.03, 0.92] \\
+Image recognition & 298/27 & 0.70 [$-$6.92, 8.31]$^{\dagger}$ & $-$2.05 [$-$5.96, 1.87]$^{\dagger}$ & $-$0.69 [$-$7.41, 6.03]$^{\dagger}$ \\
+Process automation & 303/27 & 2.78 [$-$3.38, 8.94] & $-$2.49 [$-$6.73, 1.75] & $-$2.90 [$-$8.47, 2.67] \\
+Omit DK and SE & 280/25 & 2.40 [$-$1.29, 6.08] & $-$1.29 [$-$3.62, 1.03] & $-$3.38 [$-$10.12, 3.37] \\
+Omit NL for GHG & 290/26 & --- & --- & $-$2.82 [$-$8.06, 2.42] \\
+Drop provisional & 234/21, 302/27 & 3.85 [0.21, 7.49] & $-$0.92 [$-$3.75, 1.92] & $-$3.45 [$-$8.62, 1.72] \\
+Omit DE break & 301/27 & --- & --- & $-$3.43 [$-$8.61, 1.75] \\
+Trim outcome tails & 297/27 & 2.22 [$-$1.14, 5.58] & $-$0.81 [$-$3.10, 1.49] & $-$2.91 [$-$7.16, 1.33] \\
+Trim exposure tails & 300/27 & 2.37 [$-$1.22, 5.96] & $-$0.97 [$-$3.30, 1.35] & $-$2.07 [$-$5.95, 1.80] \\
+Earlier growth control & 300/27 & 2.45 [$-$1.02, 5.92] & $-$0.95 [$-$3.27, 1.36] & $-$3.46 [$-$8.73, 1.81] \\
+Omit energy intensive & 207/27 & 3.76 [$-$0.01, 7.54] & $-$0.65 [$-$2.71, 1.42] & $-$4.21 [$-$12.25, 3.82] \\
+Include real estate & 325/27 & 3.03 [$-$0.08, 6.14] & $-$1.17 [$-$3.43, 1.09] & $-$3.80 [$-$8.46, 0.86] \\
+Detailed industries & 539/27 & $-$0.54 [$-$2.49, 1.40]$^{\dagger}$ & $-$0.64 [$-$1.95, 0.67]$^{\dagger}$ & 0.98 [$-$0.85, 2.81]$^{\dagger}$ \\
+S3 $\cdot$ stacked & 601/27 & $-$1.11 [$-$5.09, 2.86] & 0.66 [$-$0.95, 2.28] & $-$0.88 [$-$8.09, 6.34] \\
+S3 $\cdot$ exclude breaks & 578/27 & $-$1.12 [$-$5.15, 2.91] & 0.66 [$-$1.01, 2.34] & $-$0.11 [$-$7.41, 7.18] \\
+C $\cdot$ long & 299/27 & 0.87 [$-$5.08, 6.82] & 1.15 [$-$1.22, 3.51] & $-$2.79 [$-$9.93, 4.34] \\
+C $\cdot$ exclude breaks & 276/25 & 0.30 [$-$6.26, 6.86] & 1.00 [$-$1.75, 3.76] & $-$1.39 [$-$9.14, 6.36] \\
+A to 2024 & 609/27 & $-$2.14 [$-$8.91, 4.63]$^{\dagger}$ & $-$0.12 [$-$2.83, 2.60]$^{\dagger}$ & $-$3.80 [$-$12.48, 4.87]$^{\dagger}$ \\
+A2 to 2024 & 609/27 & 3.43 [$-$7.06, 13.92] & $-$1.83 [$-$4.81, 1.15] & 3.08 [$-$9.04, 15.20] \\
+E1 $\cdot$ country only & 302/27 & 0.09 [$-$1.98, 2.16] & 0.85 [$-$0.10, 1.80] & $-$0.16 [$-$3.68, 3.36] \\
+E1 $\cdot$ industry only & 302/27 & 0.70 [$-$2.16, 3.56] & $-$1.33 [$-$2.63, $-$0.04] & $-$0.09 [$-$5.12, 4.93] \\
+E1 $\cdot$ neither & 302/27 & $-$0.22 [$-$2.11, 1.67] & 0.13 [$-$0.61, 0.87] & 0.85 [$-$2.67, 4.37] \\
+E3 $\cdot$ omit u flags & 302/27 & 2.50 [$-$0.75, 5.75] & $-$0.75 [$-$2.98, 1.48] & $-$3.45 [$-$8.62, 1.72] \\
+\botrule
+\end{tabular*}
+\footnotetext{Eurostat v1. Slopes [marginal 95\% country CR1 intervals] in log points per 10 pp. N/G lists distinct observation and country counts in outcome order. The provisional exclusion uses the smaller sample for productivity and hours. Dashes denote outcomes outside that check. Daggers indicate weak support. The first seven rows change the denominator or use the indicated technology share. The among-classified measure drops unclassified responses from the denominator. The analysis plan excluded a separate autonomous robotics fit because of concentrated exposure. Machine learning and speech recognition are the principal item checks. The other estimated item checks are supplementary.}
+\end{table}
+
+The outcome trim removes extreme changes above 0.5 in absolute unscaled logs. The exposure trim uses three residual standard deviations. The outcome-specific pre-period control was examined in sensitivity analysis even though P1 did not trigger its use. R9 with such controls, R5 with different samples and R11b with different weights or samples are ineligible for a joint claim. GHG-only exclusions likewise cannot support it.
+
+S3 pools 2021--2023 and 2023--2024 differences with country-by-interval and industry-by-interval effects. C takes the 2021--2024 long difference. Neither annualises the changes. A and A2 through 2024 relate the 2021 and 2023 levels to next-year growth with unit and wave effects or unit and country-by-wave and industry-by-wave effects. Both carry support warnings including the limited within-unit information. Their full versions remain deferred. The final four rows are exploratory. The country-only comparison passes observed-scale hours non-inferiority, whereas the industry-only comparison suggests a decline and allows a meaningful loss. Removing low-reliability AI flags (u) does not change the S1 sample.
+
+\begin{table}[htbp]
+\small
+\caption{Exploratory industry-class slopes}\label{tab:A2}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrr}
+\toprule
+Outcome & Class & N in class & Slope & 95\% CI & Equality p \\
+\midrule
+GVA per hour & E & 95 & $-$0.74 & [$-$8.02, 6.54] & 0.470 \\
+GVA per hour & M & 48 & 2.95 & [$-$2.93, 8.84] & 0.470 \\
+GVA per hour & S & 159 & 3.55 & [0.57, 6.54] & 0.470 \\
+Total hours & E & 95 & 0.42 & [$-$3.40, 4.24] & 0.195 \\
+Total hours & M & 48 & 0.67 & [$-$1.51, 2.86] & 0.195 \\
+Total hours & S & 159 & $-$1.37 & [$-$3.65, 0.90] & 0.195 \\
+Direct GHG & E & 95 & $-$3.57 & [$-$10.00, 2.85] & 0.278 \\
+Direct GHG & M & 48 & $-$9.20 & [$-$16.76, $-$1.65] & 0.278 \\
+Direct GHG & S & 159 & $-$2.52 & [$-$8.79, 3.75] & 0.278 \\
+\botrule
+\end{tabular*}
+\footnotetext{Eurostat v1. Each interacted fit uses 302 units and 27 country clusters. Units and intervals follow Table A1. E comprises C19--23, C24--25, D with E, and H. M comprises C10--18 and C26--33. S comprises F, G, I, J, M and N, where the last M denotes the NACE section. Equality is the omnibus CR1 Wald test across classes, repeated for each outcome. Individual intervals excluding zero do not establish slope differences. No equality test rejects at 5\%.}
+\end{table}
+
+\section{Post-results exploratory comparisons}
+
+The following diagnostics were specified and undertaken after the primary and robustness results were known. These comparisons have no confirmatory status, and no adjustment is made across the exploratory tests.
+
+\begin{table}[htbp]
+\footnotesize
+\caption{Matched coefficient differences for all weighting comparisons}\label{tab:A3}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llrrrrrr}
+\toprule
+Contrast & Outcome & N & Equal & Weighted & Gap & 95\% CI of gap & p, C / W \\
+\midrule
+i & GVA per hour & 300 & 2.49 & 3.24 & 0.75 & [$-$1.85, 3.36] & 0.559 / 0.547 \\
+i & Total hours & 300 & $-$0.76 & $-$1.00 & $-$0.24 & [$-$1.80, 1.31] & 0.751 / 0.792 \\
+i & Direct GHG & 300 & $-$3.44 & $-$4.38 & $-$0.94 & [$-$6.52, 4.64] & 0.731 / 0.720 \\
+i & Persons employed & 300 & $-$0.82 & $-$1.03 & $-$0.21 & [$-$1.72, 1.31] & 0.780 / 0.809 \\
+i & Real GVA & 300 & 1.73 & 2.24 & 0.51 & [$-$1.25, 2.27] & 0.558 / 0.526 \\
+i & GHG per GVA & 300 & $-$5.17 & $-$6.62 & $-$1.45 & [$-$8.09, 5.19] & 0.657 / 0.646 \\
+i & GVA per person & 300 & 2.55 & 3.27 & 0.72 & [$-$1.93, 3.36] & 0.583 / 0.576 \\
+i & GHG per hour & 300 & $-$2.68 & $-$3.38 & $-$0.70 & [$-$6.37, 4.97] & 0.802 / 0.797 \\
+ii & GVA per hour & 300 & 2.49 & 3.25 & 0.76 & [$-$1.76, 3.27] & 0.542 / 0.496 \\
+ii & Real GVA & 300 & 1.73 & 2.36 & 0.63 & [$-$1.11, 2.37] & 0.464 / 0.399 \\
+ii & GVA per person & 300 & 2.55 & 3.20 & 0.64 & [$-$2.12, 3.40] & 0.636 / 0.622 \\
+ii & Direct GHG & 300 & $-$3.44 & $-$1.78 & 1.66 & [$-$5.09, 8.41] & 0.617 / 0.607 \\
+ii & GHG per GVA & 300 & $-$5.17 & $-$3.57 & 1.60 & [$-$6.53, 9.72] & 0.689 / 0.667 \\
+iii & Direct GHG & 302 & $-$3.45 & $-$1.77 & 1.68 & [$-$5.04, 8.41] & 0.612 / 0.600 \\
+iii & GHG per GVA & 302 & $-$5.20 & $-$3.57 & 1.64 & [$-$6.44, 9.72] & 0.680 / 0.658 \\
+\botrule
+\end{tabular*}
+\footnotetext{Eurostat v1, 27 country clusters. All entries compare the identical ordered units within a row. Slopes and weighted-minus-equal gaps are log points per 10 pp. C / W gives unadjusted two-sided CR1 and restricted bootstrap p-values for the gap. Comparison i uses common 2019 hours weights and excludes two Maltese observations lacking those weights. Comparison ii uses 2019 GVA for the output and productivity rows and 2019 GHG for emissions rows on the same 300 units. Comparison iii uses GHG weights on all 302. Overlapping hours-weighted contrasts are reported once.}
+\end{table}
+
+Both exposure and outcome are residualised using the appropriate weighted projection. Under heterogeneous slopes the implicit contributions to a coefficient can even be signed. For the gap, use the difference of the two slope influence vectors with a common null residual and country perturbations. This accounts for covariance. The bootstrap assumes the common correctly specified conditional mean used for the null. Misspecification may itself separate the two projections. A failure to reject equal coefficients cannot establish homogeneity.
+
+\begin{table}[htbp]
+\footnotesize
+\caption{Emissions per hour and tests of a nonempty range}\label{tab:A4}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrr}
+\toprule
+Fit & N & GHG/hour & 95\% CI & Cov(e,h) & p at 0 & p at 0.50 \\
+\midrule
+S1 & 302 & $-$2.70 & [$-$8.58, 3.17] & $-$0.34 & 0.177 / 0.193 & 0.136 / 0.146 \\
+S1\_300 & 300 & $-$2.68 & [$-$8.57, 3.22] & $-$0.34 & 0.180 / 0.196 & 0.139 / 0.149 \\
+R11a & 300 & $-$3.38 & [$-$6.53, $-$0.22] & 0.33 & 0.018 / 0.016 & 0.009 / 0.007 \\
+\botrule
+\end{tabular*}
+\footnotetext{Eurostat v1. Slopes in log points per 10 pp, 27 clusters, CR1 intervals. Covariance is between emissions and hours slopes in squared table units. S1\_300 denotes the equal-weight fit on the hours-weighted sample. Each p-value pair is CR1 / restricted bootstrap for a one-sided alternative below the stated threshold. The relevant cut-off is 0.025 for both. Twice the cross-equation covariance is subtracted from the sum of variances for the difference. Tests at 0 concern strict preservation and tests at 0.50 concern the pre-specified margin. These are necessary conditions conditional on positive productivity, with no direct test of actual output's position supplied by this contrast.}
+\end{table}
+
+\section{Availability and reproduction protocol}\label{sec:reproduction}
+
+\begin{enumerate}
+\item \textbf{Data.} The replication package contains every file retrieved from the Eurostat dissemination API on 12 December 2026 (\texttt{data/raw/eurostat/}), with request URLs, timestamps and SHA-256 checksums in \texttt{data/metadata/raw\_manifest.csv}. The structural business statistics files retrieved on 16 December 2026 are in \texttt{data/raw/sbs/} with their own manifest. The file \texttt{data/metadata/data\_version.csv} records the checksums of the 112 raw files and the three processed panels that define data version v1. Use the archived observations for exact replication; a current API call can return different values, and the transition from NACE Rev.~2 to Rev.~2.1 can prevent recovery of the historical series.
+\item \textbf{Environment.} Python 3.12 (results were produced with 3.12.10) with the pinned packages in \texttt{requirements.txt} (numpy and matplotlib). Install with \texttt{python -m pip install -r requirements.txt}.
+\item \textbf{Sequence.} From the package root, \texttt{python -m aise all} runs, in order: verification of the raw files; construction of the outcome, AI survey and merged panels; design diagnostics; the econometric models, secondary designs and falsification tests; the LMDI decomposition; the robustness grid; the post-results weighting diagnostics; the enterprise-frame counts; and the tables and figures of the article. Each stage checks that its inputs match the recorded checksums and writes a manifest of its outputs. The full run takes a few minutes on a standard laptop. \texttt{python -m aise verify-outputs} checks every results file against its manifest.
+\item \textbf{Outputs.} Results tables are written to \texttt{results/tables/}, with every inference variant and deletion result retained; the full sensitivity grid is \texttt{results/tables/robustness\_grid.csv}. The tables and figures of the article are written to \texttt{results/paper/tables/} and \texttt{results/figures/}. The file \texttt{results/paper/text\_number\_checks.csv} lists every number quoted in the text but not shown in a table, with the source value it was rounded from.
+\item \textbf{Post-results work.} The weighting and emissions-per-hour diagnostics of Section~D were specified after the primary and robustness results were known. They are produced by \texttt{python -m aise weighting} and \texttt{python -m aise sbs-frame}, and their output tables carry the status ``exploratory, post-results''.
+\item \textbf{External validation (optional).} \texttt{src/econometrics/external\_validation.py} compares the coefficients and clustered standard errors with statsmodels and the bootstrap with wildboottest, in a separate environment pinned in \texttt{requirements-validation.txt}.
+\end{enumerate}
+
+\paragraph{Deferred temporal extensions.} S2 would relate the existing adoption change to 2024--2025 growth. T25 would relate changes in identically worded speech recognition and machine learning items to contemporaneous 2024--2025 outcomes. They share data or units with existing comparisons. Neither is an independent replication. S2 is deferred secondary and T25 deferred exploratory. These and the full A and A2 designs require a new data version with sufficiently complete, non-provisional 2025 national and emissions accounts, and a comparison of country and industry coverage and flags against v1 before estimation. No calendar date guarantees release.
+
+\end{document}

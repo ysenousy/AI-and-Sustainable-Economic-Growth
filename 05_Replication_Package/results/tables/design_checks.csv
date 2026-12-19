@@ -1,0 +1,8 @@
+check,n_checked,n_failed,result,detail
+data version verified (every recorded file matches its SHA-256),115,0,pass,v1
+main sample is 27 countries x 12 groups x 11 years,3564,0,pass,324 units
+dln_prod_hour = dln_gva_real - dln_hours (so window changes can be derived from the four core changes),3045,0,pass,largest gap 1.0e-08
+dln_prod_person = dln_gva_real - dln_persons (so window changes can be derived from the four core changes),3085,0,pass,largest gap 1.0e-08
+dln_ghg_intensity = dln_ghg - dln_gva_real (so window changes can be derived from the four core changes),3093,0,pass,largest gap 1.0e-08
+headline exposure keeps identifying variation under each design's fixed effects,12,0,pass,
+"designs needing 2025 outcomes or a 2025 exposure are deferred, and no others",13,0,pass,deferred: S2 A A2 T25

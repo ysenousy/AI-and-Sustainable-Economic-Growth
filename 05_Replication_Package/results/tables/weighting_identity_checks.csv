@@ -1,0 +1,13 @@
+model,check,difference,result
+S1,beta(ghg_per_hour) = beta(ghg) - beta(hours),-1.73472e-18,pass
+S1,beta(ghg_per_hour) = beta(prod_hour) + beta(ghg_intensity),-8.67362e-19,pass
+S1,"Var(e) + Var(h) - 2 Cov(e, h) = Var(ghg_per_hour) (CR1)",-3.38813e-21,pass
+S1,"Var(p) + Var(i) + 2 Cov(p, i) = Var(ghg_per_hour) (CR1)",-6.77626e-21,pass
+S1_300,beta(ghg_per_hour) = beta(ghg) - beta(hours),4.33681e-19,pass
+S1_300,beta(ghg_per_hour) = beta(prod_hour) + beta(ghg_intensity),1.30104e-18,pass
+S1_300,"Var(e) + Var(h) - 2 Cov(e, h) = Var(ghg_per_hour) (CR1)",3.38813e-21,pass
+S1_300,"Var(p) + Var(i) + 2 Cov(p, i) = Var(ghg_per_hour) (CR1)",1.69407e-21,pass
+R11a,beta(ghg_per_hour) = beta(ghg) - beta(hours),0,pass
+R11a,beta(ghg_per_hour) = beta(prod_hour) + beta(ghg_intensity),-1.30104e-18,pass
+R11a,"Var(e) + Var(h) - 2 Cov(e, h) = Var(ghg_per_hour) (CR1)",0,pass
+R11a,"Var(p) + Var(i) + 2 Cov(p, i) = Var(ghg_per_hour) (CR1)",0,pass

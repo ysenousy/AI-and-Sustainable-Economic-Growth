@@ -1,0 +1,146 @@
+dimension,dimension_label,code,label
+freq,Time frequency,A,Annual
+unit,Unit of measure,THS_HW,Thousand hours worked
+unit,Unit of measure,THS_PER,Thousand persons
+unit,Unit of measure,THS_JOB,Thousand jobs
+unit,Unit of measure,PCH_PRE_PER,Percentage change on previous period (based on persons)
+unit,Unit of measure,PCH_PRE_HW,Percentage change on previous period (based on hours worked)
+unit,Unit of measure,PCH_PRE_JOB,Percentage change on previous period (based on jobs)
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),TOTAL,Total - all NACE activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),A,"Agriculture, forestry and fishing"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),A01,"Crop and animal production, hunting and related service activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),A02,Forestry and logging
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),A03,Fishing and aquaculture
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),B-E,Industry (except construction)
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),B,Mining and quarrying
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C,Manufacturing
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C10-C12,Manufacture of food products; beverages and tobacco products
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C13-C15,"Manufacture of textiles, wearing apparel, leather and related products"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C16-C18,"Manufacture of wood, paper, printing and reproduction"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C16,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C17,Manufacture of paper and paper products
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C18,Printing and reproduction of recorded media
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C19,Manufacture of coke and refined petroleum products
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C20,Manufacture of chemicals and chemical products
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C21,Manufacture of basic pharmaceutical products and pharmaceutical preparations
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C22_C23,Manufacture of rubber and plastic products and other non-metallic mineral products
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C22,Manufacture of rubber and plastic products
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C23,Manufacture of other non-metallic mineral products
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C24_C25,"Manufacture of basic metals and fabricated metal products, except machinery and equipment"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C24,Manufacture of basic metals
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C25,"Manufacture of fabricated metal products, except machinery and equipment"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C26,"Manufacture of computer, electronic and optical products"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C27,Manufacture of electrical equipment
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C28,Manufacture of machinery and equipment n.e.c.
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C29_C30,"Manufacture of motor vehicles, trailers, semi-trailers and of other transport equipment"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C29,"Manufacture of motor vehicles, trailers and semi-trailers"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C30,Manufacture of other transport equipment
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C31-C33,"Manufacture of furniture; jewellery, musical instruments, toys; repair and installation of machinery and equipment"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C31_C32,Manufacture of furniture; other manufacturing
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),C33,Repair and installation of machinery and equipment
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),D,"Electricity, gas, steam and air conditioning supply"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),D35,"Electricity, gas, steam and air conditioning supply"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),E,"Water supply; sewerage, waste management and remediation activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),E36,"Water collection, treatment and supply"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),E37-E39,"Sewerage, waste management, remediation activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),F,Construction
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),G-I,"Wholesale and retail trade, transport, accommodation and food service activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),G,Wholesale and retail trade; repair of motor vehicles and motorcycles
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),G45,Wholesale and retail trade and repair of motor vehicles and motorcycles
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),G46,"Wholesale trade, except of motor vehicles and motorcycles"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),G47,"Retail trade, except of motor vehicles and motorcycles"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),H,Transportation and storage
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),H49,Land transport and transport via pipelines
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),H50,Water transport
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),H51,Air transport
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),H52,Warehousing and support activities for transportation
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),H53,Postal and courier activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),I,Accommodation and food service activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),J,Information and communication
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),J58-J60,"Publishing, motion picture, video, television programme production; sound recording, programming and broadcasting activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),J58,Publishing activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),J59_J60,"Motion picture, video, television programme production; programming and broadcasting activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),J61,Telecommunications
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),J62_J63,"Computer programming, consultancy, and information service activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),K,Financial and insurance activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),K64,"Financial service activities, except insurance and pension funding"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),K65,"Insurance, reinsurance and pension funding, except compulsory social security"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),K66,Activities auxiliary to financial services and insurance activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),L,Real estate activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),L68,Real estate activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),L68A,Imputed rents of owner-occupied dwellings
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),M_N,"Professional, scientific and technical activities; administrative and support service activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),M,"Professional, scientific and technical activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),M69-M71,Legal and accounting activities; activities of head offices; management consultancy activities; architectural and engineering activities; technical testing and analysis
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),M69_M70,Legal and accounting activities; activities of head offices; management consultancy activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),M71,Architectural and engineering activities; technical testing and analysis
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),M72,Scientific research and development
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),M73-M75,"Advertising and market research; other professional, scientific and technical activities; veterinary activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),M73,Advertising and market research
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),M74_M75,"Other professional, scientific and technical activities; veterinary activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),N,Administrative and support service activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),N77,Rental and leasing activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),N78,Employment activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),N79,"Travel agency, tour operator and other reservation service and related activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),N80-N82,"Security and investigation, service and landscape, office administrative and support activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),O-Q,"Public administration, defence, education, human health and social work activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),O,Public administration and defence; compulsory social security
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),O84,Public administration and defence; compulsory social security
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),P,Education
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),P85,Education
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),Q,Human health and social work activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),Q86,Human health activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),Q87_Q88,Residential care activities and social work activities without accommodation
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),R-U,"Arts, entertainment and recreation; other service activities; activities of household and extra-territorial organizations and bodies"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),R,"Arts, entertainment and recreation"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),R90-R92,"Creative, arts and entertainment activities; libraries, archives, museums and other cultural activities; gambling and betting activities"
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),R93,Sports activities and amusement and recreation activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),S,Other service activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),S94,Activities of membership organisations
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),S95,Repair of computers and personal and household goods
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),S96,Other personal service activities
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),T,Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),U,Activities of extraterritorial organisations and bodies
+nace_r2,Statistical classification of economic activities in the European Community (NACE Rev. 2),U99,Activities of extraterritorial organisations and bodies
+na_item,National accounts indicator (ESA 2010),EMP_DC,Total employment domestic concept
+na_item,National accounts indicator (ESA 2010),SAL_DC,Employees domestic concept
+na_item,National accounts indicator (ESA 2010),SELF_DC,Self-employed domestic concept
+geo,Geopolitical entity (reporting),AT,Austria
+geo,Geopolitical entity (reporting),BE,Belgium
+geo,Geopolitical entity (reporting),BG,Bulgaria
+geo,Geopolitical entity (reporting),CY,Cyprus
+geo,Geopolitical entity (reporting),CZ,Czechia
+geo,Geopolitical entity (reporting),DE,Germany
+geo,Geopolitical entity (reporting),DK,Denmark
+geo,Geopolitical entity (reporting),EE,Estonia
+geo,Geopolitical entity (reporting),EL,Greece
+geo,Geopolitical entity (reporting),ES,Spain
+geo,Geopolitical entity (reporting),EU27_2020,European Union - 27 countries (from 2020)
+geo,Geopolitical entity (reporting),FI,Finland
+geo,Geopolitical entity (reporting),FR,France
+geo,Geopolitical entity (reporting),HR,Croatia
+geo,Geopolitical entity (reporting),HU,Hungary
+geo,Geopolitical entity (reporting),IE,Ireland
+geo,Geopolitical entity (reporting),IT,Italy
+geo,Geopolitical entity (reporting),LT,Lithuania
+geo,Geopolitical entity (reporting),LU,Luxembourg
+geo,Geopolitical entity (reporting),LV,Latvia
+geo,Geopolitical entity (reporting),MT,Malta
+geo,Geopolitical entity (reporting),NL,Netherlands
+geo,Geopolitical entity (reporting),PL,Poland
+geo,Geopolitical entity (reporting),PT,Portugal
+geo,Geopolitical entity (reporting),RO,Romania
+geo,Geopolitical entity (reporting),SE,Sweden
+geo,Geopolitical entity (reporting),SI,Slovenia
+geo,Geopolitical entity (reporting),SK,Slovakia
+time,Time,2015,2015
+time,Time,2016,2016
+time,Time,2017,2017
+time,Time,2018,2018
+time,Time,2019,2019
+time,Time,2020,2020
+time,Time,2021,2021
+time,Time,2022,2022
+time,Time,2023,2023
+time,Time,2024,2024
+time,Time,2025,2025

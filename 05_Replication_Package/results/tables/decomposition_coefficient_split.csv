@@ -1,0 +1,9 @@
+row_type,item,outcome,n_obs,n_clusters,sample_sha256,estimate_x1000,se_cr1_x1000,ci_low_x1000,ci_high_x1000,p_cr1,p_boot_rademacher,econometrics_estimate_x1000,matches_econometrics,value,result,note,wald_p
+coefficient,Total GHG emissions,ghg,302,27,d90b8aed2e1645d8fe527fb7404034d41fa53bb825292705d84148de3a4691e3,-3.45213,2.51431,-8.62037,1.71612,0.181482,0.154915,-3.45213,true,,,,
+coefficient,Real GVA,gva_real,302,27,d90b8aed2e1645d8fe527fb7404034d41fa53bb825292705d84148de3a4691e3,1.75192,0.942605,-0.185629,3.68948,0.0744404,0.0748075,1.75192,true,,,,
+coefficient,GHG intensity (GHG / real GVA),ghg_intensity,302,27,d90b8aed2e1645d8fe527fb7404034d41fa53bb825292705d84148de3a4691e3,-5.20405,2.82671,-11.0144,0.606345,0.077057,0.0624062,-5.20405,true,,,,
+check,coefficient identity: GHG minus (real GVA + GHG intensity),,,,,,,,,,,,,8.67362e-16,pass,"same 302 units, regressor, country and industry effects, no weights",
+statistic,CR1 covariance of the real GVA and GHG intensity coefficients (x 10^6),,,,,,,,,,,,,-1.27852,,from the country cluster scores of the same fit,
+statistic,CR1 correlation of the real GVA and GHG intensity coefficients,,,,,,,,,,,,,-0.47984,,not assumed zero,
+check,variance identity: Var(GHG) minus [Var(GVA) + Var(intensity) + 2 Cov] (x 10^6),,,,,,,,,,,,,1.69407e-15,pass,CR1; holds exactly because the residuals add up,
+statistic,"CR1 Wald test that both components are zero: F(2, 26)",,,,,,,,,,,,,2.31243,,p = 0.119; exploratory,0.11904

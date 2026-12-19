@@ -1,0 +1,21 @@
+model,identity,b_derived,b_difference,gap,same_sample,same_regressors_and_weights,n_obs,result
+S1,b_prod_hour = b_gva_real - b_hours,0.00250157,0.00250157,0,true,true,302,pass
+S1,b_ghg_intensity = b_ghg - b_gva_real,-0.00520405,-0.00520405,-8.67362e-19,true,true,302,pass
+S1,b_prod_person = b_gva_real - b_persons,0.00255598,0.00255598,0,true,true,302,pass
+S1,b_hours_per_person = b_hours - b_persons,5.44125e-05,5.44125e-05,2.57498e-19,true,true,302,pass
+B_prime,b_prod_hour = b_gva_real - b_hours,0.00145838,0.00145838,-2.1684e-19,true,true,305,pass
+B_prime,b_ghg_intensity = b_ghg - b_gva_real,-0.00293945,-0.00293945,4.33681e-19,true,true,305,pass
+B_prime,b_prod_person = b_gva_real - b_persons,0.00180842,0.00180842,0,true,true,305,pass
+B_prime,b_hours_per_person = b_hours - b_persons,0.000350038,0.000350038,5.42101e-20,true,true,305,pass
+B,b_prod_hour = b_gva_real - b_hours,0.00376228,0.00376228,4.33681e-19,true,true,302,pass
+B,b_ghg_intensity = b_ghg - b_gva_real,-0.000570898,-0.000570898,8.67362e-19,true,true,302,pass
+B,b_prod_person = b_gva_real - b_persons,0.00359215,0.00359215,-8.67362e-19,true,true,302,pass
+B,b_hours_per_person = b_hours - b_persons,-0.000170124,-0.000170124,-1.35525e-19,true,true,302,pass
+P1,b_prod_hour = b_gva_real - b_hours,0.000204203,0.000204203,2.98156e-19,true,true,300,pass
+P1,b_ghg_intensity = b_ghg - b_gva_real,9.7433e-05,9.7433e-05,1.35525e-19,true,true,300,pass
+P1,b_prod_person = b_gva_real - b_persons,0.000242035,0.000242035,5.42101e-20,true,true,300,pass
+P1,b_hours_per_person = b_hours - b_persons,3.78312e-05,3.78312e-05,-1.55854e-19,true,true,300,pass
+B_placebo,b_prod_hour = b_gva_real - b_hours,0.00375884,0.00375884,0,true,true,302,pass
+B_placebo,b_ghg_intensity = b_ghg - b_gva_real,-0.00442069,-0.00442069,-8.67362e-19,true,true,302,pass
+B_placebo,b_prod_person = b_gva_real - b_persons,0.003769,0.003769,0,true,true,302,pass
+B_placebo,b_hours_per_person = b_hours - b_persons,1.01602e-05,1.01602e-05,4.67562e-19,true,true,302,pass

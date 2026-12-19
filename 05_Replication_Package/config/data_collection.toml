@@ -1,0 +1,75 @@
+# Retrieval specification for the Eurostat JSON-stat 2.0 dissemination API.
+# Dimension codes were taken from Eurostat metadata and JSON-stat labels on 2026-12-12.
+# Member states and the outcome window come from config/project.toml.
+# Requests filter only geography and time; every other dimension is retrieved in full, so that
+# definitions (unit, item, technology, pollutant) are chosen when the panel is built, not at retrieval.
+
+[retrieval]
+lang = "EN"
+# Official EU totals, retrieved for reference only. They are never part of the analytical sample.
+reference_aggregates = ["EU27_2020"]
+max_attempts = 4
+backoff_seconds = 2.0
+
+[datasets.isoc_eb_ain2]
+concept = "Enterprise AI adoption (ICT usage in enterprises survey)"
+role = "core"
+# Every published wave is retrieved, so waves are verified rather than assumed.
+time_window = "all"
+
+[datasets.nama_10_a64]
+concept = "Gross value added by industry: current prices, previous-year prices and chain-linked volumes"
+role = "core"
+time_window = "outcome_history"
+
+[datasets.nama_10_a64_e]
+concept = "Employment by industry: persons, jobs and hours worked (national accounts)"
+role = "core"
+time_window = "outcome_history"
+
+[datasets.env_ac_ainah_r2]
+concept = "Air emissions accounts by industry, including total greenhouse gases"
+role = "core"
+time_window = "outcome_history"
+
+[datasets.env_ac_aeint_r2]
+concept = "Official air emissions intensities by industry (cross-check only)"
+role = "optional"
+time_window = "outcome_history"
+
+# Series used only to report how well each required concept was retrieved.
+# The analysis series are selected in src/data_preparation/.
+[[core_concepts]]
+name = "Enterprise AI adoption: at least one AI technology (% of enterprises, 10+ persons employed)"
+dataset = "isoc_eb_ain2"
+select = { indic_is = "E_AI_TANY", unit = "PC_ENT", size_emp = "GE10" }
+
+[[core_concepts]]
+name = "Real GVA: chain-linked volumes (2020), million euro"
+dataset = "nama_10_a64"
+select = { na_item = "B1G", unit = "CLV20_MEUR" }
+
+[[core_concepts]]
+name = "GVA: previous-year prices, million euro"
+dataset = "nama_10_a64"
+select = { na_item = "B1G", unit = "PYP_MEUR" }
+
+[[core_concepts]]
+name = "GVA: current prices, million euro"
+dataset = "nama_10_a64"
+select = { na_item = "B1G", unit = "CP_MEUR" }
+
+[[core_concepts]]
+name = "Employment: total employment (domestic concept), thousand persons"
+dataset = "nama_10_a64_e"
+select = { na_item = "EMP_DC", unit = "THS_PER" }
+
+[[core_concepts]]
+name = "Hours worked: total employment (domestic concept), thousand hours"
+dataset = "nama_10_a64_e"
+select = { na_item = "EMP_DC", unit = "THS_HW" }
+
+[[core_concepts]]
+name = "Total greenhouse gases, tonnes CO2 equivalent"
+dataset = "env_ac_ainah_r2"
+select = { airpol = "GHG", unit = "T" }

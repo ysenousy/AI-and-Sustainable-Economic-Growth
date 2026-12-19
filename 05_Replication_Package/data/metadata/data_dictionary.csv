@@ -1,0 +1,173 @@
+file,column,description,unit,source_or_derivation
+outcomes_annual.csv,grain,Industry grain: national (compulsory survey breakdown) or detailed (finest exact match),,key or classification
+outcomes_annual.csv,country,"EU member state, Eurostat geo code (EL = Greece)",,key or classification
+outcomes_annual.csv,group,"Industry group code (NACE Rev. 2, as used by the ICT enterprise survey)",,key or classification
+outcomes_annual.csv,year,Calendar year of the outcome,year,key or classification
+outcomes_annual.csv,gva_cp_meur,"Gross value added (B1G), current prices",million EUR,nama_10_a64 B1G CP_MEUR
+outcomes_annual.csv,gva_cp_source,"published, components (exact sum of NACE parts) or missing: reason",,nama_10_a64 B1G CP_MEUR
+outcomes_annual.csv,gva_cp_codes,NACE codes whose values were used (+ = summed),,nama_10_a64 B1G CP_MEUR
+outcomes_annual.csv,gva_cp_flags,"Eurostat status flags of the inputs (p provisional, e estimated, d definition differs, b break...)",,nama_10_a64 B1G CP_MEUR
+outcomes_annual.csv,persons_ths,"Total employment, domestic concept (EMP_DC), persons",thousand persons,nama_10_a64_e EMP_DC THS_PER
+outcomes_annual.csv,persons_source,"published, components or missing: reason",,nama_10_a64_e EMP_DC THS_PER
+outcomes_annual.csv,persons_codes,NACE codes used,,nama_10_a64_e EMP_DC THS_PER
+outcomes_annual.csv,persons_flags,Flags of the inputs,,nama_10_a64_e EMP_DC THS_PER
+outcomes_annual.csv,hours_ths,"Hours actually worked, total employment, domestic concept (EMP_DC)",thousand hours,nama_10_a64_e EMP_DC THS_HW
+outcomes_annual.csv,hours_source,"published, components or missing: reason",,nama_10_a64_e EMP_DC THS_HW
+outcomes_annual.csv,hours_codes,NACE codes used,,nama_10_a64_e EMP_DC THS_HW
+outcomes_annual.csv,hours_flags,Flags of the inputs,,nama_10_a64_e EMP_DC THS_HW
+outcomes_annual.csv,ghg_t,"Greenhouse gas emissions (CO2, N2O, CH4, HFC, PFC, SF6, NF3) in CO2 equivalent, air emissions accounts (residence principle, production-based)",tonnes CO2e,env_ac_ainah_r2 GHG T
+outcomes_annual.csv,ghg_source,"published, components or missing: reason",,env_ac_ainah_r2 GHG T
+outcomes_annual.csv,ghg_codes,NACE codes used,,env_ac_ainah_r2 GHG T
+outcomes_annual.csv,ghg_flags,"Flags of the inputs (i = imputed by Eurostat, e estimated)",,env_ac_ainah_r2 GHG T
+outcomes_annual.csv,gva_pyp_meur,Gross value added at previous year's prices (used to chain real GVA),million EUR,nama_10_a64 B1G PYP_MEUR
+outcomes_annual.csv,gva_pyp_flags,Flags of the previous-year-price inputs,,nama_10_a64 B1G PYP_MEUR
+outcomes_annual.csv,gva_real_clv20_meur,"Real GVA, chain-linked volumes, reference year 2020 (level equals current prices in 2020); not additive across groups","million EUR, 2020 chain-linked","nama_10_a64 B1G (CLV20_MEUR, or chained from PYP_MEUR and CP_MEUR)"
+outcomes_annual.csv,gva_real_method,published CLV20 (Eurostat) or chained from PYP/CP (annual overlap: sum PYP(t) / sum CP(t-1)),,"nama_10_a64 B1G (CLV20_MEUR, or chained from PYP_MEUR and CP_MEUR)"
+outcomes_annual.csv,gva_real_flags,Flags of the real GVA level. Published CLV20: the cell's own flag. Chained: flags of every input the level depends on (current prices in 2020 and each annual link between 2020 and the year),,"nama_10_a64 B1G (CLV20_MEUR, or chained from PYP_MEUR and CP_MEUR)"
+outcomes_annual.csv,prod_hour_eur,Labour productivity: real GVA per hour worked = 1000 x gva_real_clv20_meur / hours_ths; levels are not comparable across countries (no price-level adjustment),EUR (2020 chain-linked) per hour,derived
+outcomes_annual.csv,prod_person_eur,"Real GVA per person employed = 1000 x gva_real_clv20_meur / persons_ths (alternative productivity measure, reported separately)",EUR (2020 chain-linked) per person,derived
+outcomes_annual.csv,ghg_intensity_t_per_meur,Emissions intensity = ghg_t / gva_real_clv20_meur,tonnes CO2e per million EUR (2020 chain-linked),derived
+outcomes_annual.csv,change_elapsed_years,Elapsed time of every dln_ change: one calendar year (t-1 to t); not annualized multi-year changes,years,derived
+outcomes_annual.csv,dln_gva_real,Log change of real GVA from t-1 to t (from CLV20 or ln(sum PYP(t)/sum CP(t-1))),log points,derived
+outcomes_annual.csv,dln_gva_real_flags,Flags of the inputs to the change,,derived
+outcomes_annual.csv,dln_persons,"Log change of persons employed, t-1 to t",log points,derived
+outcomes_annual.csv,dln_persons_flags,Flags of both years,,derived
+outcomes_annual.csv,dln_hours,"Log change of hours worked, t-1 to t",log points,derived
+outcomes_annual.csv,dln_hours_flags,Flags of both years,,derived
+outcomes_annual.csv,dln_ghg,"Log change of GHG emissions, t-1 to t",log points,derived
+outcomes_annual.csv,dln_ghg_flags,Flags of both years,,derived
+outcomes_annual.csv,dln_prod_hour,Log change of real GVA per hour = dln_gva_real - dln_hours,log points,derived
+outcomes_annual.csv,dln_prod_person,Log change of real GVA per person = dln_gva_real - dln_persons,log points,derived
+outcomes_annual.csv,dln_ghg_intensity,Log change of emissions intensity = dln_ghg - dln_gva_real,log points,derived
+ai_survey_panel.csv,country,"EU member state, Eurostat geo code (EL = Greece)",,key or classification
+ai_survey_panel.csv,ai_group,ICT enterprise survey industry group code,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_group_label,Survey industry group label (Eurostat),,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,wave,Survey wave (year of fieldwork),year,key or classification
+ai_survey_panel.csv,crosswalk_match,exact or no exact match (see industry_crosswalk.csv),,constructed (see description)
+ai_survey_panel.csv,grains,Analysis grains that use this survey group,,constructed (see description)
+ai_survey_panel.csv,reference_period,Reference period of AI use in the survey,,constructed (see description)
+ai_survey_panel.csv,release_timing,When Eurostat releases the wave,,constructed (see description)
+ai_survey_panel.csv,ai_tany_pct,"E_AI_TANY: Enterprises using at least one of the AI technologies: AI_TTM, AI_TSR, AI_TNLG, AI_TIR, AI_TML, AI_TPA, AI_TAR, E_AI_TPVSG",% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tany_flag,E_AI_TANY: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tany_status,"E_AI_TANY: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tx_pct,"E_AI_TX: Enterprises don't use any of the AI technologies: AI_TTM, AI_TSR, AI_TNLG, AI_TIR, AI_TML, AI_TPA, AI_TAR, E_AI_TPVSG",% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tx_flag,E_AI_TX: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tx_status,"E_AI_TX: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_ttm_pct,E_AI_TTM: Enterprises using AI technologies performing analysis of written language (text mining),% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_ttm_flag,E_AI_TTM: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_ttm_status,"E_AI_TTM: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tsr_pct,E_AI_TSR: Enterprises using AI technologies converting spoken language into machine-readable format (speech recognition),% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tsr_flag,E_AI_TSR: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tsr_status,"E_AI_TSR: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tnlg_pct,"E_AI_TNLG: Enterprises using AI technologies generating written or spoken language or programming codes (natural language generation, speech synthesis)",% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tnlg_flag,E_AI_TNLG: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tnlg_status,"E_AI_TNLG: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tir_pct,"E_AI_TIR: Enterprises using AI technologies identifying objects or persons based on images (image recognition, image processing)",% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tir_flag,E_AI_TIR: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tir_status,"E_AI_TIR: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tml_pct,E_AI_TML: Enterprises using machine learning (e.g. deep learning) for data analysis,% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tml_flag,E_AI_TML: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tml_status,"E_AI_TML: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tpa_pct,E_AI_TPA: Enterprises using AI technologies automating different workflows or assisting in decision making (AI based software robotic process automation),% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tpa_flag,E_AI_TPA: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tpa_status,"E_AI_TPA: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tar_pct,"E_AI_TAR: Enterprises using AI technologies enabling physical movement of machines via autonomous decisions based on observation of surroundings (autonomous robots, self-driving vehicles, autonomous drones)",% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tar_flag,E_AI_TAR: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tar_status,"E_AI_TAR: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tpvsg_pct,"E_AI_TPVSG: Enterprises using AI technologies generating pictures, videos, sound/audio",% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tpvsg_flag,E_AI_TPVSG: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tpvsg_status,"E_AI_TPVSG: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+ai_survey_panel.csv,ai_tany_definition,"Technologies counted by the headline indicator in this wave: documented by Eurostat for 2025, inferred from published codes for 2021-2024",,derived from isoc_eb_ain2
+ai_survey_panel.csv,ai_tany_provisionally_comparable,"true for 2021, 2023, 2024: same published technology codes, so treated as comparable provisionally; questionnaire wording and coverage not verified. false for 2025: the headline counts 8 technologies",,derived from isoc_eb_ain2
+ai_survey_panel.csv,ai_unclassified_pp,100 - headline share - 'no AI' share: enterprises counted in neither (item non-response or national routing; ESMS isoc_e 15.1),percentage points,derived from isoc_eb_ain2
+ai_survey_panel.csv,ai_tany_among_classified_pct,"Headline share among enterprises classified as users or non-users = 100 x any / (any + none); sensitivity measure, assumes the unclassified resemble the classified",% of classified enterprises,derived from isoc_eb_ain2
+ai_survey_panel.csv,ai_any7_lower_bound_pct,Largest single share among the 7 technology indicators published under the same codes in every wave: a lower bound for 'any of the 7' (cross-wave comparability provisional),% of enterprises,derived from isoc_eb_ain2
+ai_survey_panel.csv,ai_tany_change_pp,Change of the headline share since the previous wave with a value (not annualized),percentage points,derived from isoc_eb_ain2
+ai_survey_panel.csv,ai_tany_change_from_wave,Wave the change is measured from,year,derived from isoc_eb_ain2
+ai_survey_panel.csv,ai_tany_change_elapsed_years,Years between the two waves,years,derived from isoc_eb_ain2
+ai_survey_panel.csv,ai_tany_change_provisionally_comparable,"true if neither wave is 2025: both headlines use the same published technology codes (comparability provisional, questionnaires not verified)",,derived from isoc_eb_ain2
+ai_survey_panel.csv,ai_tany_change_break_free,"False if the later wave's headline value carries Eurostat's break-in-series flag b (e.g. FR and SE in 2023, some NL groups in 2025)",,derived from isoc_eb_ain2
+eu_ai_economic_panel.csv,grain,Industry grain: national (compulsory survey breakdown) or detailed (finest exact match),,key or classification
+eu_ai_economic_panel.csv,country,"EU member state, Eurostat geo code (EL = Greece)",,key or classification
+eu_ai_economic_panel.csv,group,"Industry group code (NACE Rev. 2, as used by the ICT enterprise survey)",,key or classification
+eu_ai_economic_panel.csv,group_label,Industry group label (Eurostat NACE Rev. 2 codelist),,Eurostat codelist label
+eu_ai_economic_panel.csv,year,Calendar year of the outcome,year,key or classification
+eu_ai_economic_panel.csv,samples,Candidate samples whose universe includes the row (config/data_preparation.toml),,constructed (see description)
+eu_ai_economic_panel.csv,ai_wave,The year is an AI survey wave and AI columns are attached,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,gva_cp_meur,"Gross value added (B1G), current prices",million EUR,nama_10_a64 B1G CP_MEUR
+eu_ai_economic_panel.csv,gva_cp_source,"published, components (exact sum of NACE parts) or missing: reason",,nama_10_a64 B1G CP_MEUR
+eu_ai_economic_panel.csv,gva_cp_codes,NACE codes whose values were used (+ = summed),,nama_10_a64 B1G CP_MEUR
+eu_ai_economic_panel.csv,gva_cp_flags,"Eurostat status flags of the inputs (p provisional, e estimated, d definition differs, b break...)",,nama_10_a64 B1G CP_MEUR
+eu_ai_economic_panel.csv,persons_ths,"Total employment, domestic concept (EMP_DC), persons",thousand persons,nama_10_a64_e EMP_DC THS_PER
+eu_ai_economic_panel.csv,persons_source,"published, components or missing: reason",,nama_10_a64_e EMP_DC THS_PER
+eu_ai_economic_panel.csv,persons_codes,NACE codes used,,nama_10_a64_e EMP_DC THS_PER
+eu_ai_economic_panel.csv,persons_flags,Flags of the inputs,,nama_10_a64_e EMP_DC THS_PER
+eu_ai_economic_panel.csv,hours_ths,"Hours actually worked, total employment, domestic concept (EMP_DC)",thousand hours,nama_10_a64_e EMP_DC THS_HW
+eu_ai_economic_panel.csv,hours_source,"published, components or missing: reason",,nama_10_a64_e EMP_DC THS_HW
+eu_ai_economic_panel.csv,hours_codes,NACE codes used,,nama_10_a64_e EMP_DC THS_HW
+eu_ai_economic_panel.csv,hours_flags,Flags of the inputs,,nama_10_a64_e EMP_DC THS_HW
+eu_ai_economic_panel.csv,ghg_t,"Greenhouse gas emissions (CO2, N2O, CH4, HFC, PFC, SF6, NF3) in CO2 equivalent, air emissions accounts (residence principle, production-based)",tonnes CO2e,env_ac_ainah_r2 GHG T
+eu_ai_economic_panel.csv,ghg_source,"published, components or missing: reason",,env_ac_ainah_r2 GHG T
+eu_ai_economic_panel.csv,ghg_codes,NACE codes used,,env_ac_ainah_r2 GHG T
+eu_ai_economic_panel.csv,ghg_flags,"Flags of the inputs (i = imputed by Eurostat, e estimated)",,env_ac_ainah_r2 GHG T
+eu_ai_economic_panel.csv,gva_pyp_meur,Gross value added at previous year's prices (used to chain real GVA),million EUR,nama_10_a64 B1G PYP_MEUR
+eu_ai_economic_panel.csv,gva_pyp_flags,Flags of the previous-year-price inputs,,nama_10_a64 B1G PYP_MEUR
+eu_ai_economic_panel.csv,gva_real_clv20_meur,"Real GVA, chain-linked volumes, reference year 2020 (level equals current prices in 2020); not additive across groups","million EUR, 2020 chain-linked","nama_10_a64 B1G (CLV20_MEUR, or chained from PYP_MEUR and CP_MEUR)"
+eu_ai_economic_panel.csv,gva_real_method,published CLV20 (Eurostat) or chained from PYP/CP (annual overlap: sum PYP(t) / sum CP(t-1)),,"nama_10_a64 B1G (CLV20_MEUR, or chained from PYP_MEUR and CP_MEUR)"
+eu_ai_economic_panel.csv,gva_real_flags,Flags of the real GVA level. Published CLV20: the cell's own flag. Chained: flags of every input the level depends on (current prices in 2020 and each annual link between 2020 and the year),,"nama_10_a64 B1G (CLV20_MEUR, or chained from PYP_MEUR and CP_MEUR)"
+eu_ai_economic_panel.csv,prod_hour_eur,Labour productivity: real GVA per hour worked = 1000 x gva_real_clv20_meur / hours_ths; levels are not comparable across countries (no price-level adjustment),EUR (2020 chain-linked) per hour,derived
+eu_ai_economic_panel.csv,prod_person_eur,"Real GVA per person employed = 1000 x gva_real_clv20_meur / persons_ths (alternative productivity measure, reported separately)",EUR (2020 chain-linked) per person,derived
+eu_ai_economic_panel.csv,ghg_intensity_t_per_meur,Emissions intensity = ghg_t / gva_real_clv20_meur,tonnes CO2e per million EUR (2020 chain-linked),derived
+eu_ai_economic_panel.csv,change_elapsed_years,Elapsed time of every dln_ change: one calendar year (t-1 to t); not annualized multi-year changes,years,derived
+eu_ai_economic_panel.csv,dln_gva_real,Log change of real GVA from t-1 to t (from CLV20 or ln(sum PYP(t)/sum CP(t-1))),log points,derived
+eu_ai_economic_panel.csv,dln_gva_real_flags,Flags of the inputs to the change,,derived
+eu_ai_economic_panel.csv,dln_persons,"Log change of persons employed, t-1 to t",log points,derived
+eu_ai_economic_panel.csv,dln_persons_flags,Flags of both years,,derived
+eu_ai_economic_panel.csv,dln_hours,"Log change of hours worked, t-1 to t",log points,derived
+eu_ai_economic_panel.csv,dln_hours_flags,Flags of both years,,derived
+eu_ai_economic_panel.csv,dln_ghg,"Log change of GHG emissions, t-1 to t",log points,derived
+eu_ai_economic_panel.csv,dln_ghg_flags,Flags of both years,,derived
+eu_ai_economic_panel.csv,dln_prod_hour,Log change of real GVA per hour = dln_gva_real - dln_hours,log points,derived
+eu_ai_economic_panel.csv,dln_prod_person,Log change of real GVA per person = dln_gva_real - dln_persons,log points,derived
+eu_ai_economic_panel.csv,dln_ghg_intensity,Log change of emissions intensity = dln_ghg - dln_gva_real,log points,derived
+eu_ai_economic_panel.csv,ai_group_label,Survey industry group label (Eurostat),,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tany_pct,"E_AI_TANY: Enterprises using at least one of the AI technologies: AI_TTM, AI_TSR, AI_TNLG, AI_TIR, AI_TML, AI_TPA, AI_TAR, E_AI_TPVSG",% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tany_flag,E_AI_TANY: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tany_status,"E_AI_TANY: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tx_pct,"E_AI_TX: Enterprises don't use any of the AI technologies: AI_TTM, AI_TSR, AI_TNLG, AI_TIR, AI_TML, AI_TPA, AI_TAR, E_AI_TPVSG",% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tx_flag,E_AI_TX: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tx_status,"E_AI_TX: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_ttm_pct,E_AI_TTM: Enterprises using AI technologies performing analysis of written language (text mining),% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_ttm_flag,E_AI_TTM: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_ttm_status,"E_AI_TTM: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tsr_pct,E_AI_TSR: Enterprises using AI technologies converting spoken language into machine-readable format (speech recognition),% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tsr_flag,E_AI_TSR: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tsr_status,"E_AI_TSR: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tnlg_pct,"E_AI_TNLG: Enterprises using AI technologies generating written or spoken language or programming codes (natural language generation, speech synthesis)",% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tnlg_flag,E_AI_TNLG: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tnlg_status,"E_AI_TNLG: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tir_pct,"E_AI_TIR: Enterprises using AI technologies identifying objects or persons based on images (image recognition, image processing)",% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tir_flag,E_AI_TIR: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tir_status,"E_AI_TIR: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tml_pct,E_AI_TML: Enterprises using machine learning (e.g. deep learning) for data analysis,% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tml_flag,E_AI_TML: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tml_status,"E_AI_TML: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tpa_pct,E_AI_TPA: Enterprises using AI technologies automating different workflows or assisting in decision making (AI based software robotic process automation),% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tpa_flag,E_AI_TPA: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tpa_status,"E_AI_TPA: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tar_pct,"E_AI_TAR: Enterprises using AI technologies enabling physical movement of machines via autonomous decisions based on observation of surroundings (autonomous robots, self-driving vehicles, autonomous drones)",% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tar_flag,E_AI_TAR: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tar_status,"E_AI_TAR: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tpvsg_pct,"E_AI_TPVSG: Enterprises using AI technologies generating pictures, videos, sound/audio",% of enterprises with 10+ persons employed,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tpvsg_flag,E_AI_TPVSG: Eurostat status flag,,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tpvsg_status,"E_AI_TPVSG: value, suppressed (status only) or not published",,"isoc_eb_ain2 (unit PC_ENT, size_emp GE10)"
+eu_ai_economic_panel.csv,ai_tany_definition,"Technologies counted by the headline indicator in this wave: documented by Eurostat for 2025, inferred from published codes for 2021-2024",,derived from isoc_eb_ain2
+eu_ai_economic_panel.csv,ai_tany_provisionally_comparable,"true for 2021, 2023, 2024: same published technology codes, so treated as comparable provisionally; questionnaire wording and coverage not verified. false for 2025: the headline counts 8 technologies",,derived from isoc_eb_ain2
+eu_ai_economic_panel.csv,ai_unclassified_pp,100 - headline share - 'no AI' share: enterprises counted in neither (item non-response or national routing; ESMS isoc_e 15.1),percentage points,derived from isoc_eb_ain2
+eu_ai_economic_panel.csv,ai_tany_among_classified_pct,"Headline share among enterprises classified as users or non-users = 100 x any / (any + none); sensitivity measure, assumes the unclassified resemble the classified",% of classified enterprises,derived from isoc_eb_ain2
+eu_ai_economic_panel.csv,ai_any7_lower_bound_pct,Largest single share among the 7 technology indicators published under the same codes in every wave: a lower bound for 'any of the 7' (cross-wave comparability provisional),% of enterprises,derived from isoc_eb_ain2
+eu_ai_economic_panel.csv,ai_tany_change_pp,Change of the headline share since the previous wave with a value (not annualized),percentage points,derived from isoc_eb_ain2
+eu_ai_economic_panel.csv,ai_tany_change_from_wave,Wave the change is measured from,year,derived from isoc_eb_ain2
+eu_ai_economic_panel.csv,ai_tany_change_elapsed_years,Years between the two waves,years,derived from isoc_eb_ain2
+eu_ai_economic_panel.csv,ai_tany_change_provisionally_comparable,"true if neither wave is 2025: both headlines use the same published technology codes (comparability provisional, questionnaires not verified)",,derived from isoc_eb_ain2
+eu_ai_economic_panel.csv,ai_tany_change_break_free,"False if the later wave's headline value carries Eurostat's break-in-series flag b (e.g. FR and SE in 2023, some NL groups in 2025)",,derived from isoc_eb_ain2

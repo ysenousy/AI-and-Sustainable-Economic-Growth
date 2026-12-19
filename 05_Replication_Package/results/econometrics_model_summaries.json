@@ -1,0 +1,485 @@
+{
+ "units": {
+  "estimate": "log points per percentage point of the exposure",
+  "estimate_x1000": "log points x 100 per 10 pp"
+ },
+ "inference": {
+  "cr1": "clustered by country, factor G/(G-1)(N-1)/(N-K), K = rank of [x, fixed effects], t(G-1)",
+  "bootstrap": "wild cluster restricted, 9999 replications, seed 20261212"
+ },
+ "models": [
+  {
+   "model": "S1",
+   "design": "S1",
+   "sample": "common sample (exposure and all four core changes)",
+   "period": "dAI 2023-2024; outcome 2023-2024",
+   "n_obs": 302,
+   "n_units": 302,
+   "n_clusters": 27,
+   "n_industries": 12,
+   "fixed_effects": "country, industry",
+   "cluster": "country",
+   "weights": "none",
+   "sample_sha256": "d90b8aed2e1645d8fe527fb7404034d41fa53bb825292705d84148de3a4691e3",
+   "fe_rank": 38,
+   "k_parameters": 39,
+   "df_t": 26,
+   "design_role": "primary",
+   "outcomes": {
+    "prod_hour": {
+     "estimate": 0.002501566201314089,
+     "se_cr1": 0.0015800680056353314,
+     "ci_low": -0.0007463100993270414,
+     "ci_high": 0.005749442501955219,
+     "p_cr1": 0.12546515021566096,
+     "boot_rademacher_p_two_sided": 0.12041204120412041,
+     "boot_webb_p_two_sided": 0.12041204120412041,
+     "holm_p_cr1": 0.3763954506469829,
+     "holm_boot_rademacher_p_two_sided": 0.36123612361236124,
+     "distinguishable_from_zero": false,
+     "se_hc1": 0.0016238290835023951,
+     "se_twoway": 0.0016827219572186371,
+     "reading": "not distinguishable from zero: the 95% interval is reported as a bound"
+    },
+    "hours": {
+     "estimate": -0.0007496429236295108,
+     "se_cr1": 0.0010859919923935123,
+     "ci_low": -0.002981931434124784,
+     "ci_high": 0.0014826455868657627,
+     "p_cr1": 0.49613189032752136,
+     "boot_rademacher_p_two_sided": 0.5511551155115512,
+     "boot_webb_p_two_sided": 0.5516551655165517,
+     "holm_p_cr1": 0.49613189032752136,
+     "holm_boot_rademacher_p_two_sided": 0.5511551155115512,
+     "distinguishable_from_zero": false,
+     "se_hc1": 0.0008321154768589918,
+     "se_twoway": 0.0009861283031162792,
+     "reading": "not distinguishable from zero: the 95% interval is reported as a bound"
+    },
+    "ghg": {
+     "estimate": -0.003452127274971646,
+     "se_cr1": 0.002514314080510808,
+     "ci_low": -0.008620373885455855,
+     "ci_high": 0.0017161193355125638,
+     "p_cr1": 0.18148221508235896,
+     "boot_rademacher_p_two_sided": 0.1549154915491549,
+     "boot_webb_p_two_sided": 0.15181518151815182,
+     "holm_p_cr1": 0.3763954506469829,
+     "holm_boot_rademacher_p_two_sided": 0.36123612361236124,
+     "distinguishable_from_zero": false,
+     "se_hc1": 0.002343682689910231,
+     "se_twoway": 0.0022511558587769397,
+     "reading": "not distinguishable from zero: the 95% interval is reported as a bound"
+    },
+    "persons": {
+     "estimate": -0.0008040554286625476,
+     "se_cr1": 0.0009814387102749073,
+     "ci_low": -0.0028214315898562967,
+     "ci_high": 0.0012133207325312012,
+     "p_cr1": 0.4200836328668145,
+     "boot_rademacher_p_two_sided": 0.47824782478247824,
+     "boot_webb_p_two_sided": 0.4730473047304731,
+     "se_hc1": 0.0007469510457048125,
+     "se_twoway": 0.0008085369098670643,
+     "reading": "not part of the primary family: unadjusted, no confirmatory claim"
+    },
+    "gva_real": {
+     "estimate": 0.0017519232776845779,
+     "se_cr1": 0.0009426047473524696,
+     "ci_low": -0.0001856285295029354,
+     "ci_high": 0.0036894750848720913,
+     "p_cr1": 0.07444035876796384,
+     "boot_rademacher_p_two_sided": 0.0748074807480748,
+     "boot_webb_p_two_sided": 0.0742074207420742,
+     "se_hc1": 0.0013604452241750581,
+     "se_twoway": 0.000996339556478809,
+     "reading": "not part of the primary family: unadjusted, no confirmatory claim"
+    },
+    "ghg_intensity": {
+     "estimate": -0.005204050552656225,
+     "se_cr1": 0.002826714761049317,
+     "ci_low": -0.011014445958639402,
+     "ci_high": 0.0006063448533269533,
+     "p_cr1": 0.07705700701303986,
+     "boot_rademacher_p_two_sided": 0.06240624062406241,
+     "boot_webb_p_two_sided": 0.06240624062406241,
+     "se_hc1": 0.002734628580833681,
+     "se_twoway": 0.0023408962226125368,
+     "reading": "not part of the primary family: unadjusted, no confirmatory claim"
+    },
+    "prod_person": {
+     "estimate": 0.0025559787063471253,
+     "se_cr1": 0.0014870389525691815,
+     "ci_low": -0.0005006736370674653,
+     "ci_high": 0.0056126310497617155,
+     "p_cr1": 0.09753064159020175,
+     "boot_rademacher_p_two_sided": 0.0819081908190819,
+     "boot_webb_p_two_sided": 0.08070807080708071,
+     "se_hc1": 0.001592786643269289,
+     "se_twoway": 0.0015468018988991211,
+     "reading": "not part of the primary family: unadjusted, no confirmatory claim"
+    },
+    "hours_per_person": {
+     "estimate": 5.4412505033037126e-05,
+     "se_cr1": 0.00029258632250724596,
+     "ci_low": -0.0005470072942248599,
+     "ci_high": 0.0006558323042909341,
+     "p_cr1": 0.8539110089247188,
+     "boot_rademacher_p_two_sided": 0.8531853185318532,
+     "boot_webb_p_two_sided": 0.8546854685468547,
+     "se_hc1": 0.0003114504736099174,
+     "se_twoway": 0.0003685152366848846,
+     "reading": "not part of the primary family: unadjusted, no confirmatory claim"
+    }
+   }
+  },
+  {
+   "model": "B_prime",
+   "design": "B_prime",
+   "sample": "common sample (exposure and all four core changes)",
+   "period": "AI 2023; outcome 2023-2024",
+   "n_obs": 305,
+   "n_units": 305,
+   "n_clusters": 27,
+   "n_industries": 12,
+   "fixed_effects": "country, industry",
+   "cluster": "country",
+   "weights": "none",
+   "sample_sha256": "d01d93b9e1979428bbf5314457638d0f91954b56cd8826773d39301529c2bf32",
+   "fe_rank": 38,
+   "k_parameters": 39,
+   "df_t": 26,
+   "design_role": "principal secondary",
+   "outcomes": {
+    "prod_hour": {
+     "estimate": 0.0014583818142007664,
+     "se_cr1": 0.0012984931622272754,
+     "ci_low": -0.001210709106633852,
+     "ci_high": 0.004127472735035385,
+     "p_cr1": 0.2716448168540415,
+     "boot_rademacher_p_two_sided": 0.24302430243024303
+    },
+    "hours": {
+     "estimate": 0.0005193614293185202,
+     "se_cr1": 0.0008985541066075834,
+     "ci_low": -0.0013276429890267988,
+     "ci_high": 0.0023663658476638393,
+     "p_cr1": 0.5682390502512629,
+     "boot_rademacher_p_two_sided": 0.551955195519552
+    },
+    "ghg": {
+     "estimate": -0.0009617066116879015,
+     "se_cr1": 0.0016376437106753313,
+     "ci_low": -0.004327931468989369,
+     "ci_high": 0.0024045182456135664,
+     "p_cr1": 0.562101232168482,
+     "boot_rademacher_p_two_sided": 0.5518551855185518
+    },
+    "persons": {
+     "estimate": 0.00016932300696792933,
+     "se_cr1": 0.0007932710755878486,
+     "ci_low": -0.0014612690417267757,
+     "ci_high": 0.0017999150556626345,
+     "p_cr1": 0.8326416120930049,
+     "boot_rademacher_p_two_sided": 0.82998299829983
+    },
+    "gva_real": {
+     "estimate": 0.001977743243519287,
+     "se_cr1": 0.0011464124268928484,
+     "ci_low": -0.00037874124878496413,
+     "ci_high": 0.004334227735823538,
+     "p_cr1": 0.09636830589616219,
+     "boot_rademacher_p_two_sided": 0.0667066706670667
+    },
+    "ghg_intensity": {
+     "estimate": -0.002939449855207188,
+     "se_cr1": 0.0015706791994902032,
+     "ci_low": -0.006168027188423296,
+     "ci_high": 0.00028912747800892034,
+     "p_cr1": 0.07257549993956047,
+     "boot_rademacher_p_two_sided": 0.0773077307730773
+    },
+    "prod_person": {
+     "estimate": 0.0018084202365513575,
+     "se_cr1": 0.001282012218105752,
+     "ci_low": -0.0008267936184648418,
+     "ci_high": 0.004443634091567557,
+     "p_cr1": 0.17021251743878496,
+     "boot_rademacher_p_two_sided": 0.1415141514151415
+    },
+    "hours_per_person": {
+     "estimate": 0.00035003842235059086,
+     "se_cr1": 0.0003364715261513662,
+     "ci_low": -0.0003415887049186321,
+     "ci_high": 0.0010416655496198138,
+     "p_cr1": 0.3077687450803337,
+     "boot_rademacher_p_two_sided": 0.30793079307930793
+    }
+   }
+  },
+  {
+   "model": "B",
+   "design": "B",
+   "sample": "common sample (exposure and all four core changes)",
+   "period": "AI 2021; outcome 2021-2024",
+   "n_obs": 302,
+   "n_units": 302,
+   "n_clusters": 27,
+   "n_industries": 12,
+   "fixed_effects": "country, industry",
+   "cluster": "country",
+   "weights": "none",
+   "sample_sha256": "ffb76a487ab91553d2e18c2c35f948b40dda19cfc25f45abf238ab7611167c8a",
+   "fe_rank": 38,
+   "k_parameters": 39,
+   "df_t": 26,
+   "design_role": "secondary",
+   "outcomes": {
+    "prod_hour": {
+     "estimate": 0.0037622780381035823,
+     "se_cr1": 0.0022793708972590468,
+     "ci_low": -0.0009230359427981698,
+     "ci_high": 0.008447592019005334,
+     "p_cr1": 0.1108548791064976,
+     "boot_rademacher_p_two_sided": 0.14371437143714372
+    },
+    "hours": {
+     "estimate": -0.0006671771035802224,
+     "se_cr1": 0.0013326367432120391,
+     "ci_low": -0.0034064511602697094,
+     "ci_high": 0.002072096953109264,
+     "p_cr1": 0.620833235656759,
+     "boot_rademacher_p_two_sided": 0.6114611461146114
+    },
+    "ghg": {
+     "estimate": 0.0025242033548602836,
+     "se_cr1": 0.0062261106942157725,
+     "ci_low": -0.010273750465349347,
+     "ci_high": 0.015322157175069913,
+     "p_cr1": 0.6884840864214055,
+     "boot_rademacher_p_two_sided": 0.6937693769376938
+    },
+    "persons": {
+     "estimate": -0.0004970535067302518,
+     "se_cr1": 0.000976759061622097,
+     "ci_low": -0.0025048105123556437,
+     "ci_high": 0.00151070349889514,
+     "p_cr1": 0.6151275826322111,
+     "boot_rademacher_p_two_sided": 0.6063606360636064
+    },
+    "gva_real": {
+     "estimate": 0.0030951009345233592,
+     "se_cr1": 0.0022768394428485236,
+     "ci_low": -0.0015850095673149802,
+     "ci_high": 0.007775211436361699,
+     "p_cr1": 0.1856991515161761,
+     "boot_rademacher_p_two_sided": 0.21782178217821782
+    },
+    "ghg_intensity": {
+     "estimate": -0.0005708975796630748,
+     "se_cr1": 0.006626028170458094,
+     "ci_low": -0.014190893545316552,
+     "ci_high": 0.013049098385990401,
+     "p_cr1": 0.9319994476843894,
+     "boot_rademacher_p_two_sided": 0.9311931193119312
+    },
+    "prod_person": {
+     "estimate": 0.0035921544412536102,
+     "se_cr1": 0.0024558856293096162,
+     "ci_low": -0.0014559907677322431,
+     "ci_high": 0.008640299650239464,
+     "p_cr1": 0.15554135208666553,
+     "boot_rademacher_p_two_sided": 0.20552055205520553
+    },
+    "hours_per_person": {
+     "estimate": -0.00017012359684997073,
+     "se_cr1": 0.0007955046500683955,
+     "ci_low": -0.0018053068236428417,
+     "ci_high": 0.0014650596299429,
+     "p_cr1": 0.8323274438140673,
+     "boot_rademacher_p_two_sided": 0.8212821282128213
+    }
+   }
+  },
+  {
+   "model": "P1",
+   "design": "P1",
+   "sample": "common sample (exposure and all four core changes)",
+   "period": "dAI 2023-2024; outcome 2016-2019 (annual average)",
+   "n_obs": 300,
+   "n_units": 300,
+   "n_clusters": 27,
+   "n_industries": 12,
+   "fixed_effects": "country, industry",
+   "cluster": "country",
+   "weights": "none",
+   "sample_sha256": "09a5b64c5816bd5f6d570a117fcd0163f2e5bcac4ec344bc2b6270ce61bf4710",
+   "fe_rank": 38,
+   "k_parameters": 39,
+   "df_t": 26,
+   "design_role": "falsification of S1",
+   "outcomes": {
+    "prod_hour": {
+     "estimate": 0.00020420348096128674,
+     "se_cr1": 0.0008144311681627598,
+     "ci_low": -0.0014698837609455565,
+     "ci_high": 0.0018782907228681298,
+     "p_cr1": 0.8039926239166753,
+     "boot_rademacher_p_two_sided": 0.7983798379837984,
+     "holm_p_cr1": 0.8154489382237249,
+     "holm_boot_rademacher_p_two_sided": 0.7983798379837984
+    },
+    "hours": {
+     "estimate": 0.000640916855857504,
+     "se_cr1": 0.00043742851283822465,
+     "ci_low": -0.0002582303295832314,
+     "ci_high": 0.0015400640412982394,
+     "p_cr1": 0.1548576392750487,
+     "boot_rademacher_p_two_sided": 0.1416141614161416,
+     "holm_p_cr1": 0.4645729178251461,
+     "holm_boot_rademacher_p_two_sided": 0.42484248424842486
+    },
+    "ghg": {
+     "estimate": 0.0009425533502419485,
+     "se_cr1": 0.00112004633484136,
+     "ci_low": -0.001359734863668501,
+     "ci_high": 0.0032448415641523976,
+     "p_cr1": 0.40772446911186244,
+     "boot_rademacher_p_two_sided": 0.3789378937893789,
+     "holm_p_cr1": 0.8154489382237249,
+     "holm_boot_rademacher_p_two_sided": 0.7578757875787578
+    },
+    "persons": {
+     "estimate": 0.0006030857008135867,
+     "se_cr1": 0.0004143773093652461,
+     "ci_low": -0.00024867905729229474,
+     "ci_high": 0.0014548504589194681,
+     "p_cr1": 0.15752683050657046,
+     "boot_rademacher_p_two_sided": 0.14541454145414542
+    },
+    "gva_real": {
+     "estimate": 0.0008451203368187904,
+     "se_cr1": 0.0006722970091380632,
+     "ci_low": -0.0005368059569760439,
+     "ci_high": 0.0022270466306136246,
+     "p_cr1": 0.2199061744777735,
+     "boot_rademacher_p_two_sided": 0.2154215421542154
+    },
+    "ghg_intensity": {
+     "estimate": 9.743301342315819e-05,
+     "se_cr1": 0.0013167444134630161,
+     "ci_low": -0.0026091738916185925,
+     "ci_high": 0.0028040399184649087,
+     "p_cr1": 0.9415804169142254,
+     "boot_rademacher_p_two_sided": 0.9398939893989399
+    },
+    "prod_person": {
+     "estimate": 0.00024203463600520376,
+     "se_cr1": 0.0007725123622561813,
+     "ci_low": -0.0013458872663279114,
+     "ci_high": 0.0018299565383383188,
+     "p_cr1": 0.7565459906263858,
+     "boot_rademacher_p_two_sided": 0.751975197519752
+    },
+    "hours_per_person": {
+     "estimate": 3.783115504391711e-05,
+     "se_cr1": 0.00010521911714775766,
+     "ci_low": -0.00017844983776131012,
+     "ci_high": 0.00025411214784914435,
+     "p_cr1": 0.7220902472735498,
+     "boot_rademacher_p_two_sided": 0.727072707270727
+    }
+   }
+  },
+  {
+   "model": "B_placebo",
+   "design": "B_placebo",
+   "sample": "common sample (exposure and all four core changes)",
+   "period": "AI 2021; outcome 2016-2019",
+   "n_obs": 302,
+   "n_units": 302,
+   "n_clusters": 27,
+   "n_industries": 12,
+   "fixed_effects": "country, industry",
+   "cluster": "country",
+   "weights": "none",
+   "sample_sha256": "40df28a7e895c8aeee302575423cd6aefa72ea58a801fa0b305c341bc0959578",
+   "fe_rank": 38,
+   "k_parameters": 39,
+   "df_t": 26,
+   "design_role": "falsification of B",
+   "outcomes": {
+    "prod_hour": {
+     "estimate": 0.0037588431024650126,
+     "se_cr1": 0.0014185520923845768,
+     "ci_low": 0.0008429675163200943,
+     "ci_high": 0.006674718688609931,
+     "p_cr1": 0.013522117111008036,
+     "boot_rademacher_p_two_sided": 0.021802180218021803,
+     "holm_p_cr1": 0.04056635133302411,
+     "holm_boot_rademacher_p_two_sided": 0.06540654065406541
+    },
+    "hours": {
+     "estimate": -3.245234293512922e-05,
+     "se_cr1": 0.0008224697634795321,
+     "ci_low": -0.0017230631541609346,
+     "ci_high": 0.0016581584682906763,
+     "p_cr1": 0.9688273095453142,
+     "boot_rademacher_p_two_sided": 0.966996699669967,
+     "holm_p_cr1": 1.0,
+     "holm_boot_rademacher_p_two_sided": 1.0
+    },
+    "ghg": {
+     "estimate": -0.000694296024018437,
+     "se_cr1": 0.0050899366613117655,
+     "ci_low": -0.011156810672172304,
+     "ci_high": 0.00976821862413543,
+     "p_cr1": 0.8925513414265089,
+     "boot_rademacher_p_two_sided": 0.931893189318932,
+     "holm_p_cr1": 1.0,
+     "holm_boot_rademacher_p_two_sided": 1.0
+    },
+    "persons": {
+     "estimate": -4.2612530393885534e-05,
+     "se_cr1": 0.0007907347912051246,
+     "ci_low": -0.0016679911718751315,
+     "ci_high": 0.0015827661110873604,
+     "p_cr1": 0.9574349236153081,
+     "boot_rademacher_p_two_sided": 0.9573957395739574
+    },
+    "gva_real": {
+     "estimate": 0.0037263907595298834,
+     "se_cr1": 0.001333862885955492,
+     "ci_low": 0.0009845963303352508,
+     "ci_high": 0.0064681851887245165,
+     "p_cr1": 0.009652320806667447,
+     "boot_rademacher_p_two_sided": 0.006400640064006401
+    },
+    "ghg_intensity": {
+     "estimate": -0.004420686783548321,
+     "se_cr1": 0.005510617755325422,
+     "ci_low": -0.01574792380472774,
+     "ci_high": 0.006906550237631099,
+     "p_cr1": 0.42970189475065834,
+     "boot_rademacher_p_two_sided": 0.5025502550255025
+    },
+    "prod_person": {
+     "estimate": 0.003769003289923769,
+     "se_cr1": 0.001416309310111486,
+     "ci_low": 0.0008577378087656555,
+     "ci_high": 0.006680268771081882,
+     "p_cr1": 0.013170077977830097,
+     "boot_rademacher_p_two_sided": 0.0184018401840184
+    },
+    "hours_per_person": {
+     "estimate": 1.016018745875678e-05,
+     "se_cr1": 0.000306356653752448,
+     "ci_low": -0.0006195649330535165,
+     "ci_high": 0.0006398853079710301,
+     "p_cr1": 0.9737966440048669,
+     "boot_rademacher_p_two_sided": 0.9715971597159716
+    }
+   }
+  }
+ ]
+}

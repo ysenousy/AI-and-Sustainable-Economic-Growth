@@ -1,0 +1,63 @@
+table,selector,field,source_value,multiplier,reported
+figure_2_data,group=F,median_2024,5.760000,1,5.76
+figure_2_data,group=J,median_2024,46.530000,1,46.53
+figure_2_data,group=J,median_change,18.290000,1,18.29
+figure_2_data,group=M,median_change,12.070000,1,12.07
+figure_2_data,group=C24_C25,median_change,2.010000,1,2.01
+econometrics_heterogeneity,outcome=ghg class=E,estimate_x1000,-3.57415,1,-3.57
+econometrics_heterogeneity,outcome=ghg class=E,n_obs_in_class,95,1,95
+econometrics_heterogeneity,outcome=ghg class=M,estimate_x1000,-9.20314,1,-9.20
+econometrics_heterogeneity,outcome=ghg class=M,ci_low_x1000,-16.7586,1,-16.76
+econometrics_heterogeneity,outcome=ghg class=M,ci_high_x1000,-1.64763,1,-1.65
+econometrics_heterogeneity,outcome=ghg class=M,n_obs_in_class,48,1,48
+econometrics_model_support,model=S1,n_obs,302,1,302
+econometrics_model_support,model=S1,n_industries,12,1,12
+econometrics_model_support,model=S1,n_clusters,27,1,27
+econometrics_model_support,model=S1,x_residual_sd,3.2478,1,3.25
+econometrics_model_support,model=S1,g_star_rho0,19.549,1,19.5
+econometrics_model_support,model=S1,x_residual_share,0.229705,100,23.0
+econometrics_joint_claim,bootstrap=rademacher role=pre-specified claim,prod_boot_p_greater0,0.0636064,1,0.064
+econometrics_joint_claim,bootstrap=rademacher role=pre-specified claim,hours_boot_p_greater,0.583058,1,0.583
+econometrics_joint_claim,bootstrap=rademacher role=pre-specified claim,ghg_boot_p_less0,0.080308,1,0.080
+econometrics_falsification,model=B_placebo outcome=prod_hour,holm_p_cr1,0.0405664,1,0.041
+econometrics_falsification,model=B_placebo outcome=prod_hour,holm_boot_rademacher_p_two_sided,0.0654065,1,0.065
+econometrics_joint_classification_lpm,tau=0.01,estimate_x1000,0.594678,1,0.59
+econometrics_joint_classification_lpm,tau=0.01,ci_low_x1000,-10.5499,1,-10.55
+econometrics_joint_classification_lpm,tau=0.01,ci_high_x1000,11.7392,1,11.74
+decomposition_lmdi_aggregates,sample=S1 group_type=total,ghg_2023_t,1.96588e+09,1e-06,1965.9
+decomposition_lmdi_aggregates,sample=S1 group_type=total,scale_t,5.05138e+07,1e-06,50.51
+decomposition_lmdi_aggregates,sample=S1 group_type=total,intensity_t,-8.93926e+07,1e-06,-89.39
+decomposition_lmdi_aggregates,sample=S1 group_type=total,change_t,-3.88787e+07,1e-06,-38.88
+decomposition_lmdi_aggregates,sample=S1 group_type=total,change_pct_of_2023,-1.97767,1,-1.98
+decomposition_lmdi_aggregates,sample=S1 group_type=total,aggregate_dln_gva_real,0.0119071,100,1.19
+decomposition_decoupling,class=abs_falling tau=0.01 sample=S1 group=all units,count,65,1,65
+decomposition_decoupling,class=abs_stable tau=0.01 sample=S1 group=all units,count,19,1,19
+decomposition_decoupling,class=relative tau=0.01 sample=S1 group=all units,count,37,1,37
+decomposition_joint_outcomes_by_group,tau=0.01 group_type=all units,pattern_J,41,1,41
+decomposition_joint_outcomes_by_group,tau=0.01 group_type=all units,share_J_units,0.135762,100,13.6
+decomposition_joint_outcomes_by_group,tau=0.01 group_type=all units,share_J_hours_2019,0.0770041,100,7.7
+decomposition_joint_outcomes_by_group,tau=0.01 group_type=all units,share_J_ghg_2023,0.226629,100,22.7
+decomposition_coefficient_split,item=CR1 correlation of the real GVA and GHG intensity coefficients,value,-0.47984,1,-0.48
+decomposition_coefficient_split,"item=CR1 Wald test that both components are zero: F(2, 26)",wald_p,0.11904,1,0.119
+robustness_ghg_complete_case,sample=316,estimate_x1000,-3.64243,1,-3.64
+robustness_ghg_complete_case,sample=316,ci_low_x1000,-7.29602,1,-7.30
+robustness_ghg_complete_case,sample=316,ci_high_x1000,0.0111663,1,0.01
+robustness_ghg_complete_case,sample=316,p_cr1,0.0506539,1,0.051
+robustness_ghg_complete_case,sample=316,boot_rademacher_p,0.00920092,1,0.009
+robustness_classification_by_variant,spec_id=R11a,holm_p_cr1_prod_hour,0.0342003,1,0.034
+robustness_classification_by_variant,spec_id=R11a,holm_p_boot_prod_hour,0.0438044,1,0.044
+robustness_classification_by_variant,spec_id=R11a,holm_p_cr1_ghg,0.0342003,1,0.034
+robustness_classification_by_variant,spec_id=R11a,holm_p_boot_ghg,0.0438044,1,0.044
+robustness_precision_information,outcome=hours assumed_reliability=1 target_x1000=0.5,information_multiple,39.9812,1,40
+design_exposure_reliability,exposure=headline waves=2021-2023-2024 sample=diagnostic sample fixed_effects=country+industry,n_units,288,1,288
+design_exposure_reliability,exposure=headline waves=2021-2023-2024 sample=diagnostic sample fixed_effects=country+industry,n_s1_units_covered,275,1,275
+design_exposure_reliability,exposure=headline waves=2021-2023-2024 sample=diagnostic sample fixed_effects=country+industry,corr,-0.309607,1,-0.31
+design_exposure_reliability,exposure=headline waves=2021-2023-2024 sample=diagnostic sample fixed_effects=country+industry,reliability_upper_bound,0.49524,1,0.495
+design_mde,design=S1 outcome=hours exposure=headline,ni_power_0.0005_d1,0.098124,100,9.8
+weighting_precision_comparison,outcome=hours,S1_300_IE_meat_share,0.574081,100,57.4
+weighting_precision_comparison,outcome=hours,R11a_IE_meat_share,0.0829976,100,8.3
+weighting_precision_comparison,outcome=ghg,S1_300_EE_meat_share,0.65331,100,65.3
+weighting_precision_comparison,outcome=ghg,R11a_EE_meat_share,0.0351666,100,3.5
+sbs_frame_summary,time=2024 group=all groups,with_count,273,1,273
+sbs_frame_summary,time=2024 group=all groups,min,39,1,39
+sbs_frame_summary,time=2024 group=all groups,max,85154,1,85154
