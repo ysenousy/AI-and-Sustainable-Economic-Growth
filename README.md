@@ -36,7 +36,7 @@ The reference style is the template's default numbered style (`sn-mathphys-num`)
 
 ## To complete before submission
 
-1. **Authors and affiliations** in `manuscript.tex` (`\author`, `\affil`, corresponding author e-mail) and on the title page of `supplementary_information.tex`.
+1. **Authors and affiliations** are filled in, in `manuscript.tex` and on the title page of `supplementary_information.tex`; confirm the names, author order, affiliations and e-mails (corresponding author: Youssef Senousy).
 2. **Declarations** in `manuscript.tex`: Funding, Competing interests and Author contributions are marked `[To be completed by the authors.]`. Ethics approval and Consent for publication are given as "Not applicable" because the study uses only published aggregate statistics; confirm this.
 3. **Data and code availability**: deposit `05_Replication_Package/` in a public repository (for example Zenodo, figshare or the Harvard Dataverse), then replace the bracketed placeholders in the Data availability and Code availability statements with the repository name and DOI. Choose a licence for the code and derived data and add it to the package `README.md`.
 4. **Journal requirements**: check the current *Discover Sustainability* submission guidelines for abstract length (the abstract has 231 words), declaration headings, reference style, figure formats and the article processing charge, and adjust if needed.
