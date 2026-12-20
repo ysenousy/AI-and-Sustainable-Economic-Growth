@@ -13,6 +13,9 @@ The commands reproduce the analysis in order:
     paper-outputs       manuscript tables, figures and in-text number checks
     all                 every step above, in order
 
+Two further commands compare files without estimating anything: `verify-outputs` checks every manifest, and
+`article-copies` keeps the figures and tables in the article's folders identical to those of the package.
+
 `collect` re-downloads the Eurostat files from the dissemination API. It is not needed to reproduce the results,
 because the retrieved files are archived in data/raw/.
 """
@@ -55,6 +58,9 @@ def _build_parser() -> argparse.ArgumentParser:
     commands.add_parser("sbs-frame", help="Enterprise frame counts (Structural Business Statistics) for the estimation sample")
     commands.add_parser("paper-outputs", help="Manuscript tables and figures, with checks of the numbers quoted in the text")
     commands.add_parser("verify-outputs", help="Check every results file against the stage manifests")
+    article = commands.add_parser("article-copies", help="Copy the figures and tables to the article's folders and check the "
+                                                         "tables typed into the LaTeX sources")
+    article.add_argument("--check", action="store_true", help="Change nothing; report every difference")
     commands.add_parser("all", help="Run verify, build-panel, design, econometrics, decomposition, robustness, weighting, "
                                     "sbs-frame and paper-outputs in order")
     return parser
@@ -189,17 +195,32 @@ def _run(command: str, config, args) -> int:
     if command == "verify-outputs":
         from decomposition.run import verify_outputs as verify_decomposition
         from econometrics.run import verify_outputs as verify_econometrics
+        from paper_outputs.build import verify_outputs as verify_paper
+        from robustness.run import UPSTREAM_MANIFESTS, verify_manifests
         from robustness.run import verify_outputs as verify_robustness
         from weighting.run import verify_outputs as verify_weighting
 
-        problems = []
-        for verify_stage in (verify_econometrics, verify_decomposition, verify_robustness, verify_weighting):
+        design = verify_manifests(config.root, {"design": UPSTREAM_MANIFESTS["design"]})
+        problems = [r["problems"] for r in design if r["result"] != "pass"]
+        for verify_stage in (verify_econometrics, verify_decomposition, verify_robustness, verify_weighting, verify_paper):
             problems += verify_stage(config.root)
         for problem in problems:
             log.error("%s", problem)
         if not problems:
             log.info("every results file matches its stage manifest")
         return 1 if problems else 0
+
+    if command == "article-copies":
+        from paper_outputs.article import run_article_copies
+
+        result = run_article_copies(config.root, args.check)
+        for path in result["written"]:
+            log.info("updated %s", path)
+        for problem in result["problems"]:
+            log.error("%s", problem)
+        if not result["problems"]:
+            log.info("%d copies are identical to the package outputs; the typed tables match row by row", result["n_copies"])
+        return 1 if result["problems"] else 0
 
     raise ValueError(f"unknown command {command}")
 

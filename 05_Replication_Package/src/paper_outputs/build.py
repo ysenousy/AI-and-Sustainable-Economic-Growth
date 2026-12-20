@@ -6,15 +6,18 @@ Nothing is estimated here: the module formats existing results and checks that t
 agree with them.
 
 Outputs:
-- results/paper/tables/Table_1.csv ... Table_5.csv, Table_A1.csv ... Table_A4.csv   (formatted tables)
+- results/paper/tables/Table_2.csv ... Table_6.csv, Table_A1.csv ... Table_A4.csv   (formatted tables)
 - results/paper/tables/*.tex                                                         (LaTeX rows of the same tables)
 - results/figures/Figure_1.pdf/.png ... Figure_4.pdf/.png                            (vector PDF and 360 dpi PNG)
 - results/paper/figure_2_data.csv        adoption levels and changes by industry plotted in Figure 2
 - results/paper/text_number_checks.csv   every number quoted in the text but not tabulated, with its source value
 - results/paper_outputs_manifest.csv     SHA-256 of every file written
 
-Table 1 defines the variables, Tables 2-5 report the results, Figure 1 is a schematic of the accounting framework,
-Figure 2 describes AI adoption, Figure 3 the emissions decomposition and Figure 4 the sensitivity analysis.
+The numbers are those of the article. Table 2 defines the variables, Table 3 describes the sample, Table 4 reports the
+primary results, Table 5 the baseline and falsification comparisons and Table 6 the weighting comparisons. Table 1 of the
+article compares it with earlier studies; it is compiled by hand and is not an output of this package. Figure 1 is a
+schematic of the accounting framework, Figure 2 describes AI adoption, Figure 3 the emissions decomposition and Figure 4
+the sensitivity analysis.
 """
 
 from __future__ import annotations
@@ -57,7 +60,7 @@ NAMES = ["C10–18   Food to printing", "C19–23   Fuels to minerals", "C24–2
          "H   Transport and storage", "I   Accommodation and food", "J   Information and communication",
          "M   Professional and technical", "N   Administrative and support"]
 
-# Table 1: variable definitions. The Eurostat selections are checked against config/data_collection.toml.
+# Table 2: variable definitions. The Eurostat selections are checked against config/data_collection.toml.
 VARIABLES = [
     ("AI adoption", "Enterprises with 10 or more persons employed using at least one of seven AI technologies, "
      "% of enterprises; changes in percentage points", "isoc_eb_ain2: E_AI_TANY, PC_ENT, GE10", "Exposure"),
@@ -152,22 +155,22 @@ class Builder:
         config = tomllib.loads((self.root / COLLECTION_CONFIG).read_text(encoding="utf-8"))
         configured = [(c["dataset"], c["select"]) for c in config["core_concepts"]]
         if any(s not in configured for s in SELECTIONS):
-            raise PaperOutputError("the Eurostat selections in Table 1 differ from config/data_collection.toml")
-        self.table("1", "Variable|Definition and unit|Eurostat source|Role", [list(v) for v in VARIABLES])
-        self.table("2", "Change|Mean|SD|P25|Median|P75",
+            raise PaperOutputError("the Eurostat selections in Table 2 differ from config/data_collection.toml")
+        self.table("2", "Variable|Definition and unit|Eurostat source|Role", [list(v) for v in VARIABLES])
+        self.table("3", "Change|Mean|SD|P25|Median|P75",
                    [[LABELS[r["variable"]]] + [num(r[k]) for k in ("mean", "sd", "p25", "median", "p75")]
                     for r in desc if r["model"] == "S1"])
         if len(primary) != 8 or len({r["sample_sha256"] for r in primary}) != 1:
             raise PaperOutputError("the eight primary outcomes do not share one sample")
-        self.table("3", "Outcome|Slope|SE|95% CI|p, C / W|Holm, C / W",
+        self.table("4", "Outcome|Slope|SE|95% CI|p, C / W|Holm, C / W",
                    [[LABELS[r["outcome"]], num(r["estimate_x1000"]), num(r["se_cr1_x1000"]), interval(r),
                      pair(r["p_cr1"], r["boot_rademacher_p_two_sided"]),
                      pair(r["holm_p_cr1"], r["holm_boot_rademacher_p_two_sided"])] for r in primary])
         head = "Design|N/G|GVA per hour|Hours|Direct GHG"
-        self.table("4", head, summary(self.load("econometrics_secondary_designs") + self.load("econometrics_falsification"),
+        self.table("5", head, summary(self.load("econometrics_secondary_designs") + self.load("econometrics_falsification"),
                                       {"B_prime": "B′ · 2023 level", "B": "B · 2021 level",
                                        "P1": "P1 · earlier growth", "B_placebo": "B · earlier growth"}))
-        self.table("5", head, summary(grid, dict(S1="S1 · equal", R11a="R11a · hours", R11b="R11b · specific")))
+        self.table("6", head, summary(grid, dict(S1="S1 · equal", R11a="R11a · hours", R11b="R11b · specific")))
         variants = {"R1": "Classified denominator", "R2_TML": "Machine learning", "R2_TSR": "Speech recognition",
                     "R2_TTM": "Text mining", "R2_TNLG": "Language generation", "R2_TIR": "Image recognition",
                     "R2_TPA": "Process automation", "R3": "Omit DK and SE", "R4": "Omit NL for GHG",
@@ -375,7 +378,7 @@ class Builder:
             ax.set(ylim=(6.55, -.55), xlim=(-10, 10), xticks=[-8, -4, 0, 4, 8])
             ax.grid(axis="y", lw=.45, color="#d7e0e5")
         axs[0].set_yticks(range(7), ["S1 · primary", "R11a · hours", "R11b · specific", "R5 · omit provisional",
-                                     "R13b · detailed", "S3 · stacked", "C · long"])
+                                     "R13b · detailed", "S3 · stacked\n2021–23, 2023–24", "C · long\n2021–24"])
         fig.supxlabel("100 × log change per 10 percentage points of adoption", fontsize=9, y=-.05)
         self.save(fig, "Figure_4")
 
@@ -479,6 +482,19 @@ class Builder:
         csv.writer(stream, lineterminator="\n").writerows(manifest)
         (self.root / MANIFEST).write_text(stream.getvalue(), encoding="utf-8", newline="")
         return [rel.as_posix() for rel in sorted(self.files)] + [MANIFEST.as_posix()]
+
+
+def verify_outputs(root: Path) -> list[str]:
+    """Differences between the article's tables and figures on disk and their manifest (empty when everything matches)."""
+    if not (root / MANIFEST).is_file():
+        return [f"{MANIFEST.as_posix()} missing"]
+    with (root / MANIFEST).open(encoding="utf-8", newline="") as handle:
+        recorded = {row["file"]: row["sha256"] for row in csv.DictReader(handle)}
+    problems = [f"{name} missing" for name in recorded if not (root / name).is_file()]
+    problems += [f"{name} changed" for name, digest in recorded.items()
+                 if (root / name).is_file() and sha256_bytes((root / name).read_bytes()) != digest]
+    present = {p.relative_to(root).as_posix() for folder in (OUT_TABLES, OUT_FIGURES) for p in (root / folder).glob("*")}
+    return problems + [f"{name} is not listed in {MANIFEST.as_posix()}" for name in sorted(present - set(recorded))]
 
 
 # -------------------------------------------------------------------------------------------------------- format

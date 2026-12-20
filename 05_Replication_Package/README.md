@@ -2,7 +2,7 @@
 
 **Artificial Intelligence and Sustainable Economic Growth: Evidence from European Industries**
 
-This package reproduces every table, figure and number reported in the article and its Supplementary Information, starting from the Eurostat files retrieved for the study. It contains the raw data, the code, and the outputs of a complete run.
+This package reproduces every empirical table and figure, and the numbers reported in the article and its Supplementary Information, starting from the Eurostat files retrieved for the study. It contains the raw data, the code, and the outputs of a complete run.
 
 ## Contents
 
@@ -18,7 +18,7 @@ This package reproduces every table, figure and number reported in the article a
 | `config/` | Scope, retrieval and panel-construction settings. |
 | `results/tables/` | All results tables from a complete run, with every inference variant and deletion result. |
 | `results/paper/tables/`, `results/figures/` | The tables and figures of the article, as CSV/LaTeX and PDF/PNG. |
-| `results/*_manifest.csv` | SHA-256 of every output, by stage, with the data version and upstream manifests it was built from. |
+| `results/*_manifest.csv` | SHA-256 of the outputs, by stage, with the data version and upstream manifests it was built from. |
 | `requirements.txt` | Pinned Python dependencies (numpy, matplotlib and their dependencies). |
 | `requirements-validation.txt` | Optional environment for the external validation script. |
 
@@ -59,22 +59,26 @@ PYTHONPATH=src .venv/bin/python -m aise all
 | `robustness` | The robustness grid (alternative exposures, samples, periods, weights and fixed effects), leave-one-out analyses, bootstrap diagnostics and precision calculations. | `results/tables/robustness_*.csv` |
 | `weighting` | Exploratory diagnostics specified after the primary and robustness results were known: matched weighted versus equal-weight comparisons and emissions per hour worked. | `results/tables/weighting_*.csv` |
 | `sbs-frame` | Enterprise counts from structural business statistics for the estimation sample (context only). | `results/tables/sbs_frame_*.csv` |
-| `paper-outputs` | Formats the tables and figures of the article from the results tables and checks every number quoted in the text against its source. | `results/paper/`, `results/figures/` |
+| `paper-outputs` | Formats the tables and figures of the article from the results tables and checks the main numbers quoted in the text against their source. | `results/paper/`, `results/figures/` |
 
-`python -m aise verify-outputs` checks every results file against the stage manifests.
+`python -m aise verify-outputs` checks every results file listed in the six output manifests, and reports any file in `results/paper/tables/` or `results/figures/` that is not listed. The two `sbs_frame_*.csv` files are context only and have no manifest.
 
-Inference uses 9,999 bootstrap draws with the fixed seed 20261212, so repeated runs give identical results.
+`python -m aise article-copies` applies when the package sits inside the article repository. It copies the figures and tables to `01_Manuscript/`, `03_Figures/` and `04_Tables/`, and checks that the tables typed into the LaTeX sources match row by row. With `--check` it changes nothing and only reports differences.
+
+Inference uses 9,999 bootstrap draws with the fixed seed 20261212, so repeated runs give identical results. After a complete run, the only file that changes is `data/metadata/processed_manifest.csv`, which records the time at which the panels were built.
 
 ## Where each table and figure comes from
 
+The numbers are those of the article. Table 1, the comparison with earlier studies, is compiled by hand from the literature. It is not an output of this package and is kept with the article.
+
 | In the article | Source table(s) in `results/tables/` |
 |---|---|
-| Table 1 | Variable definitions, checked against `config/data_collection.toml` |
-| Table 2 | `econometrics_descriptives.csv` (model S1) |
-| Table 3 | `econometrics_primary_models.csv` |
-| Table 4 | `econometrics_secondary_designs.csv`, `econometrics_falsification.csv` |
-| Table 5 | `robustness_grid.csv` (S1, R11a, R11b) |
-| Figure 1 | Schematic of the accounting framework; no data |
+| Table 2 | Variable definitions, checked against `config/data_collection.toml` |
+| Table 3 | `econometrics_descriptives.csv` (model S1) |
+| Table 4 | `econometrics_primary_models.csv` |
+| Table 5 | `econometrics_secondary_designs.csv`, `econometrics_falsification.csv` |
+| Table 6 | `robustness_grid.csv` (S1, R11a, R11b) |
+| Figure 1 | Schematic of the accounting framework, drawn by `src/paper_outputs/build.py`; no data |
 | Figure 2 | `econometrics_model_samples.csv` (model S1) and `data/processed/eu_ai_economic_panel.csv`; plotted medians in `results/paper/figure_2_data.csv` |
 | Figure 3 | `decomposition_lmdi_aggregates.csv` |
 | Figure 4 | `robustness_grid.csv` |
@@ -82,7 +86,7 @@ Inference uses 9,999 bootstrap draws with the fixed seed 20261212, so repeated r
 | Supplementary Table A2 | `econometrics_heterogeneity.csv` |
 | Supplementary Table A3 | `weighting_weight_comparisons.csv` |
 | Supplementary Table A4 | `weighting_emissions_per_hour.csv`, `weighting_band_thresholds.csv` |
-| Numbers quoted in the text | `results/paper/text_number_checks.csv` lists each one with its source table, row and value |
+| Numbers quoted in the text | `results/paper/text_number_checks.csv` lists the main numbers that are not in a table, with their source table, row and value |
 
 ## Code
 
@@ -96,7 +100,7 @@ Inference uses 9,999 bootstrap draws with the fixed seed 20261212, so repeated r
 | `src/decomposition/` | LMDI decomposition and joint outcome classification. |
 | `src/robustness/` | Robustness specifications, grid, leave-one-out analyses and precision diagnostics. |
 | `src/weighting/` | Post-results weighting diagnostics and the enterprise-frame counts. |
-| `src/paper_outputs/` | Tables and figures of the article. |
+| `src/paper_outputs/` | Tables and figures of the article, and the check of the copies in the article's folders. |
 
 ### Optional external validation
 
