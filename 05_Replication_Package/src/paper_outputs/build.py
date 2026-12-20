@@ -237,56 +237,63 @@ class Builder:
         self.put(FIGURE_2_DATA, stream.getvalue())
 
     def framework_figure(self) -> None:
-        """Figure 1: schematic of the channels, the accounting identities and the compatible output range."""
-        fig, (ax, bx) = plt.subplots(2, 1, figsize=(7.8, 5.5), gridspec_kw={"height_ratios": [1.6, 1], "hspace": .08})
-        for a in (ax, bx):
+        """Figure 1: schematic of the channels, and of the compatible output range when it is non-empty and when it is empty."""
+        fig, (ax, bx, cx) = plt.subplots(3, 1, figsize=(7.8, 6.6),
+                                         gridspec_kw={"height_ratios": [1.95, 1, 1], "hspace": .1})
+        for a in (ax, bx, cx):
             a.set_axis_off()
         ax.set(xlim=(0, 100), ylim=(0, 66))
 
-        def box(x, y, w, h, text, face="white", edge=INK, size=8.3, color=INK, style="-"):
+        def box(x, y, w, h, text, face="white", edge=INK, size=8.0, style="-"):
             ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.35,rounding_size=1.4", fc=face, ec=edge,
                                         lw=.9, ls=style))
-            ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=size, color=color, linespacing=1.4)
+            ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=size, color=INK, linespacing=1.4)
 
-        def arrow(x0, y0, x1, y1):
-            ax.annotate("", xy=(x1, y1), xytext=(x0, y0),
+        def arrow(x0, x1, y):
+            ax.annotate("", xy=(x1, y), xytext=(x0, y),
                         arrowprops=dict(arrowstyle="-|>", color=MUTED, lw=1, shrinkA=0, shrinkB=0, mutation_scale=9))
 
         ax.text(0, 65, "(a) Channels and observed outcomes", fontsize=9.5, weight="bold", va="top")
         for x, label in [(8, "Exposure"), (35, "Channels (not observed)"), (67.5, "Outcomes (observed)"),
                          (92, "Joint criterion")]:
             ax.text(x, 53.5, label, ha="center", fontsize=8, color=MUTED, style="italic")
-        box(1, 4, 14, 46, "AI diffusion\n\nchange in the\nshare of\nenterprises\nusing AI", face=LIGHT)
+        box(1, 4, 14, 46, "AI diffusion\n\nchange in the\nshare of\nenterprises\nusing AI", face=LIGHT, size=8.3)
         rows = [(44, "task productivity\nprices and product demand", "Real output (GVA)  $g$"),
                 (27, "displacement, new tasks\nworking time", "Labour input (hours)  $h$"),
                 (10, "scale, technique, composition\nrelocation to other producers", "Direct GHG emissions  $e$")]
         for y, channel, outcome in rows:
-            box(20.5, y - 6, 29, 12, channel, edge=MUTED, size=7.5, color=INK, style="--")
-            box(55, y - 6, 25, 12, outcome, edge=BLUE, size=8)
-            arrow(15.6, y, 19.9, y)
-            arrow(50.1, y, 54.4, y)
-            arrow(80.6, y, 84.9, y)
-        box(85.5, 4, 13.5, 46, "Productivity\n$p = g - h > 0$\n\nLabour input\n$h \\geq -\\delta$\n\nEmissions\n$e < 0$\n\n"
-            "Intensity\n$i = e - g$", face=LIGHT, size=8)
+            box(20.5, y - 6, 29, 12, channel, edge=MUTED, size=7.5, style="--")
+            box(55, y - 6, 25, 12, outcome, edge=BLUE)
+            arrow(15.6, 19.9, y)
+            arrow(50.1, 54.4, y)
+            arrow(80.6, 84.9, y)
+        box(85.5, 4, 14.1, 46, "Productivity\n$p = g - h > 0$\n\nLabour input\n$h \\geq -\\delta$\n\n"
+            "Direct emissions\n$e = g + i < 0$", face=LIGHT, size=7.4)
 
-        bx.set(xlim=(-0.6, 10.6), ylim=(-3.1, 3.3))
-        lo, hi = 3.4, 7.0
-        bx.text(-0.6, 3.25, "(b) Range of compatible output growth", fontsize=9.5, weight="bold", va="top")
-        bx.add_patch(plt.Rectangle((lo, -.32), hi - lo, .64, color=BLUE, alpha=.18, lw=0))
-        bx.annotate("", xy=(10.5, 0), xytext=(-0.5, 0),
-                    arrowprops=dict(arrowstyle="-|>", color=INK, lw=1, shrinkA=0, shrinkB=0, mutation_scale=10))
-        bx.plot([lo], [0], "o", ms=7.5, color=BLUE, zorder=4)
-        bx.plot([hi], [0], "o", ms=7.5, mfc="white", mec=BLUE, mew=1.6, zorder=4)
-        bx.text(lo, -.7, "$p - \\delta$", ha="center", va="top", fontsize=10)
-        bx.text(hi, -.7, "$-i$", ha="center", va="top", fontsize=10)
-        bx.text(10.5, -.7, "output growth $g$", ha="right", va="top", fontsize=8.5)
-        bx.text((lo + hi) / 2, .75, "compatible output growth\n$p - \\delta \\leq g < -i$", ha="center", va="bottom",
-                fontsize=8.5, color=BLUE)
-        bx.text(lo / 2 - .3, .75, "hours fall by more\nthan the tolerance $\\delta$", ha="center", va="bottom", fontsize=8.3,
-                color=GOLD)
-        bx.text((hi + 10.5) / 2, .75, "direct emissions\ndo not fall", ha="center", va="bottom", fontsize=8.3, color=GOLD)
-        bx.text(5, -2.15, "The range is nonempty when $e - h = p + i < \\delta$ (for $p > 0$)", ha="center", va="top",
-                fontsize=8.5)
+        def output_range(a, title, shade, points, notes):
+            """One output-growth axis: the shaded interval, its closed or open endpoints and the three regions."""
+            left, right = points[0][0], points[1][0]
+            a.set(xlim=(-0.6, 10.6), ylim=(-2.0, 3.6))
+            a.text(-0.6, 3.55, title, fontsize=9.5, weight="bold", va="top")
+            a.add_patch(plt.Rectangle((left, -.3), right - left, .6, lw=0, **shade))
+            a.annotate("", xy=(10.5, 0), xytext=(-0.5, 0),
+                       arrowprops=dict(arrowstyle="-|>", color=INK, lw=1, shrinkA=0, shrinkB=0, mutation_scale=10))
+            a.text(10.5, -.62, "output growth $g$", ha="right", va="top", fontsize=8, linespacing=1.2)
+            for x, label, closed in points:
+                a.plot([x], [0], "o", ms=7, color=BLUE, mfc=BLUE if closed else "white", mec=BLUE, mew=1.5, zorder=4)
+                a.text(x, -.62, label, ha="center", va="top", fontsize=9.5)
+            for x, (text, color) in zip((left / 2 - .3, (left + right) / 2, (right + 10.5) / 2), notes):
+                a.text(x, .62, text, ha="center", va="bottom", fontsize=8, color=color, linespacing=1.3)
+
+        labour = ("labour condition fails\n$h < -\\delta$", GOLD)
+        emissions = ("emissions condition fails\n$e \\geq 0$", GOLD)
+        output_range(bx, "(b) Non-empty compatible range:  $p + i < \\delta$", dict(color=BLUE, alpha=.18),
+                     [(3.4, "$p - \\delta$", True), (7.0, "$-i$", False)],
+                     [labour, ("both conditions hold\n$p - \\delta \\leq g < -i$", BLUE), emissions])
+        output_range(cx, "(c) Empty compatible range:  $p + i \\geq \\delta$",
+                     dict(facecolor="white", edgecolor=GOLD, hatch="////", alpha=.55),
+                     [(3.4, "$-i$", False), (7.0, "$p - \\delta$", True)],
+                     [labour, ("both conditions fail\n$-i \\leq g < p - \\delta$", GOLD), emissions])
         self.save(fig, "Figure_1")
 
     def adoption_figure(self) -> None:
@@ -327,7 +334,8 @@ class Builder:
         mpl.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False,
                              "axes.spines.left": False, "axes.spines.bottom": False, "text.color": INK,
                              "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK,
-                             "xtick.major.size": 0, "ytick.major.size": 0, "pdf.fonttype": 42})
+                             "xtick.major.size": 0, "ytick.major.size": 0, "pdf.fonttype": 42,
+                             "hatch.linewidth": .6})
         self.framework_figure()
         self.adoption_figure()
         industries = [r for r in self.load("decomposition_lmdi_aggregates") if r["sample"] == "S1" and r["group_type"] == "industry"]

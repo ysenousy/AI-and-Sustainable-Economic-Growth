@@ -1,10 +1,7 @@
-Variable,Definition and unit,Eurostat source,Role
-AI adoption,"Enterprises with 10 or more persons employed using at least one of seven AI technologies, % of enterprises; changes in percentage points","isoc_eb_ain2: E_AI_TANY, PC_ENT, GE10",Exposure
-Real GVA,"Gross value added in chain-linked volumes (2020), million euro; chained from previous-year and current prices where no published series exists","nama_10_a64: B1G; CLV20_MEUR, PYP_MEUR, CP_MEUR","Secondary (output, g)"
-Total hours,"Hours worked by total employment, domestic concept, thousands","nama_10_a64_e: EMP_DC, THS_HW","Primary (labour input, h)"
-Persons employed,"Total employment, domestic concept, thousand persons","nama_10_a64_e: EMP_DC, THS_PER",Secondary
-Direct GHG,"Total greenhouse gas emissions of resident producers, tonnes CO₂ equivalent; households excluded","env_ac_ainah_r2: GHG, T","Primary (emissions, e)"
-GVA per hour,Real GVA divided by total hours,Derived,"Primary (productivity, p)"
-GHG per GVA,Direct GHG divided by real GVA,Derived,"Secondary (intensity, i)"
-GVA per person,Real GVA divided by persons employed,Derived,Secondary
-Hours per person,Total hours divided by persons employed,Derived,Exploratory
+Study,Geographical and analytical scope,Main focus,Analytical approach,Distinction from the present study
+"Bick et al. (2026), working paper",29 European countries by industry; growth windows ending in 2024 and 2025,"AI adoption, output per worker and employment","Growth regressed on 2025 enterprise adoption, with country and industry effects",Employment in persons; emissions outside its scope
+"He and Yang (2025), preprint",31 countries by sector; 2021 and 2023,AI adoption and GHG intensity,Two-way fixed effects and first differences,"Intensity, not absolute emissions; no productivity or labour outcome"
+"Rabadán-Pérez and Muñoz-Céspedes (2026), journal article","26 EU countries, 10 sector groups; 2023","Digital transformation, GVA per person and GHG intensity",Path model with bootstrap; national AI use as moderator,Outcomes in levels; AI not measured by sector; no test on labour input
+"Yilmaz (2026), dataset","27 EU countries, 7 market sectors; 2021 and 2023–2025","Adoption velocity, productivity, employment and hours",Descriptive indicators and classification,Hours included; no emissions variable and no joint test
+"Hambye-Verbrugghen et al. (2026), journal article","31 high-income countries, 16 industries; 1971–2019","Digitalisation, value added growth and energy demand",Index decomposition by digital intensity,Long-run energy use; neither AI adoption nor GHG emissions
+Present study,"27 EU countries, 12 industry groups; 302 units; 2023–2024","AI adoption, real GVA per hour, total hours and absolute direct GHG",Regressions in changes; non-inferiority and intersection–union tests; decomposition of tonnes,"Three outcomes on one sample and one AI contrast; one year, associations only"

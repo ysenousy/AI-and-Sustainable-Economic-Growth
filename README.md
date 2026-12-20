@@ -10,7 +10,7 @@ This repository contains the manuscript, the Supplementary Information, and the 
 
 ## Abstract
 
-Artificial intelligence (AI) is widely expected to raise productivity, but whether its diffusion is compatible with preserved employment and falling emissions, the combination sought by Sustainable Development Goals 8 and 13, has rarely been examined on common data. Eurostat enterprise survey data are matched to national accounts and air emissions accounts for 302 country–industry units across all 27 EU member states. Changes in outcomes between 2023 and 2024 are related to changes in the share of enterprises using AI, controlling for country and industry effects. A ten-percentage-point larger rise in adoption is associated with growth differentials of 2.50 log points in real value added per hour (95% interval −0.75 to 5.75), −0.75 in total hours (−2.98 to 1.48) and −3.45 in absolute direct greenhouse gas emissions (−8.62 to 1.72). All three intervals include zero, and an hours decline larger than the pre-specified 0.50-point margin cannot be excluded. The joint association therefore remains unresolved. Weighting by prior hours tightens the productivity and emissions intervals, but matched comparisons do not establish differences between estimators. Over the same year, covered emissions fell by 38.88 million tonnes, a decline concentrated in utilities and waste and measured without reference to adoption. The criterion permits a small hours decline and imposes no separate condition on growth in total real value added. Simultaneous measurement, uncertain survey precision and the exclusion of indirect emissions limit causal and environmental interpretation.
+Artificial intelligence (AI) is widely expected to raise productivity, but such gains can coincide with falling labour input or rising emissions. Whether the combination sought by Sustainable Development Goals 8 and 13 accompanies AI diffusion has rarely been examined on common data. This study relates changes in the share of enterprises using AI to growth in real value added per hour, total hours and absolute direct greenhouse gas emissions for 302 country–industry units in the 27 EU member states in 2023–2024, controlling for country and industry effects. An accounting framework defines the range of output growth that would sustain labour input and reduce emissions, and a joint test combines a pre-specified non-inferiority margin for hours with directional conditions for productivity and emissions. A ten-percentage-point larger rise in adoption is associated with growth differentials of 2.50 log points in value added per hour (95% interval −0.75 to 5.75), −0.75 in hours (−2.98 to 1.48) and −3.45 in direct emissions (−8.62 to 1.72). All three intervals include zero, a shortfall in hours growth beyond the 0.50-point margin cannot be excluded, and the joint criterion remains unresolved. Supplementary hours weights yield productivity and emissions intervals that exclude zero, but hours remain inconclusive and the weighted and unweighted estimates do not demonstrably differ. Covered emissions fell by 38.88 million tonnes over the year, more than accounted for by utilities and waste and measured without reference to adoption. The estimates are conditional associations and exclude indirect emissions.
 
 **Keywords:** artificial intelligence; labour productivity; working hours; greenhouse gas emissions; absolute decoupling; European industries
 
@@ -18,7 +18,7 @@ Artificial intelligence (AI) is widely expected to raise productivity, but wheth
 
 ## Research design
 
-The study asks whether European industries in which AI diffused faster also recorded higher real gross value added (GVA) per hour, broadly preserved total hours and lower absolute direct greenhouse gas (GHG) emissions. For country $c$, industry $j$ and outcome $Y$, the primary specification is
+The study asks whether European industries in which AI diffused faster also recorded higher growth in real gross value added (GVA) per hour, total hours preserved within a pre-specified tolerance and lower growth in absolute direct greenhouse gas (GHG) emissions. For country $c$, industry $j$ and outcome $Y$, the primary specification is
 
 ```math
 100\,\Delta \ln Y_{cj} = \alpha_c + \gamma_j + \beta_Y \left(\Delta \mathit{AI}_{cj} / 10\right) + u_{cj}
@@ -28,7 +28,8 @@ where $\Delta \mathit{AI}_{cj}$ is the 2023–2024 change, in percentage points,
 
 - **Sample.** 302 country–industry units, covering 27 EU member states and 12 industry groups.
 - **Inference.** Standard errors are clustered by country (CR1) and accompanied by a null-imposed wild cluster bootstrap with 9,999 draws. Holm adjustment is applied across the three primary outcomes.
-- **Joint criterion.** An intersection–union test requires productivity growth above zero, hours growth above a pre-specified non-inferiority margin of −0.50 log points, and emissions growth below zero.
+- **Accounting framework.** With productivity growth *p*, output growth *g* and growth in emissions intensity *i*, a tolerated hours loss *δ* and falling direct emissions are compatible only if *p* − *δ* ≤ *g* < −*i*. The range can be empty, and a non-empty range is arithmetic compatibility, not statistical evidence.
+- **Joint criterion.** An intersection–union test requires the associations with productivity growth to exceed zero, with hours growth to exceed a pre-specified non-inferiority margin of −0.50 log points, and with emissions growth to lie below zero.
 - **Emissions accounting.** A logarithmic mean Divisia index (LMDI) decomposition separates the observed change in tonnes into output and intensity contributions.
 
 The estimates describe conditional associations. The design contains no source of exogenous variation in adoption and does not identify causal effects.
@@ -43,7 +44,9 @@ Slopes are in log points per ten-percentage-point larger increase in AI adoption
 | Total hours worked | −0.75 | 1.09 | [−2.98, 1.48] | 0.496 / 0.551 |
 | Direct GHG emissions | −3.45 | 2.51 | [−8.62, 1.72] | 0.376 / 0.361 |
 
-The full set of outcomes is given in [Table 3](04_Tables/Table_3.csv), and the sensitivity analyses in [Table 5](04_Tables/Table_5.csv) and [Supplementary Table A1](04_Tables/Table_A1.csv).
+All three intervals include zero. Non-inferiority of labour input is not established, and the joint criterion is unresolved: the data neither support it nor reject it.
+
+The full set of outcomes is given in [Table 4](04_Tables/Table_4.csv), and the sensitivity analyses in [Table 6](04_Tables/Table_6.csv) and [Supplementary Table A1](04_Tables/Table_A1.csv). [Table 1](04_Tables/Table_1.csv) compares the study with the closest related work.
 
 ## Repository structure
 
@@ -51,8 +54,8 @@ The full set of outcomes is given in [Table 3](04_Tables/Table_3.csv), and the s
 |---|---|
 | [`01_Manuscript/`](01_Manuscript/) | LaTeX source of the article, with its bibliography, class and style files, and figures |
 | [`02_Supplementary_Information/`](02_Supplementary_Information/) | Harmonisation and sample construction, inference and accounting details, Supplementary Tables A1–A4, and the reproduction protocol |
-| [`03_Figures/`](03_Figures/) | Figures 1–4 in PDF and PNG format |
-| [`04_Tables/`](04_Tables/) | Tables 1–5 and Supplementary Tables A1–A4 in CSV format |
+| [`03_Figures/`](03_Figures/) | Figures 1–4 in PDF and PNG format, and a standalone script for Figure 1 |
+| [`04_Tables/`](04_Tables/) | Tables 1–6 and Supplementary Tables A1–A4 in CSV format |
 | [`05_Replication_Package/`](05_Replication_Package/) | Archived raw data, processed panels, source code and complete results |
 
 ## Data
@@ -92,6 +95,8 @@ PYTHONPATH=src .venv/bin/python -m aise all
 ```
 
 The command verifies the raw files, rebuilds the panels, estimates all models and regenerates the tables and figures, stopping at the first failed check. The bootstrap uses a fixed seed, so repeated runs give identical results. The [replication package documentation](05_Replication_Package/README.md) describes each stage and maps every table and figure to its source file.
+
+The package keeps the numbering it had before the literature comparison was added to the article as Table 1. Its Tables 1–5 are Tables 2–6 of the article, with identical values; Supplementary Tables A1–A4 and Figures 1–4 have the same numbers in both. Figure 1 is a schematic without data; [`figure_1_framework.py`](03_Figures/figure_1_framework.py) draws the same figure on its own, without the package.
 
 ## Compiling the documents
 

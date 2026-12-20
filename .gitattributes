@@ -1,0 +1,2 @@
+# Keep the replication package byte for byte: its checks compare files with recorded SHA-256 checksums.
+05_Replication_Package/** -text
