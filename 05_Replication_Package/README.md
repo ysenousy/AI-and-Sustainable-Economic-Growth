@@ -17,7 +17,7 @@ This package reproduces every empirical table and figure, and the numbers report
 | `src/` | Python code (see *Code* below). |
 | `config/` | Scope, retrieval and panel-construction settings. |
 | `results/tables/` | All results tables from a complete run, with every inference variant and deletion result. |
-| `results/paper/tables/`, `results/figures/` | The tables and figures of the article, as CSV/LaTeX and PDF/PNG. |
+| `results/paper/tables/`, `results/figures/` | The tables and figures of the article, as CSV/LaTeX and PDF/PNG/JPEG (JPEG at 300 dpi). |
 | `results/*_manifest.csv` | SHA-256 of the outputs, by stage, with the data version and upstream manifests it was built from. |
 | `requirements.txt` | Pinned Python dependencies (numpy, matplotlib and their dependencies). |
 | `requirements-validation.txt` | Optional environment for the external validation script. |

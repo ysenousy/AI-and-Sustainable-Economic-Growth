@@ -1,5 +1,5 @@
 %% Manuscript prepared with the Springer Nature LaTeX template (sn-jnl.cls, version 3.1, December 2024).
-%% Compile with pdfLaTeX and BibTeX: pdflatex manuscript; bibtex manuscript; pdflatex manuscript; pdflatex manuscript.
+%% Compile with pdfLaTeX and BibTeX: pdflatex manuscript; bibtex manuscript; pdflatex manuscript; pdflatex manuscript; pdflatex manuscript.
 %% Reference style: Math and Physical Sciences numbered (sn-mathphys-num). To switch style, change the class option only
 %% (for example sn-basic or sn-mathphys-ay).
 
@@ -13,6 +13,7 @@
 \usepackage{manyfoot}%
 \usepackage{booktabs}%
 \usepackage{array}%
+\usepackage{xurl}%
 
 \raggedbottom
 
@@ -201,7 +202,7 @@ The unit of analysis is an industry group within an EU member state. For each un
 \begin{table}[htbp]
 \footnotesize
 \caption{Variables, definitions and sources}\label{tab:variables}
-\begin{tabular*}{\textwidth}{@{\extracolsep\fill}>{\raggedright\arraybackslash}p{.13\textwidth}>{\raggedright\arraybackslash}p{.40\textwidth}>{\raggedright\arraybackslash}p{.22\textwidth}>{\raggedright\arraybackslash}p{.15\textwidth}}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}>{\raggedright\arraybackslash}p{.13\textwidth}>{\raggedright\arraybackslash}p{.40\textwidth}>{\raggedright\arraybackslash}p{.22\textwidth}>{\raggedright\arraybackslash}p{.15\textwidth}@{}}
 \toprule
 Variable & Definition and unit & Eurostat source & Role \\
 \midrule
@@ -458,9 +459,6 @@ The online Supplementary Information documents the harmonisation of industries a
 %% \bmhead{Acknowledgements}
 %% [Optional. To be completed by the authors.]
 
-%% \bmhead{Use of artificial intelligence tools}
-%% [To be completed by the authors if required: state which tools were used, for what purpose, and that the authors take full responsibility for the content.]
-
 \section*{Declarations}
 
 \bmhead{Funding}
@@ -494,7 +492,7 @@ Yasmine Elgazzar: Conceptualization, writing -- original draft, and manuscript o
 
 \bmhead{Declaration of generative AI use}
 
-Generative AI tools were used to assist with software development and manuscript writing. The authors reviewed and verified the outputs and take full responsibility for the accuracy, originality, and scientific integrity of the published work.
+Generative AI tools were used to assist with software development (Claude, Anthropic) and manuscript writing (GPT, OpenAI). The authors reviewed and verified the outputs and take full responsibility for the accuracy, originality, and scientific integrity of the published work.
 
 \bibliography{references}
 

@@ -10,6 +10,9 @@
 \captionsetup[table]{labelformat=simple, labelsep=period, name=Table, font=small, labelfont=bf}
 \renewcommand{\thetable}{A\arabic{table}}
 \newcommand{\botrule}{\bottomrule}
+\makeatletter
+\setlength{\@fptop}{0pt}\setlength{\@fpsep}{\floatsep}\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
 \renewcommand{\footnotetext}[1]{\par\smallskip\noindent\parbox{\textwidth}{\footnotesize #1}}
 
 \title{Supplementary Information\\[0.5ex]\large Artificial Intelligence and Sustainable Economic Growth: Evidence from European Industries}
@@ -26,7 +29,7 @@
 
 \section{Harmonisation and sample construction}
 
-The four primary sources are Eurostat's NACE Rev. 2 tables. Adoption is ICT indicator E\_AI\_TANY in enterprise percentages (PC\_ENT) for employment size class GE10. GVA is item B1G, with CLV20\_MEUR for published chain volumes and PYP\_MEUR and CP\_MEUR for the annual overlap. Labour uses EMP\_DC with THS\_HW and THS\_PER, and emissions use GHG in tonnes. The data dictionary and crosswalk in data/metadata record the exact Eurostat aggregates. The analysis groups are C10--18, C19--23, C24--25, C26--33, D with E, F, G, H, I, J, M and N. These are mutually exclusive. Real estate is omitted from S1 and included in a sensitivity check. Matching strings across NACE revisions would not ensure equivalent coverage.
+The four primary sources are Eurostat's NACE Rev.~2 tables. Adoption is ICT indicator E\_AI\_TANY in enterprise percentages (PC\_ENT) for employment size class GE10. GVA is item B1G, with CLV20\_MEUR for published chain volumes and PYP\_MEUR and CP\_MEUR for the annual overlap. Labour uses EMP\_DC with THS\_HW and THS\_PER, and emissions use GHG in tonnes. The data dictionary and crosswalk in \texttt{data/metadata} record the exact Eurostat aggregates. The analysis groups are C10--18, C19--23, C24--25, C26--33, D with E, F, G, H, I, J, M and N. These are mutually exclusive. Real estate is omitted from S1 and included in a sensitivity check. Matching strings across NACE revisions would not ensure equivalent coverage.
 
 For constructed real growth, a link is defined as the sum of current-year GVA at prior-year prices divided by the sum of prior-year GVA at current prices over an identical disjoint set. These links are chained to 2020. The Finnish C19 discrepancy between the component's published volumes and its annual price link is retained. The grouped C19--23 calculation follows the link. Domestic hours and persons and residence-based emissions have different statistical boundaries, which matters especially in transport. Missing, zero or negative endpoints required for logarithms are never replaced by small positive constants.
 
@@ -57,7 +60,7 @@ For the illustrative output comparison, $g - (p - \delta) = h + \delta$. Adding 
 \begin{table}[htbp]
 \footnotesize
 \caption{Alternative exposure, coverage, period and fixed effects}\label{tab:A1}
-\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrr}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrr@{}}
 \toprule
 Design & N/G & GVA per hour & Hours & Direct GHG \\
 \midrule
@@ -171,7 +174,7 @@ R11a & 300 & $-$3.38 & [$-$6.53, $-$0.22] & 0.33 & 0.018 / 0.016 & 0.009 / 0.007
 \begin{enumerate}
 \item \textbf{Data.} The replication package contains every file retrieved from the Eurostat dissemination API on 12 December 2026 (\texttt{data/raw/eurostat/}), with request URLs, timestamps and SHA-256 checksums in \texttt{data/metadata/raw\_manifest.csv}. The structural business statistics files retrieved on 16 December 2026 are in \texttt{data/raw/sbs/} with their own manifest. The file \texttt{data/metadata/data\_version.csv} records the checksums of the 112 raw files and the three processed panels that define data version v1. Use the archived observations for exact replication; a current API call can return different values, and the transition from NACE Rev.~2 to Rev.~2.1 can prevent recovery of the historical series.
 \item \textbf{Environment.} Python 3.12 (results were produced with 3.12.10) with the pinned packages in \texttt{requirements.txt} (numpy and matplotlib). Install with \texttt{python -m pip install -r requirements.txt}.
-\item \textbf{Sequence.} From the package root, \texttt{python -m aise all} runs, in order: verification of the raw files; construction of the outcome, AI survey and merged panels; design diagnostics; the econometric models, secondary designs and falsification tests; the LMDI decomposition; the robustness grid; the post-results weighting diagnostics; the enterprise-frame counts; and the tables and figures of the article. Each stage checks that its inputs match the recorded checksums and writes a manifest of its outputs. The full run takes a few minutes on a standard laptop. \texttt{python -m aise verify-outputs} checks every results file listed in the output manifests.
+\item \textbf{Sequence.} From the package root, and with the folder \texttt{src} added to the Python path through the environment variable \texttt{PYTHONPATH}, \texttt{python -m aise all} runs, in order: verification of the raw files; construction of the outcome, AI survey and merged panels; design diagnostics; the econometric models, secondary designs and falsification tests; the LMDI decomposition; the robustness grid; the post-results weighting diagnostics; the enterprise-frame counts; and the tables and figures of the article. Each stage checks that its inputs match the recorded checksums and writes a manifest of its outputs. The full run takes a few minutes on a standard laptop. \texttt{python -m aise verify-outputs} checks every results file listed in the output manifests.
 \item \textbf{Outputs.} Results tables are written to \texttt{results/tables/}, with every inference variant and deletion result retained; the full sensitivity grid is \texttt{results/tables/robustness\_grid.csv}. Tables 2--6 and A1--A4 and all figures of the article are written to \texttt{results/paper/tables/} and \texttt{results/figures/} under the same numbers. Table 1 of the article, the comparison with earlier studies, is compiled by hand and is not an output of the package. The file \texttt{results/paper/text\_number\_checks.csv} lists the main numbers quoted in the text but not shown in a table, with the source value from which each was rounded.
 \item \textbf{Post-results work.} The weighting and emissions-per-hour diagnostics of Section~D were specified after the primary and robustness results were known. They are produced by \texttt{python -m aise weighting} and \texttt{python -m aise sbs-frame}, and their output tables carry the status ``exploratory, post-results''.
 \item \textbf{External validation (optional).} \texttt{src/econometrics/external\_validation.py} compares the coefficients and clustered standard errors with statsmodels and the bootstrap with wildboottest, in a separate environment pinned in \texttt{requirements-validation.txt}.

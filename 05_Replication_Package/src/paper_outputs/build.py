@@ -8,7 +8,7 @@ agree with them.
 Outputs:
 - results/paper/tables/Table_2.csv ... Table_6.csv, Table_A1.csv ... Table_A4.csv   (formatted tables)
 - results/paper/tables/*.tex                                                         (LaTeX rows of the same tables)
-- results/figures/Figure_1.pdf/.png ... Figure_4.pdf/.png                            (vector PDF and 360 dpi PNG)
+- results/figures/Figure_1.pdf/.png/.jpeg ... Figure_4.pdf/.png/.jpeg         (vector PDF, 360 dpi PNG, 300 dpi JPEG)
 - results/paper/figure_2_data.csv        adoption levels and changes by industry plotted in Figure 2
 - results/paper/text_number_checks.csv   every number quoted in the text but not tabulated, with its source value
 - results/paper_outputs_manifest.csv     SHA-256 of every file written
@@ -202,10 +202,11 @@ class Builder:
     # --------------------------------------------------------------------------------------------------- figures
 
     def save(self, fig, name: str) -> None:
-        for ext in ("pdf", "png"):
+        for ext, dpi in (("pdf", 360), ("png", 360), ("jpeg", 300)):
             stream = io.BytesIO()
             meta = {"CreationDate": None, "ModDate": None} if ext == "pdf" else {}
-            fig.savefig(stream, format=ext, metadata=meta, dpi=360, bbox_inches="tight", pad_inches=.09)
+            extra = {"pil_kwargs": {"quality": 95, "subsampling": 0}} if ext == "jpeg" else {"metadata": meta}
+            fig.savefig(stream, format=ext, dpi=dpi, bbox_inches="tight", pad_inches=.09, **extra)
             self.put(OUT_FIGURES / f"{name}.{ext}", stream.getvalue())
         plt.close(fig)
 
@@ -301,8 +302,8 @@ class Builder:
 
     def adoption_figure(self) -> None:
         """Figure 2: median adoption by industry in 2023 and 2024, and the unit-level changes used by S1."""
-        fig, (a1, a2) = plt.subplots(1, 2, figsize=(7.9, 4.7), sharey=True,
-                                     gridspec_kw={"width_ratios": [1, 1.1], "wspace": .06})
+        fig, (a1, a2) = plt.subplots(1, 2, figsize=(5.0, 4.6), sharey=True,
+                                     gridspec_kw={"width_ratios": [1, 1.1], "wspace": .08})
         for ax in (a1, a2):
             for i in range(12):
                 if not i % 2:
@@ -313,11 +314,8 @@ class Builder:
             a1.scatter(r["median_2024"], i, s=34, color=BLUE, zorder=4)
         labels = [f"{n} ({r['n_countries']})" for n, r in zip(NAMES, self.adoption_rows)]
         a1.set(yticks=range(12), yticklabels=labels, ylim=(11.55, -.6), xlim=(0, 50), xticks=[0, 10, 20, 30, 40, 50],
-               xlabel="Median share of enterprises using AI (%)")
+               xlabel="Median share of enterprises\nusing AI (%)")
         a1.tick_params(axis="y", labelsize=8)
-        a1.legend(handles=[Line2D([], [], ls="", marker="o", ms=6, mfc="white", mec=MUTED, mew=1.3, label="2023"),
-                           Line2D([], [], ls="", marker="o", ms=6, color=BLUE, label="2024")],
-                  loc="upper right", frameon=False, fontsize=8)
         a1.set_title("(a) Adoption level", loc="left", fontsize=9.5, weight="bold")
         a2.axvline(0, color=INK, lw=.8)
         for i, r in enumerate(self.adoption_rows):
@@ -325,10 +323,13 @@ class Builder:
             a2.scatter(values, [i + ((k % 5) - 2) * .09 for k in range(len(values))], s=11, color=BLUE, alpha=.5, lw=0,
                        zorder=3)
             a2.scatter(r["median_change"], i, s=34, marker="D", color=INK, edgecolors="white", linewidths=.6, zorder=4)
-        a2.set(xlim=(-5, 35), xticks=[0, 10, 20, 30], xlabel="Change 2023–2024 (percentage points)")
-        a2.legend(handles=[Line2D([], [], ls="", marker="o", ms=4.5, color=BLUE, alpha=.5, mew=0, label="Country–industry unit"),
-                           Line2D([], [], ls="", marker="D", ms=5.5, color=INK, label="Industry median")],
-                  loc="upper right", bbox_to_anchor=(1.02, .9), frameon=False, fontsize=8, handletextpad=.2)
+        a2.set(xlim=(-5, 35), xticks=[0, 10, 20, 30], xlabel="Change 2023–2024\n(percentage points)")
+        fig.legend(handles=[Line2D([], [], ls="", marker="o", ms=6, mfc="white", mec=MUTED, mew=1.3, label="2023"),
+                            Line2D([], [], ls="", marker="o", ms=6, color=BLUE, label="2024"),
+                            Line2D([], [], ls="", marker="o", ms=4.5, color=BLUE, alpha=.5, mew=0, label="Country–industry unit"),
+                            Line2D([], [], ls="", marker="D", ms=5.5, color=INK, label="Industry median")],
+                   loc="upper center", bbox_to_anchor=(.5, -.02), ncol=4, frameon=False, fontsize=8, handletextpad=.2,
+                   columnspacing=1.2)
         a2.set_title("(b) Change in adoption", loc="left", fontsize=9.5, weight="bold")
         self.save(fig, "Figure_2")
 
@@ -346,23 +347,23 @@ class Builder:
         if [r["group"] for r in industries] != GROUPS:
             raise PaperOutputError("unexpected industry order in decomposition_lmdi_aggregates.csv")
         # Figure 3: LMDI contributions to the change in direct emissions, by industry.
-        fig, ax = plt.subplots(figsize=(7.8, 4.8))
+        fig, ax = plt.subplots(figsize=(5.2, 4.2))
         for i, r in enumerate(industries):
             if not i % 2:
                 ax.axhspan(i - .48, i + .48, color="#f1f5f6", lw=0)
-            ax.text(43, i, num(float(r["change_t"]) / 1e6, 2), ha="right", va="center", fontsize=8)
+            ax.text(52, i, num(float(r["change_t"]) / 1e6, 2), ha="right", va="center", fontsize=8)
         ax.axvline(0, color=INK, lw=.8)
         for k, offset, color, label in [("scale_t", -.15, GOLD, "Output"), ("intensity_t", .15, BLUE, "Intensity")]:
             ax.barh([i + offset for i in range(12)], [float(r[k]) / 1e6 for r in industries], height=.26, color=color, label=label)
         ax.scatter([float(r["change_t"]) / 1e6 for r in industries], range(12), s=24, color=INK, marker="D",
                    edgecolors="white", linewidths=.5, zorder=4, label="Net change")
-        ax.set(yticks=range(12), yticklabels=names, xlim=(-88, 45), ylim=(11.55, -.6), xlabel="Million tonnes CO₂ equivalent")
+        ax.set(yticks=range(12), yticklabels=names, xlim=(-88, 54), ylim=(11.55, -.6), xlabel="Million tonnes CO₂ equivalent")
         ax.tick_params(axis="y", labelsize=8)
         ax.legend(loc="lower left", bbox_to_anchor=(0, 1), frameon=False, ncol=3)
-        ax.text(43, -1.04, "Net", ha="right", fontweight="bold")
+        ax.text(52, -1.04, "Net", ha="right", fontweight="bold")
         self.save(fig, "Figure_3")
         # Figure 4: primary slopes and six sensitivity comparisons.
-        fig, axs = plt.subplots(1, 3, figsize=(7.9, 3.05), sharey=True)
+        fig, axs = plt.subplots(1, 3, figsize=(6.2, 3.0), sharey=True)
         specs = ["S1", "R11a", "R11b", "R5", "R13b", "R14_S3_headline_main", "R14_C_headline_main"]
         for ax, k in zip(axs, CORE):
             ax.axvline(0, color="#607382", lw=.85)

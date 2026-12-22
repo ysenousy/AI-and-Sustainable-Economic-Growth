@@ -3,7 +3,7 @@
 `paper-outputs` is the only place where the figures and Tables 2-6 and A1-A4 are produced. This module copies them to the
 folders of the article repository, or with --check changes nothing and reports every difference:
 
-- results/figures/Figure_1 ... Figure_4        ->  03_Figures/ (PDF and PNG) and 01_Manuscript/ (PDF)
+- results/figures/Figure_1 ... Figure_4        ->  03_Figures/ (PDF, PNG and JPEG) and 01_Manuscript/ (PDF)
 - results/paper/tables/Table_2 ... Table_A4.csv ->  04_Tables/
 
 The tables typed into manuscript.tex and supplementary_information.tex are never rewritten. Both modes check that each row
@@ -34,7 +34,8 @@ def copies() -> list[tuple[Path, Path]]:
     for name in FIGURES:
         pairs += [(OUT_FIGURES / f"{name}.pdf", Path("01_Manuscript") / f"{name}.pdf"),
                   (OUT_FIGURES / f"{name}.pdf", Path("03_Figures") / f"{name}.pdf"),
-                  (OUT_FIGURES / f"{name}.png", Path("03_Figures") / f"{name}.png")]
+                  (OUT_FIGURES / f"{name}.png", Path("03_Figures") / f"{name}.png"),
+                  (OUT_FIGURES / f"{name}.jpeg", Path("03_Figures") / f"{name}.jpeg")]
     return pairs + [(OUT_TABLES / f"Table_{key}.csv", Path("04_Tables") / f"Table_{key}.csv")
                     for key in MAIN_TABLES + SUPPLEMENTARY_TABLES]
 

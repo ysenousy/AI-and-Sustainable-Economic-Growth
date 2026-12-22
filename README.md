@@ -10,7 +10,7 @@ This repository contains the manuscript, the Supplementary Information, and the 
 
 ## Abstract
 
-Artificial intelligence (AI) is expected to raise productivity, but such gains can coincide with falling labour input or rising emissions. Whether the combination sought by Sustainable Development Goals 8 and 13 accompanies AI diffusion has rarely been examined on common data. This study relates changes in the share of enterprises using AI to growth in real value added per hour, total hours and absolute direct greenhouse gas emissions for 302 country–industry units in the 27 EU member states in 2023–2024, controlling for country and industry effects. An accounting framework defines the range of output growth compatible with sustained labour input and lower emissions, and a joint test combines a pre-specified non-inferiority margin for hours with directional conditions for productivity and emissions; growth in total value added is not a separate requirement. A ten-percentage-point larger rise in adoption is associated with growth differentials of 2.50 log points in value added per hour (95% interval −0.75 to 5.75), −0.75 in hours (−2.98 to 1.48) and −3.45 in direct emissions (−8.62 to 1.72). All three intervals include zero, a shortfall in hours growth beyond the 0.50-point margin cannot be excluded, and the joint criterion remains unresolved. Supplementary hours weights narrow the intervals, which exclude zero for productivity and emissions, but hours remain inconclusive and no coefficient demonstrably differs from its unweighted counterpart. Observed emissions fell by 38.88 million tonnes, more than accounted for by utilities and waste and measured without reference to adoption. The estimates are conditional associations and exclude indirect emissions.
+Artificial intelligence (AI) may enhance productivity while reducing labour input or increasing emissions, creating potential tensions between decent work and economic growth (SDG 8) and climate action (SDG 13). This study examines these relationships using harmonised Eurostat data for 302 country–industry units across 27 EU member states during 2023–2024. An economic accounting framework and joint statistical test evaluate whether AI adoption is associated with higher labour productivity, preserved labour input and lower absolute direct greenhouse gas emissions growth. Controlling for country and industry effects, a ten-percentage-point larger increase in AI adoption is associated with growth differentials of 2.50 log points in productivity (95% confidence interval: −0.75 to 5.75), −0.75 in working hours (−2.98 to 1.48) and −3.45 in emissions (−8.62 to 1.72). All three intervals include zero, and labour non-inferiority is not established within the pre-specified 0.50-point margin. Consequently, the joint sustainability criterion remains unresolved. The framework distinguishes emissions efficiency from absolute emissions growth and does not independently require positive output growth. The findings highlight the importance of evaluating economic, labour and environmental outcomes jointly while acknowledging the limitations of observational evidence and direct-emissions measurement.
 
 **Keywords:** artificial intelligence; labour productivity; working hours; greenhouse gas emissions; absolute decoupling; European industries
 
@@ -54,7 +54,7 @@ The full set of outcomes is given in [Table 4](04_Tables/Table_4.csv), and the s
 |---|---|
 | [`01_Manuscript/`](01_Manuscript/) | LaTeX source of the article, with its bibliography, class and style files, and figures |
 | [`02_Supplementary_Information/`](02_Supplementary_Information/) | Harmonisation and sample construction, inference and accounting details, Supplementary Tables A1–A4, and the reproduction protocol |
-| [`03_Figures/`](03_Figures/) | Figures 1–4 in PDF and PNG format |
+| [`03_Figures/`](03_Figures/) | Figures 1–4 in PDF, PNG and JPEG (300 dpi) format |
 | [`04_Tables/`](04_Tables/) | Tables 1–6 and Supplementary Tables A1–A4 in CSV format |
 | [`05_Replication_Package/`](05_Replication_Package/) | Archived raw data, processed panels, source code and complete results |
 
@@ -108,6 +108,7 @@ The article is compiled with pdfLaTeX and BibTeX:
 cd 01_Manuscript
 pdflatex manuscript
 bibtex manuscript
+pdflatex manuscript
 pdflatex manuscript
 pdflatex manuscript
 ```
